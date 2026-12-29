@@ -1,13 +1,18 @@
-import { rankProviders, type ProviderRow } from "../lib/cost";
 import {
-  formatDateLabel,
+  clampAmount,
+  compareCorridor,
+  fxSourceLine,
+  resolveCountry,
+  resolveView,
+  type CatalogFile,
+  type FxFile,
+} from "../lib/corridor";
+import {
   formatFee,
   formatFxMargin,
   formatPct,
-  formatRate,
   formatRecipient,
   formatUsdCompact,
-  storedBillions,
 } from "../lib/format";
 import { FlowMap } from "./map";
 
@@ -19,11 +24,9 @@ type Country = {
   dedicatedProviders: boolean;
 };
 
-type Catalog = {
+type Catalog = CatalogFile & {
   countries: Country[];
-  currencies: Record<string, string>;
   mno: Record<string, { mno: string; subs: string; share: string; note: string }>;
-  providers: Record<string, ProviderRow[]>;
   storedCorridors: { id: string; from: string; to: string; storedUsdBillions: number; href: string }[];
   featuredCorridorIds: string[];
 };
@@ -31,22 +34,12 @@ type Catalog = {
 type WorldBank = {
   world: { year: number; value: number };
   countries: Record<string, { inflowUsd: number | null; inflowYear: number | null; outflowUsd: number | null; outflowYear: number | null; gdpPct: number | null; gdpYear: number | null }>;
-  leaderboard: {
-    receivers: { name: string; valueUsd: number; year: number }[];
-    senders: { name: string; valueUsd: number; year: number }[];
-  };
-};
-
-type Fx = {
-  date: string;
-  rates: Record<string, number>;
-  sources: Record<string, string>;
 };
 
 const state = {
   catalog: null as Catalog | null,
   worldbank: null as WorldBank | null,
-  fx: null as Fx | null,
+  fx: null as FxFile | null,
   amount: 200,
   from: "United States",
   to: "India",
@@ -58,52 +51,52 @@ function $(id: string) {
   return document.getElementById(id);
 }
 
-function providersFor(destination: string) {
-  const dedicated = state.catalog?.providers[destination];
-  if (dedicated) return { rows: dedicated, fallback: false };
-  return { rows: state.catalog?.providers.default || [], fallback: true };
-}
-
-function rateFor(destination: string) {
-  const currency = state.catalog?.currencies[destination] || "USD";
-  if (currency === "USD") return 1;
-  return state.fx?.rates[currency] ?? null;
-}
-
-function sourceLine(fallback: boolean) {
-  const currency = state.catalog?.currencies[state.to] || "USD";
-  const rate = rateFor(state.to);
+function sourceLine() {
+  if (!state.catalog || !state.fx) return "";
+  const comparison = compareCorridor(state.catalog, state.fx, state.from, state.to, state.amount);
   const modeled = Math.abs(state.amount - 200) > 0.001;
-  const rateText =
-    rate == null
-      ? `Mid-market rate for ${currency} is not in the stored ECB file.`
-      : `Mid-market rate: 1 USD = ${formatRate(rate)} ${currency} (ECB, ${formatDateLabel(state.fx?.date || "")}).`;
   const modeledText = modeled
     ? " This amount is modeled by treating the stored $200 benchmark fee as flat. It is not a live quote."
-    : " Figures match the stored $200 benchmark.";
-  const fallbackText = fallback
-    ? " This country uses the default provider benchmark set because a dedicated corridor table is not stored."
-    : "";
-  return `${rateText} Fee benchmarks: World Bank RPW Q1 2025, recorded for a $200 transfer.${modeledText}${fallbackText} Provider links are not affiliate links. Confirm the live quote before sending.`;
+    : comparison.supported
+      ? " Figures match the stored $200 benchmark."
+      : "";
+  return `${fxSourceLine(state.fx, comparison.currency)} ${comparison.reason}${modeledText} Provider links are not affiliate links. Confirm the live quote before sending.`;
+}
+
+function unsupportedMarkup(reason: string) {
+  return `<div class="unsupported" id="unsupported"><p>${reason}</p><p>Illustrative default fees are not shown as ranked corridor quotes.</p></div>`;
 }
 
 function renderTable() {
   if (!state.catalog || !state.fx) return;
-  const { rows, fallback } = providersFor(state.to);
-  const currency = state.catalog.currencies[state.to] || "USD";
-  const ranked = rankProviders(rows, state.amount, rateFor(state.to), currency);
+  const comparison = compareCorridor(state.catalog, state.fx, state.from, state.to, state.amount);
   const body = $("rows");
   const mobile = $("mobileRows");
+  const table = document.querySelector("#compare table");
+  const unsupported = $("unsupported");
+  unsupported?.remove();
+
+  if (!comparison.supported) {
+    if (body) body.replaceChildren();
+    if (mobile) mobile.innerHTML = unsupportedMarkup(comparison.reason);
+    table?.setAttribute("hidden", "");
+    const source = $("source");
+    if (source) source.textContent = sourceLine();
+    return;
+  }
+
+  table?.removeAttribute("hidden");
+  const citation = `${comparison.origin} to ${comparison.destination} · World Bank RPW Q1 2025`;
   if (body) {
-    body.innerHTML = ranked
+    body.innerHTML = comparison.rows
       .map(
         (row, index) => `
       <tr class="${index === 0 ? "best" : ""}">
-        <td><span class="pname">${row.name}</span>${index === 0 ? '<span class="tag">Lowest benchmark cost</span>' : ""}</td>
+        <td><span class="pname">${row.name}</span>${index === 0 ? '<span class="tag">Lowest benchmark cost</span>' : ""}<div class="cite">${citation}</div></td>
         <td>${formatFee(row.feeUsd)}</td>
         <td>${formatFxMargin(row.fxPct)}</td>
         <td class="cost">${formatPct(row.totalCostPct)}</td>
-        <td>${row.recipientGets == null ? "Rate unavailable" : formatRecipient(row.recipientGets, currency)}</td>
+        <td>${row.recipientGets == null ? "Rate unavailable" : formatRecipient(row.recipientGets, comparison.currency)}</td>
         <td>${row.delivery}</td>
         <td><a class="visit" href="${row.url}" rel="noopener">Get quote</a></td>
       </tr>`,
@@ -111,16 +104,17 @@ function renderTable() {
       .join("");
   }
   if (mobile) {
-    mobile.innerHTML = ranked
+    mobile.innerHTML = comparison.rows
       .map(
         (row, index) => `
       <article class="mrow ${index === 0 ? "best" : ""}">
         <div class="mtop"><span class="pname">${row.name}</span><span class="mright">${index === 0 ? '<span class="tag">Lowest benchmark cost</span>' : ""}<a class="visit" href="${row.url}" rel="noopener">Get quote</a></span></div>
+        <div class="cite">${citation}</div>
         <div class="mgrid">
           <div><span>Transfer fee</span>${formatFee(row.feeUsd)}</div>
           <div><span>FX margin</span>${formatFxMargin(row.fxPct)}</div>
           <div><span>Total cost</span><b class="cost">${formatPct(row.totalCostPct)}</b></div>
-          <div><span>Recipient gets</span>${row.recipientGets == null ? "Rate unavailable" : formatRecipient(row.recipientGets, currency)}</div>
+          <div><span>Recipient gets</span>${row.recipientGets == null ? "Rate unavailable" : formatRecipient(row.recipientGets, comparison.currency)}</div>
           <div><span>Delivery</span>${row.delivery}</div>
         </div>
       </article>`,
@@ -128,7 +122,7 @@ function renderTable() {
       .join("");
   }
   const source = $("source");
-  if (source) source.textContent = sourceLine(fallback);
+  if (source) source.textContent = sourceLine();
 }
 
 function renderCountry(name: string) {
@@ -227,6 +221,14 @@ function bindSearch() {
   });
 }
 
+function readAmountField() {
+  const input = $("amount") as HTMLInputElement | null;
+  const amount = clampAmount(input?.value);
+  if (input) input.value = String(amount);
+  state.amount = amount;
+  return amount;
+}
+
 async function boot() {
   const [catalog, worldbank, fx, geo] = await Promise.all([
     fetch("/data/catalog.json").then((response) => response.json()),
@@ -263,21 +265,21 @@ async function boot() {
   const form = $("calc") as HTMLFormElement | null;
   form?.addEventListener("submit", (event) => {
     event.preventDefault();
+    readAmountField();
     renderTable();
   });
-  $("amount")?.addEventListener("input", () => {
-    const value = Number(($("amount") as HTMLInputElement).value);
-    state.amount = Number.isFinite(value) && value > 0 ? value : 200;
+  $("amount")?.addEventListener("change", () => {
+    readAmountField();
     renderTable();
   });
   $("from")?.addEventListener("change", () => {
-    state.from = ($("from") as HTMLSelectElement).value;
-    applyRoute(state.from, state.to);
+    const next = resolveCountry(($("from") as HTMLSelectElement).value, catalog.countries) || "United States";
+    applyRoute(next, state.to);
   });
   $("to")?.addEventListener("change", () => {
-    state.to = ($("to") as HTMLSelectElement).value;
-    applyRoute(state.from, state.to);
-    renderCountry(state.to);
+    const next = resolveCountry(($("to") as HTMLSelectElement).value, catalog.countries) || "India";
+    applyRoute(state.from, next);
+    renderCountry(next);
   });
 
   document.querySelectorAll<HTMLButtonElement>(".lb-tab").forEach((button) => {
@@ -298,12 +300,19 @@ async function boot() {
   bindSearch();
 
   const params = new URLSearchParams(window.location.search);
-  const country = params.get("country");
-  const to = params.get("to");
-  const from = params.get("from");
+  const country = resolveCountry(params.get("country"), catalog.countries);
+  const to = resolveCountry(params.get("to"), catalog.countries);
+  const from = resolveCountry(params.get("from"), catalog.countries) || "United States";
+  const amount = clampAmount(params.get("amount") ?? 200);
+  const view = resolveView(params.get("view"));
+  const amountInput = $("amount") as HTMLInputElement | null;
+  if (amountInput) amountInput.value = String(amount);
+  state.amount = amount;
+  state.map.setView(view);
+
   if (country) selectCountry(country);
   else if (to) {
-    applyRoute(from || "United States", to);
+    applyRoute(from, to);
     renderCountry(to);
   } else {
     applyRoute("United States", "India", "us-to-india");

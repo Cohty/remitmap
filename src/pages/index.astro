@@ -6,9 +6,11 @@ import catalog from "../data/catalog.json";
 import worldbank from "../data/worldbank.json";
 import fx from "../data/fx.json";
 import { rankedFor } from "../lib/compare";
-import { formatDateLabel, formatFee, formatFxMargin, formatPct, formatRate, formatRecipient, formatUsdCompact, formatWorldTotal, storedBillions } from "../lib/format";
+import { fxSourceLine } from "../lib/corridor";
+import { formatFee, formatFxMargin, formatPct, formatRecipient, formatUsdCompact, formatWorldTotal, storedBillions } from "../lib/format";
 
-const india = rankedFor("India", 200);
+const india = rankedFor("India", 200, "United States");
+const indiaCitation = "United States to India · World Bank RPW Q1 2025";
 const worldLabel = formatWorldTotal(worldbank.world.value);
 const featured = catalog.featuredCorridorIds
   .map((id) => catalog.storedCorridors.find((row) => row.id === id))
@@ -108,6 +110,7 @@ const jsonLd = [
                   <td>
                     <span class="pname">{row.name}</span>
                     {index === 0 && <span class="tag">Lowest benchmark cost</span>}
+                    <div class="cite">{indiaCitation}</div>
                   </td>
                   <td>{formatFee(row.feeUsd)}</td>
                   <td>{formatFxMargin(row.fxPct)}</td>
@@ -129,6 +132,7 @@ const jsonLd = [
                     <a class="visit" href={row.url} rel="noopener">Get quote</a>
                   </span>
                 </div>
+                <div class="cite">{indiaCitation}</div>
                 <div class="mgrid">
                   <div><span>Transfer fee</span>{formatFee(row.feeUsd)}</div>
                   <div><span>FX margin</span>{formatFxMargin(row.fxPct)}</div>
@@ -140,7 +144,7 @@ const jsonLd = [
             ))}
           </div>
           <p class="note" id="source">
-            Mid-market rate: 1 USD = {formatRate(india.rate || 0)} INR (ECB, {formatDateLabel(fx.date)}). Fee benchmarks: World Bank RPW Q1 2025, recorded for a $200 transfer. Figures match the stored $200 benchmark. Provider links are not affiliate links. Confirm the live quote before sending.
+            {fxSourceLine(fx, india.currency)} Fee benchmarks: World Bank RPW Q1 2025, recorded for a $200 United States to India transfer. Figures match the stored $200 benchmark. Provider links are not affiliate links. Confirm the live quote before sending.
           </p>
         </div>
       </div>

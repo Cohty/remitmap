@@ -39,7 +39,8 @@ const faq = [
     <h1>How RemitMap ranks transfer costs.</h1>
     <p>Total cost percent = transfer fee / send amount + FX margin. The default comparison uses $200 so the stored World Bank RPW Q1 2025 benchmarks can be read directly. Other amounts are modeled estimates that treat the stored fee as flat.</p>
     <h2>Sources and dates</h2>
-    <p>Fee benchmarks: World Bank Remittance Prices Worldwide, Q1 2025. Mid-market FX: European Central Bank reference rates via Frankfurter, dated {formatDateLabel(fx.date)}. Remittance totals: World Bank personal remittances, latest year {worldbank.world.year}, world received {formatWorldTotal(worldbank.world.value)}.</p>
+    <p>Fee benchmarks: World Bank Remittance Prices Worldwide, Q1 2025, stored for United States origin corridors with a dedicated destination table. Mid-market FX: each currency shows its own source and date. ECB reference rates via Frankfurter are dated {formatDateLabel(fx.date)}. Currencies outside that ECB file use ExchangeRate-API with that source's own date. Remittance totals: World Bank personal remittances, latest year {worldbank.world.year}, world received {formatWorldTotal(worldbank.world.value)}.</p>
+    <p>If the selected origin is not the United States, or the destination has no dedicated stored table, RemitMap hides ranked prices. Illustrative default fees are not presented as a corridor quote.</p>
     <h2>What the ranking does not do</h2>
     <p>The table is not a live quote, not a guarantee of delivery, and not a recommendation to use any one provider. Every provider row uses the same layout. Rank follows total cost only.</p>
     <h2>Affiliate disclosure policy</h2>

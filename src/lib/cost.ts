@@ -7,6 +7,13 @@ export type ProviderRow = {
   url: string;
   note: string;
   mnoPartner?: boolean;
+  origin?: string | null;
+  destination?: string | null;
+  corridor?: string;
+  benchmarkPeriod?: string;
+  benchmarkSource?: string;
+  benchmarkAmountUsd?: number;
+  illustrative?: boolean;
 };
 
 export type RankedProvider = ProviderRow & {

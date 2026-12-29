@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:38:33.277Z",
+  "generatedAt": "2026-12-29T22:08:33.595Z",
   "benchmark": {
     "amountUsd": 200,
     "period": "Q1 2025",
@@ -3234,7 +3234,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": null,
+        "destination": null,
+        "corridor": "Illustrative default set",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": true
       },
       {
         "name": "Wise",
@@ -3244,7 +3251,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Mid-market rate, no hidden fees",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": null,
+        "destination": null,
+        "corridor": "Illustrative default set",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": true
       },
       {
         "name": "Remitly",
@@ -3254,7 +3268,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "Express delivery, first transfer often free",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": null,
+        "destination": null,
+        "corridor": "Illustrative default set",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": true
       },
       {
         "name": "Western Union",
@@ -3264,7 +3285,14 @@
         "type": "agent",
         "url": "https://westernunion.com",
         "note": "Widest global coverage, 500K+ locations",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": null,
+        "destination": null,
+        "corridor": "Illustrative default set",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": true
       }
     ],
     "India": [
@@ -3276,7 +3304,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant. Best USD to INR blockchain rate available.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "India",
+        "corridor": "United States to India",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -3286,7 +3321,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Best traditional USD to INR rate, any Indian bank",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "India",
+        "corridor": "United States to India",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -3296,7 +3338,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "UPI & bank transfers, 3-min express",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "India",
+        "corridor": "United States to India",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "ICICI Money2India",
@@ -3306,7 +3355,14 @@
         "type": "bank",
         "url": "https://money2india.icicibank.com",
         "note": "NRI specialist, widest Indian bank network",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "India",
+        "corridor": "United States to India",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Philippines": [
@@ -3318,7 +3374,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Direct MNO integration, funds arrive in mobile wallet on recipient's network. Smart/PLDT MNO partnership, funds delivered to GCash or Smart Money wallet.",
-        "mnoPartner": true
+        "mnoPartner": true,
+        "origin": "United States",
+        "destination": "Philippines",
+        "corridor": "United States to Philippines",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -3328,7 +3391,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "GCash/bank transfers, near mid-market PHP rate",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Philippines",
+        "corridor": "United States to Philippines",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -3338,7 +3408,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Mid-market rate, BDO/BPI/UnionBank",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Philippines",
+        "corridor": "United States to Philippines",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "WorldRemit",
@@ -3348,7 +3425,14 @@
         "type": "digital",
         "url": "https://worldremit.com",
         "note": "Cash pickup at 13K+ Philippine locations",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Philippines",
+        "corridor": "United States to Philippines",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Malaysia": [
@@ -3360,7 +3444,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Direct MNO integration, funds arrive in mobile wallet on recipient's network. Confirmed MNO integration, competitive MYR delivery rates.",
-        "mnoPartner": true
+        "mnoPartner": true,
+        "origin": "United States",
+        "destination": "Malaysia",
+        "corridor": "United States to Malaysia",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -3370,7 +3461,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Best USD to MYR rate for bank transfers",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Malaysia",
+        "corridor": "United States to Malaysia",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -3380,7 +3478,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "Maybank, CIMB, Public Bank delivery",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Malaysia",
+        "corridor": "United States to Malaysia",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Western Union",
@@ -3390,7 +3495,14 @@
         "type": "agent",
         "url": "https://westernunion.com",
         "note": "Cash pickup at Maybank & agents",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Malaysia",
+        "corridor": "United States to Malaysia",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Mexico": [
@@ -3402,7 +3514,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant. Competitive USD to MXN blockchain rate.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Mexico",
+        "corridor": "United States to Mexico",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -3412,7 +3531,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "Best traditional USD to MXN rate, Banorte/BBVA",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Mexico",
+        "corridor": "United States to Mexico",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -3422,7 +3548,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Transparent fees, bank transfer only",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Mexico",
+        "corridor": "United States to Mexico",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Xoom",
@@ -3432,7 +3565,14 @@
         "type": "digital",
         "url": "https://xoom.com",
         "note": "PayPal-owned, cash pickup at 30K+ locations",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Mexico",
+        "corridor": "United States to Mexico",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "China": [
@@ -3444,7 +3584,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "China",
+        "corridor": "United States to China",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -3454,7 +3601,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Best USD to CNY rate for bank transfers",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "China",
+        "corridor": "United States to China",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -3464,7 +3618,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "Bank account delivery across China",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "China",
+        "corridor": "United States to China",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Western Union",
@@ -3474,7 +3635,14 @@
         "type": "agent",
         "url": "https://westernunion.com",
         "note": "Cash pickup or bank in China",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "China",
+        "corridor": "United States to China",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Pakistan": [
@@ -3486,7 +3654,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant. Strong USD to PKR blockchain rate post-liberalisation.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Pakistan",
+        "corridor": "United States to Pakistan",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -3496,7 +3671,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Best USD to PKR rate post-liberalisation",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Pakistan",
+        "corridor": "United States to Pakistan",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -3506,7 +3688,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "Jazz Cash, Easypaisa, HBL, Meezan",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Pakistan",
+        "corridor": "United States to Pakistan",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "ACE Money Transfer",
@@ -3516,7 +3705,14 @@
         "type": "digital",
         "url": "https://acemoneytransfer.com",
         "note": "Competitive PKR rates, popular UK to PK corridor",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Pakistan",
+        "corridor": "United States to Pakistan",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Egypt": [
@@ -3528,7 +3724,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant. Post-EGP liberalisation blockchain corridor.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Egypt",
+        "corridor": "United States to Egypt",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -3538,7 +3741,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Post-EGP liberalisation, best rate available",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Egypt",
+        "corridor": "United States to Egypt",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -3548,7 +3758,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "Cash at Egypt Post or bank deposit",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Egypt",
+        "corridor": "United States to Egypt",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "MoneyGram",
@@ -3558,7 +3775,14 @@
         "type": "agent",
         "url": "https://moneygram.com",
         "note": "20K+ Egypt locations via Fawry & Egypt Post",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Egypt",
+        "corridor": "United States to Egypt",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Bangladesh": [
@@ -3570,7 +3794,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Bangladesh",
+        "corridor": "United States to Bangladesh",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -3580,7 +3811,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Best USD to BDT rate, bank transfer",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Bangladesh",
+        "corridor": "United States to Bangladesh",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -3590,7 +3828,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "bKash, Nagad, and bank delivery",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Bangladesh",
+        "corridor": "United States to Bangladesh",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Western Union",
@@ -3600,7 +3845,14 @@
         "type": "agent",
         "url": "https://westernunion.com",
         "note": "Cash pickup at Dutch Bangla & agents",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Bangladesh",
+        "corridor": "United States to Bangladesh",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Nigeria": [
@@ -3612,7 +3864,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Nigeria",
+        "corridor": "United States to Nigeria",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Sendwave",
@@ -3622,7 +3881,14 @@
         "type": "digital",
         "url": "https://sendwave.com",
         "note": "No fees, best NGN rates from US/UK",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Nigeria",
+        "corridor": "United States to Nigeria",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -3632,7 +3898,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "Guarantees exchange rate at time of transfer",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Nigeria",
+        "corridor": "United States to Nigeria",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "WorldRemit",
@@ -3642,7 +3915,14 @@
         "type": "digital",
         "url": "https://worldremit.com",
         "note": "Bank, cash pickup, airtime top-up",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Nigeria",
+        "corridor": "United States to Nigeria",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Ghana": [
@@ -3654,7 +3934,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Ghana",
+        "corridor": "United States to Ghana",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Sendwave",
@@ -3664,7 +3951,14 @@
         "type": "digital",
         "url": "https://sendwave.com",
         "note": "No fees, best GHS rates, MoMo delivery",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Ghana",
+        "corridor": "United States to Ghana",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "WorldRemit",
@@ -3674,7 +3968,14 @@
         "type": "digital",
         "url": "https://worldremit.com",
         "note": "MTN MoMo, bank, and cash pickup",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Ghana",
+        "corridor": "United States to Ghana",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -3684,7 +3985,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "Mobile money and bank transfer",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Ghana",
+        "corridor": "United States to Ghana",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Kenya": [
@@ -3696,7 +4004,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Kenya",
+        "corridor": "United States to Kenya",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Sendwave",
@@ -3706,7 +4021,14 @@
         "type": "digital",
         "url": "https://sendwave.com",
         "note": "No fees, M-Pesa delivery in seconds",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Kenya",
+        "corridor": "United States to Kenya",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "WorldRemit",
@@ -3716,7 +4038,14 @@
         "type": "digital",
         "url": "https://worldremit.com",
         "note": "M-Pesa, Airtel Money, bank, cash",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Kenya",
+        "corridor": "United States to Kenya",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -3726,7 +4055,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Best rate for KES bank transfers",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Kenya",
+        "corridor": "United States to Kenya",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Vietnam": [
@@ -3738,7 +4074,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Vietnam",
+        "corridor": "United States to Vietnam",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -3748,7 +4091,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Best USD to VND rate, bank transfer",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Vietnam",
+        "corridor": "United States to Vietnam",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -3758,7 +4108,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "VietinBank, Vietcombank, Techcombank",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Vietnam",
+        "corridor": "United States to Vietnam",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Ria",
@@ -3768,7 +4125,14 @@
         "type": "agent",
         "url": "https://riamoneytransfer.com",
         "note": "Cash pickup across Vietnam provinces",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Vietnam",
+        "corridor": "United States to Vietnam",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Indonesia": [
@@ -3780,7 +4144,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Indonesia",
+        "corridor": "United States to Indonesia",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -3790,7 +4161,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Best USD to IDR rate, BCA/Mandiri/BRI",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Indonesia",
+        "corridor": "United States to Indonesia",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -3800,7 +4178,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "GoPay, OVO, Dana, bank transfer",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Indonesia",
+        "corridor": "United States to Indonesia",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Western Union",
@@ -3810,7 +4195,14 @@
         "type": "agent",
         "url": "https://westernunion.com",
         "note": "Cash at Bank BRI, 200K+ locations",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Indonesia",
+        "corridor": "United States to Indonesia",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Morocco": [
@@ -3822,7 +4214,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Morocco",
+        "corridor": "United States to Morocco",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -3832,7 +4231,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Best USD to MAD rate for bank transfer",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Morocco",
+        "corridor": "United States to Morocco",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -3842,7 +4248,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "CIH Bank, Attijariwafa, cash pickup",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Morocco",
+        "corridor": "United States to Morocco",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Ria",
@@ -3852,7 +4265,14 @@
         "type": "agent",
         "url": "https://riamoneytransfer.com",
         "note": "Cash pickup at BMCE & Attijariwafa",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Morocco",
+        "corridor": "United States to Morocco",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Ukraine": [
@@ -3864,7 +4284,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Ukraine",
+        "corridor": "United States to Ukraine",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -3874,7 +4301,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Best USD to UAH rate, PrivatBank/Monobank",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Ukraine",
+        "corridor": "United States to Ukraine",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -3884,7 +4318,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "Fast delivery to Ukrainian banks",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Ukraine",
+        "corridor": "United States to Ukraine",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Western Union",
@@ -3894,7 +4335,14 @@
         "type": "agent",
         "url": "https://westernunion.com",
         "note": "Cash at Ukrposhta, operational despite war",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Ukraine",
+        "corridor": "United States to Ukraine",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Nepal": [
@@ -3906,7 +4354,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Nepal",
+        "corridor": "United States to Nepal",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -3916,7 +4371,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "eSewa, Khalti, bank, near mid-market",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Nepal",
+        "corridor": "United States to Nepal",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -3926,7 +4388,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Best USD to NPR rate for bank transfer",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Nepal",
+        "corridor": "United States to Nepal",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "IME",
@@ -3936,7 +4405,14 @@
         "type": "agent",
         "url": "https://imepay.com.np",
         "note": "Nepal's largest inbound remittance network",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Nepal",
+        "corridor": "United States to Nepal",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Sri Lanka": [
@@ -3948,7 +4424,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Sri Lanka",
+        "corridor": "United States to Sri Lanka",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -3958,7 +4441,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Best USD to LKR rate for bank transfer",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Sri Lanka",
+        "corridor": "United States to Sri Lanka",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -3968,7 +4458,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "Sampath, Commercial Bank, HNB",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Sri Lanka",
+        "corridor": "United States to Sri Lanka",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Western Union",
@@ -3978,7 +4475,14 @@
         "type": "agent",
         "url": "https://westernunion.com",
         "note": "Cash at Bank of Ceylon, Sampath Bank",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Sri Lanka",
+        "corridor": "United States to Sri Lanka",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Guatemala": [
@@ -3990,7 +4494,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Guatemala",
+        "corridor": "United States to Guatemala",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -4000,7 +4511,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "Best GTQ rates, Banrural & G&T",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Guatemala",
+        "corridor": "United States to Guatemala",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -4010,7 +4528,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Transparent fees, bank transfer",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Guatemala",
+        "corridor": "United States to Guatemala",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Ria",
@@ -4020,7 +4545,14 @@
         "type": "agent",
         "url": "https://riamoneytransfer.com",
         "note": "Cash at 3,000+ Guatemala locations",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Guatemala",
+        "corridor": "United States to Guatemala",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Honduras": [
@@ -4032,7 +4564,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Honduras",
+        "corridor": "United States to Honduras",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -4042,7 +4581,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "Best HNL rate, Banco Atlántida & Ficohsa",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Honduras",
+        "corridor": "United States to Honduras",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -4052,7 +4598,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Mid-market rate, bank transfer only",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Honduras",
+        "corridor": "United States to Honduras",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "MoneyGram",
@@ -4062,7 +4615,14 @@
         "type": "agent",
         "url": "https://moneygram.com",
         "note": "Cash pickup nationwide",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Honduras",
+        "corridor": "United States to Honduras",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "El Salvador": [
@@ -4074,7 +4634,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant. USD corridor, no FX conversion needed.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "El Salvador",
+        "corridor": "United States to El Salvador",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -4084,7 +4651,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "USD corridor, best fees for SV",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "El Salvador",
+        "corridor": "United States to El Salvador",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Xoom",
@@ -4094,7 +4668,14 @@
         "type": "digital",
         "url": "https://xoom.com",
         "note": "USD to USD bank or cash in El Salvador",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "El Salvador",
+        "corridor": "United States to El Salvador",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Western Union",
@@ -4104,7 +4685,14 @@
         "type": "agent",
         "url": "https://westernunion.com",
         "note": "USD cash at 1,000+ SV locations",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "El Salvador",
+        "corridor": "United States to El Salvador",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Dominican Republic": [
@@ -4116,7 +4704,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Dominican Republic",
+        "corridor": "United States to Dominican Republic",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -4126,7 +4721,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "Best DOP rate, Banreservas, BHD",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Dominican Republic",
+        "corridor": "United States to Dominican Republic",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -4136,7 +4738,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Best USD to DOP transparent rate",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Dominican Republic",
+        "corridor": "United States to Dominican Republic",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Ria",
@@ -4146,7 +4755,14 @@
         "type": "agent",
         "url": "https://riamoneytransfer.com",
         "note": "3,000+ cash pickup locations in DR",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Dominican Republic",
+        "corridor": "United States to Dominican Republic",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Colombia": [
@@ -4158,7 +4774,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Colombia",
+        "corridor": "United States to Colombia",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -4168,7 +4791,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Best USD to COP rate, bank transfer",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Colombia",
+        "corridor": "United States to Colombia",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -4178,7 +4808,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "Bancolombia, Nequi, Davivienda",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Colombia",
+        "corridor": "United States to Colombia",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Ria",
@@ -4188,7 +4825,14 @@
         "type": "agent",
         "url": "https://riamoneytransfer.com",
         "note": "Cash at Efecty, 18,000+ Colombia locations",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Colombia",
+        "corridor": "United States to Colombia",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Ecuador": [
@@ -4200,7 +4844,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant. USD corridor, no FX conversion needed.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Ecuador",
+        "corridor": "United States to Ecuador",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -4210,7 +4861,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "USD corridor (Ecuador uses USD)",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Ecuador",
+        "corridor": "United States to Ecuador",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Xoom",
@@ -4220,7 +4878,14 @@
         "type": "digital",
         "url": "https://xoom.com",
         "note": "USD to USD bank or cash in Ecuador",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Ecuador",
+        "corridor": "United States to Ecuador",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Western Union",
@@ -4230,7 +4895,14 @@
         "type": "agent",
         "url": "https://westernunion.com",
         "note": "USD cash pickup, wide Ecuador network",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Ecuador",
+        "corridor": "United States to Ecuador",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Haiti": [
@@ -4242,7 +4914,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Haiti",
+        "corridor": "United States to Haiti",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Sendwave",
@@ -4252,7 +4931,14 @@
         "type": "digital",
         "url": "https://sendwave.com",
         "note": "No fees, best HTG rate for Haitian diaspora",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Haiti",
+        "corridor": "United States to Haiti",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "WorldRemit",
@@ -4262,7 +4948,14 @@
         "type": "digital",
         "url": "https://worldremit.com",
         "note": "Cash pickup at Digicel & MonCash",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Haiti",
+        "corridor": "United States to Haiti",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "MoneyGram",
@@ -4272,7 +4965,14 @@
         "type": "agent",
         "url": "https://moneygram.com",
         "note": "Nationwide cash network in Haiti",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Haiti",
+        "corridor": "United States to Haiti",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Senegal": [
@@ -4284,7 +4984,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Senegal",
+        "corridor": "United States to Senegal",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "WorldRemit",
@@ -4294,7 +5001,14 @@
         "type": "digital",
         "url": "https://worldremit.com",
         "note": "Wave, Orange Money, Free Money, bank",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Senegal",
+        "corridor": "United States to Senegal",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Sendwave",
@@ -4304,7 +5018,14 @@
         "type": "digital",
         "url": "https://sendwave.com",
         "note": "Wave app delivery, no fees",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Senegal",
+        "corridor": "United States to Senegal",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Ria",
@@ -4314,7 +5035,14 @@
         "type": "agent",
         "url": "https://riamoneytransfer.com",
         "note": "Cash pickup at Ecobank & agencies",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Senegal",
+        "corridor": "United States to Senegal",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Tanzania": [
@@ -4326,7 +5054,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Tanzania",
+        "corridor": "United States to Tanzania",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Sendwave",
@@ -4336,7 +5071,14 @@
         "type": "digital",
         "url": "https://sendwave.com",
         "note": "No fees, M-Pesa Tanzania delivery",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Tanzania",
+        "corridor": "United States to Tanzania",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "WorldRemit",
@@ -4346,7 +5088,14 @@
         "type": "digital",
         "url": "https://worldremit.com",
         "note": "M-Pesa, Tigo Pesa, Airtel Money",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Tanzania",
+        "corridor": "United States to Tanzania",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -4356,7 +5105,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "Mobile money and bank accounts",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Tanzania",
+        "corridor": "United States to Tanzania",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Jordan": [
@@ -4368,7 +5124,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Jordan",
+        "corridor": "United States to Jordan",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -4378,7 +5141,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Best USD to JOD rate, low fee corridor",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Jordan",
+        "corridor": "United States to Jordan",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -4388,7 +5158,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "Arab Bank, Cairo Amman Bank, CBJ",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Jordan",
+        "corridor": "United States to Jordan",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Western Union",
@@ -4398,7 +5175,14 @@
         "type": "agent",
         "url": "https://westernunion.com",
         "note": "Bank of Jordan & Ahli Bank agents",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Jordan",
+        "corridor": "United States to Jordan",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Lebanon": [
@@ -4410,7 +5194,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Lebanon",
+        "corridor": "United States to Lebanon",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -4420,7 +5211,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Best rate for LBP (at official rate)",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Lebanon",
+        "corridor": "United States to Lebanon",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Western Union",
@@ -4430,7 +5228,14 @@
         "type": "agent",
         "url": "https://westernunion.com",
         "note": "Widely used given banking restrictions",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Lebanon",
+        "corridor": "United States to Lebanon",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "MoneyGram",
@@ -4440,7 +5245,14 @@
         "type": "agent",
         "url": "https://moneygram.com",
         "note": "Cash pickup at OMT and BOB agents",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Lebanon",
+        "corridor": "United States to Lebanon",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ],
     "Uzbekistan": [
@@ -4452,7 +5264,14 @@
         "type": "crypto",
         "url": "https://www.telco.in/en",
         "note": "Via Telcoin App, blockchain-settled, near-instant.",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Uzbekistan",
+        "corridor": "United States to Uzbekistan",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Wise",
@@ -4462,7 +5281,14 @@
         "type": "digital",
         "url": "https://wise.com",
         "note": "Best USD to UZS rate, bank transfer",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Uzbekistan",
+        "corridor": "United States to Uzbekistan",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Remitly",
@@ -4472,7 +5298,14 @@
         "type": "digital",
         "url": "https://remitly.com",
         "note": "Hamkorbank, Ipotekabank, Payme wallet",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Uzbekistan",
+        "corridor": "United States to Uzbekistan",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       },
       {
         "name": "Western Union",
@@ -4482,7 +5315,14 @@
         "type": "agent",
         "url": "https://westernunion.com",
         "note": "Widespread agents across Uzbekistan",
-        "mnoPartner": false
+        "mnoPartner": false,
+        "origin": "United States",
+        "destination": "Uzbekistan",
+        "corridor": "United States to Uzbekistan",
+        "benchmarkPeriod": "Q1 2025",
+        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkAmountUsd": 200,
+        "illustrative": false
       }
     ]
   },

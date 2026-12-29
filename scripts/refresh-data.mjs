@@ -242,16 +242,21 @@ async function fetchFx(currencies) {
 
   const rates = { USD: 1, ...frankfurter.rates };
   const sources = Object.fromEntries(Object.keys(rates).map((code) => [code, "ECB via Frankfurter"]));
+  const dates = Object.fromEntries(Object.keys(rates).map((code) => [code, frankfurter.date]));
 
   const missing = needed.filter((code) => rates[code] == null);
   if (missing.length) {
     try {
       const fallback = await fetchJson("https://open.er-api.com/v6/latest/USD");
       if (fallback?.result === "success" && fallback.rates) {
+        const fallbackDate = fallback.time_last_update_unix
+          ? new Date(Number(fallback.time_last_update_unix) * 1000).toISOString().slice(0, 10)
+          : new Date().toISOString().slice(0, 10);
         for (const code of missing) {
           if (fallback.rates[code] != null) {
             rates[code] = Number(fallback.rates[code]);
             sources[code] = "ExchangeRate-API";
+            dates[code] = fallbackDate;
           }
         }
       }
@@ -267,6 +272,7 @@ async function fetchFx(currencies) {
     source: "European Central Bank reference rates via Frankfurter",
     rates,
     sources,
+    dates,
   };
 }
 
@@ -329,6 +335,8 @@ function buildCatalog(legacy, geo) {
 
   const providers = {};
   for (const [dest, rows] of Object.entries(legacy.PROVIDERS)) {
+    const corridorOrigin = "United States";
+    const corridorLabel = dest === "default" ? "Illustrative default set" : `${corridorOrigin} to ${dest}`;
     providers[dest] = rows.map((row) => ({
       name: row.name,
       feeUsd: Number(row.fee_usd),
@@ -338,6 +346,13 @@ function buildCatalog(legacy, geo) {
       url: row.name === "Telcoin" ? "https://www.telco.in/en" : row.url,
       note: cleanCopy(row.note || ""),
       mnoPartner: Boolean(row.mno),
+      origin: dest === "default" ? null : corridorOrigin,
+      destination: dest === "default" ? null : dest,
+      corridor: corridorLabel,
+      benchmarkPeriod: "Q1 2025",
+      benchmarkSource: "World Bank Remittance Prices Worldwide",
+      benchmarkAmountUsd: 200,
+      illustrative: dest === "default",
     }));
   }
 

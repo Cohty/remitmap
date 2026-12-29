@@ -225,6 +225,9 @@ tr.best .cost, .mrow.best .cost { color: var(--emerald-deep); }
   background: #fff;
 }
 .visit:hover { border-color: #cfcabb; }
+.cite { margin-top: 4px; color: var(--muted); font-size: 11px; font-weight: 500; white-space: normal; }
+.unsupported { padding: 16px; }
+.unsupported p { margin: 0 0 8px; }
 .note {
   padding: 10px 14px 12px;
   color: var(--muted);
