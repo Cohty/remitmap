@@ -1,0 +1,14 @@
+---
+interface Props {
+  size?: number;
+}
+const { size = 28 } = Astro.props;
+---
+<img
+  class="brand-mark"
+  src="/favicon.svg"
+  width={size}
+  height={size}
+  alt=""
+  decoding="async"
+/>
