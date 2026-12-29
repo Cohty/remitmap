@@ -21,9 +21,9 @@ npm run dev
 
 ## Data
 
-- `data.js` remains the editable source for mobile operators and World Bank RPW provider benchmarks.
+- `data.js` remains the editable source for mobile operators and stored provider figures.
 - `scripts/refresh-data.mjs` fetches World Bank balance-of-payments totals and ECB FX rates, then writes typed JSON.
-- Provider fees are stored Q1 2025 benchmarks for a $200 transfer. Other amounts are modeled estimates.
+- Provider fees are modeled historical estimates for a $200 transfer, not direct World Bank RPW quotes. Other amounts are modeled from those stored figures.
 - Ranked prices are shown only for United States origin corridors with a dedicated stored provider table. Other corridors hide ranked prices.
 - Each currency shows its own FX source and date. ECB rates come from Frankfurter. Other currencies use ExchangeRate-API.
 

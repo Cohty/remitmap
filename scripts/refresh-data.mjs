@@ -399,7 +399,8 @@ function buildCatalog(legacy, geo) {
     benchmark: {
       amountUsd: 200,
       period: "Q1 2025",
-      source: "World Bank Remittance Prices Worldwide",
+      source: "Modeled historical estimates from stored legacy figures, not direct World Bank RPW quotes",
+      rpwVerified: false,
       feeTreatment: "Stored fees are for a $200 transfer and are treated as flat when modeling other amounts.",
     },
     mnoPeriod: "Q1 2025",
