@@ -1,0 +1,62 @@
+---
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import worldbank from "../data/worldbank.json";
+import fx from "../data/fx.json";
+import { formatDateLabel, formatWorldTotal } from "../lib/format";
+
+const faq = [
+  {
+    q: "How is total cost calculated?",
+    a: "Total cost percent equals the stored transfer fee divided by the send amount, plus the stored FX margin.",
+  },
+  {
+    q: "Are benchmark fees live quotes?",
+    a: "No. Stored fees are World Bank RPW Q1 2025 benchmarks for a $200 transfer. Confirm the live quote before sending.",
+  },
+];
+---
+<Base
+  title="Methodology: how RemitMap ranks transfer costs"
+  description="RemitMap ranks providers by total cost using stored World Bank RPW benchmarks, ECB mid-market rates, and World Bank remittance totals."
+  path="/methodology"
+  jsonLd={[
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: faq.map((item) => ({
+        "@type": "Question",
+        name: item.q,
+        acceptedAnswer: { "@type": "Answer", text: item.a },
+      })),
+    },
+  ]}
+>
+  <Header current="methodology" />
+  <main class="wrap section prose">
+    <p class="kicker">Methodology</p>
+    <h1>How RemitMap ranks transfer costs.</h1>
+    <p>Total cost percent = transfer fee / send amount + FX margin. The default comparison uses $200 so the stored World Bank RPW Q1 2025 benchmarks can be read directly. Other amounts are modeled estimates that treat the stored fee as flat.</p>
+    <h2>Sources and dates</h2>
+    <p>Fee benchmarks: World Bank Remittance Prices Worldwide, Q1 2025. Mid-market FX: European Central Bank reference rates via Frankfurter, dated {formatDateLabel(fx.date)}. Remittance totals: World Bank personal remittances, latest year {worldbank.world.year}, world received {formatWorldTotal(worldbank.world.value)}.</p>
+    <h2>What the ranking does not do</h2>
+    <p>The table is not a live quote, not a guarantee of delivery, and not a recommendation to use any one provider. Every provider row uses the same layout. Rank follows total cost only.</p>
+    <h2>Affiliate disclosure policy</h2>
+    <p>Provider links currently go to ordinary homepages and are not affiliate links. If a referral link is added later, it will appear only on that provider's Get quote button, with a short disclosure on the row and on this page. Ranking will stay based on total cost, never on commission.</p>
+    <h2>Default provider rows</h2>
+    <p>Some destinations do not have a dedicated stored corridor table. Those countries use the default benchmark set, and the comparison labels that fallback clearly.</p>
+    <div class="faq">
+      {faq.map((item) => (
+        <details>
+          <summary>{item.q}</summary>
+          <p>{item.a}</p>
+        </details>
+      ))}
+    </div>
+  </main>
+  <Footer />
+  <script>
+    import "../scripts/search.ts";
+  </script>
+</Base>

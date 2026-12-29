@@ -1,0 +1,23 @@
+{
+  "name": "remitmap",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "refresh-data": "node scripts/refresh-data.mjs",
+    "dev": "astro dev",
+    "build": "node scripts/refresh-data.mjs && astro build && node scripts/finalize-build.mjs",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.8",
+    "@fontsource/ibm-plex-sans": "^5.2.8",
+    "@fontsource/source-serif-4": "^5.2.8",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.4",
+    "d3-geo": "^3.1.2",
+    "tailwindcss": "^4.3.5",
+    "topojson-client": "^3.1.0"
+  }
+}

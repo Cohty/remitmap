@@ -1,0 +1,5776 @@
+{
+  "generatedAt": "2026-12-29T21:38:33.277Z",
+  "benchmark": {
+    "amountUsd": 200,
+    "period": "Q1 2025",
+    "source": "World Bank Remittance Prices Worldwide",
+    "feeTreatment": "Stored fees are for a $200 transfer and are treated as flat when modeling other amounts."
+  },
+  "mnoPeriod": "Q1 2025",
+  "countries": [
+    {
+      "name": "Afghanistan",
+      "iso2": "AF",
+      "currency": "AFN",
+      "centroid": [
+        67.7,
+        33.9
+      ],
+      "slug": "afghanistan",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Albania",
+      "iso2": "AL",
+      "currency": "ALL",
+      "centroid": [
+        20.2,
+        41.2
+      ],
+      "slug": "albania",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Algeria",
+      "iso2": "DZ",
+      "currency": "DZD",
+      "centroid": [
+        2.6,
+        28
+      ],
+      "slug": "algeria",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Angola",
+      "iso2": "AO",
+      "currency": "AOA",
+      "centroid": [
+        17.9,
+        -11.2
+      ],
+      "slug": "angola",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Anguilla",
+      "iso2": "AI",
+      "currency": "XCD",
+      "centroid": [
+        -63.1,
+        18.2
+      ],
+      "slug": "anguilla",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Argentina",
+      "iso2": "AR",
+      "currency": "ARS",
+      "centroid": [
+        -63.6,
+        -38.4
+      ],
+      "slug": "argentina",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Armenia",
+      "iso2": "AM",
+      "currency": "AMD",
+      "centroid": [
+        45,
+        40.1
+      ],
+      "slug": "armenia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Australia",
+      "iso2": "AU",
+      "currency": "AUD",
+      "centroid": [
+        133.8,
+        -25.3
+      ],
+      "slug": "australia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Austria",
+      "iso2": "AT",
+      "currency": "EUR",
+      "centroid": [
+        14.5,
+        47.5
+      ],
+      "slug": "austria",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Azerbaijan",
+      "iso2": "AZ",
+      "currency": "AZN",
+      "centroid": [
+        47.6,
+        40.3
+      ],
+      "slug": "azerbaijan",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Bangladesh",
+      "iso2": "BD",
+      "currency": "BDT",
+      "centroid": [
+        90.4,
+        23.7
+      ],
+      "slug": "bangladesh",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Belarus",
+      "iso2": "BY",
+      "currency": "BYN",
+      "centroid": [
+        27.9,
+        53.7
+      ],
+      "slug": "belarus",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Belgium",
+      "iso2": "BE",
+      "currency": "EUR",
+      "centroid": [
+        4.5,
+        50.5
+      ],
+      "slug": "belgium",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Bhutan",
+      "iso2": "BT",
+      "currency": "BTN",
+      "centroid": [
+        90.4,
+        27.5
+      ],
+      "slug": "bhutan",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Bolivia",
+      "iso2": "BO",
+      "currency": "BOB",
+      "centroid": [
+        -64.9,
+        -16.3
+      ],
+      "slug": "bolivia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "iso2": "BA",
+      "currency": "BAM",
+      "centroid": [
+        17.8,
+        44.2
+      ],
+      "slug": "bosnia-and-herzegovina",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Botswana",
+      "iso2": "BW",
+      "currency": "BWP",
+      "centroid": [
+        24.7,
+        -22.3
+      ],
+      "slug": "botswana",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Brazil",
+      "iso2": "BR",
+      "currency": "BRL",
+      "centroid": [
+        -51.9,
+        -14.2
+      ],
+      "slug": "brazil",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Bulgaria",
+      "iso2": "BG",
+      "currency": "BGN",
+      "centroid": [
+        25.5,
+        42.7
+      ],
+      "slug": "bulgaria",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "BF",
+      "currency": "XOF",
+      "centroid": [
+        -1.6,
+        12.4
+      ],
+      "slug": "burkina-faso",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Burundi",
+      "iso2": "BI",
+      "currency": "BIF",
+      "centroid": [
+        29.9,
+        -3.4
+      ],
+      "slug": "burundi",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Cambodia",
+      "iso2": "KH",
+      "currency": "KHR",
+      "centroid": [
+        104.9,
+        12.6
+      ],
+      "slug": "cambodia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Cameroon",
+      "iso2": "CM",
+      "currency": "XAF",
+      "centroid": [
+        12.4,
+        3.9
+      ],
+      "slug": "cameroon",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Canada",
+      "iso2": "CA",
+      "currency": "CAD",
+      "centroid": [
+        -96.8,
+        56.1
+      ],
+      "slug": "canada",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Central African Republic",
+      "iso2": "CF",
+      "currency": "XAF",
+      "centroid": [
+        20.9,
+        6.6
+      ],
+      "slug": "central-african-republic",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Chad",
+      "iso2": "TD",
+      "currency": "XAF",
+      "centroid": [
+        18.7,
+        15.5
+      ],
+      "slug": "chad",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Chile",
+      "iso2": "CL",
+      "currency": "CLP",
+      "centroid": [
+        -71.5,
+        -35.7
+      ],
+      "slug": "chile",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "China",
+      "iso2": "CN",
+      "currency": "CNY",
+      "centroid": [
+        104.2,
+        35.9
+      ],
+      "slug": "china",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Colombia",
+      "iso2": "CO",
+      "currency": "COP",
+      "centroid": [
+        -74.3,
+        4.1
+      ],
+      "slug": "colombia",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Costa Rica",
+      "iso2": "CR",
+      "currency": "CRC",
+      "centroid": [
+        -83.8,
+        9.7
+      ],
+      "slug": "costa-rica",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Croatia",
+      "iso2": "HR",
+      "currency": "EUR",
+      "centroid": [
+        16.4,
+        45.1
+      ],
+      "slug": "croatia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Cuba",
+      "iso2": "CU",
+      "currency": "CUP",
+      "centroid": [
+        -79.5,
+        21.5
+      ],
+      "slug": "cuba",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Cyprus",
+      "iso2": "CY",
+      "currency": "EUR",
+      "centroid": [
+        33.1,
+        35.1
+      ],
+      "slug": "cyprus",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Czech Republic",
+      "iso2": "CZ",
+      "currency": "CZK",
+      "centroid": [
+        15.5,
+        49.8
+      ],
+      "slug": "czech-republic",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Denmark",
+      "iso2": "DK",
+      "currency": "DKK",
+      "centroid": [
+        10,
+        56.3
+      ],
+      "slug": "denmark",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Dominican Republic",
+      "iso2": "DO",
+      "currency": "DOP",
+      "centroid": [
+        -70.2,
+        18.7
+      ],
+      "slug": "dominican-republic",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "DR Congo",
+      "iso2": "CD",
+      "currency": "CDF",
+      "centroid": [
+        23.7,
+        -4
+      ],
+      "slug": "dr-congo",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Ecuador",
+      "iso2": "EC",
+      "currency": "USD",
+      "centroid": [
+        -78.1,
+        -1.8
+      ],
+      "slug": "ecuador",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Egypt",
+      "iso2": "EG",
+      "currency": "EGP",
+      "centroid": [
+        30.8,
+        26.8
+      ],
+      "slug": "egypt",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "El Salvador",
+      "iso2": "SV",
+      "currency": "USD",
+      "centroid": [
+        -88.9,
+        13.8
+      ],
+      "slug": "el-salvador",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Equatorial Guinea",
+      "iso2": "GQ",
+      "currency": "XAF",
+      "centroid": [
+        10.3,
+        1.7
+      ],
+      "slug": "equatorial-guinea",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Eritrea",
+      "iso2": "ER",
+      "currency": "ERN",
+      "centroid": [
+        39.8,
+        15.2
+      ],
+      "slug": "eritrea",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Estonia",
+      "iso2": "EE",
+      "currency": "EUR",
+      "centroid": [
+        25,
+        58.6
+      ],
+      "slug": "estonia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Ethiopia",
+      "iso2": "ET",
+      "currency": "ETB",
+      "centroid": [
+        40.5,
+        9.1
+      ],
+      "slug": "ethiopia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Falkland Islands",
+      "iso2": "FK",
+      "currency": "FKP",
+      "centroid": [
+        -59.5,
+        -51.8
+      ],
+      "slug": "falkland-islands",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Fiji",
+      "iso2": "FJ",
+      "currency": "FJD",
+      "centroid": [
+        178,
+        -18
+      ],
+      "slug": "fiji",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Finland",
+      "iso2": "FI",
+      "currency": "EUR",
+      "centroid": [
+        25.7,
+        61.9
+      ],
+      "slug": "finland",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "France",
+      "iso2": "FR",
+      "currency": "EUR",
+      "centroid": [
+        2.2,
+        46.2
+      ],
+      "slug": "france",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Gabon",
+      "iso2": "GA",
+      "currency": "XAF",
+      "centroid": [
+        11.6,
+        -0.8
+      ],
+      "slug": "gabon",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Gambia",
+      "iso2": "GM",
+      "currency": "GMD",
+      "centroid": [
+        -15.3,
+        13.4
+      ],
+      "slug": "gambia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Georgia",
+      "iso2": "GE",
+      "currency": "GEL",
+      "centroid": [
+        43.4,
+        42.3
+      ],
+      "slug": "georgia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Germany",
+      "iso2": "DE",
+      "currency": "EUR",
+      "centroid": [
+        10.5,
+        51.2
+      ],
+      "slug": "germany",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Ghana",
+      "iso2": "GH",
+      "currency": "GHS",
+      "centroid": [
+        -1,
+        7.9
+      ],
+      "slug": "ghana",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Greece",
+      "iso2": "GR",
+      "currency": "EUR",
+      "centroid": [
+        21.8,
+        39.1
+      ],
+      "slug": "greece",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Greenland",
+      "iso2": "GL",
+      "currency": "DKK",
+      "centroid": [
+        -42,
+        72
+      ],
+      "slug": "greenland",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Guatemala",
+      "iso2": "GT",
+      "currency": "GTQ",
+      "centroid": [
+        -90.2,
+        15.8
+      ],
+      "slug": "guatemala",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Guinea",
+      "iso2": "GN",
+      "currency": "GNF",
+      "centroid": [
+        -11.3,
+        11
+      ],
+      "slug": "guinea",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Guinea-Bissau",
+      "iso2": "GW",
+      "currency": "XOF",
+      "centroid": [
+        -15.2,
+        11.8
+      ],
+      "slug": "guinea-bissau",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Guyana",
+      "iso2": "GY",
+      "currency": "GYD",
+      "centroid": [
+        -59,
+        5
+      ],
+      "slug": "guyana",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Haiti",
+      "iso2": "HT",
+      "currency": "HTG",
+      "centroid": [
+        -72.3,
+        18.9
+      ],
+      "slug": "haiti",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Honduras",
+      "iso2": "HN",
+      "currency": "HNL",
+      "centroid": [
+        -86.6,
+        15.2
+      ],
+      "slug": "honduras",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Hong Kong",
+      "iso2": "HK",
+      "currency": "HKD",
+      "centroid": [
+        114.2,
+        22.4
+      ],
+      "slug": "hong-kong",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Hungary",
+      "iso2": "HU",
+      "currency": "HUF",
+      "centroid": [
+        19.5,
+        47.2
+      ],
+      "slug": "hungary",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Iceland",
+      "iso2": "IS",
+      "currency": "ISK",
+      "centroid": [
+        -19,
+        65
+      ],
+      "slug": "iceland",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "India",
+      "iso2": "IN",
+      "currency": "INR",
+      "centroid": [
+        78.9,
+        20.6
+      ],
+      "slug": "india",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Indonesia",
+      "iso2": "ID",
+      "currency": "IDR",
+      "centroid": [
+        113.9,
+        -0.8
+      ],
+      "slug": "indonesia",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Iran",
+      "iso2": "IR",
+      "currency": "IRR",
+      "centroid": [
+        53.7,
+        32.4
+      ],
+      "slug": "iran",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Iraq",
+      "iso2": "IQ",
+      "currency": "IQD",
+      "centroid": [
+        43.7,
+        33.2
+      ],
+      "slug": "iraq",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Ireland",
+      "iso2": "IE",
+      "currency": "EUR",
+      "centroid": [
+        -8.2,
+        53.4
+      ],
+      "slug": "ireland",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Israel",
+      "iso2": "IL",
+      "currency": "ILS",
+      "centroid": [
+        34.9,
+        31.5
+      ],
+      "slug": "israel",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Italy",
+      "iso2": "IT",
+      "currency": "EUR",
+      "centroid": [
+        12.6,
+        42.5
+      ],
+      "slug": "italy",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Ivory Coast",
+      "iso2": "CI",
+      "currency": "XOF",
+      "centroid": [
+        -5.6,
+        7.5
+      ],
+      "slug": "ivory-coast",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Jamaica",
+      "iso2": "JM",
+      "currency": "JMD",
+      "centroid": [
+        -77.3,
+        18.1
+      ],
+      "slug": "jamaica",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Japan",
+      "iso2": "JP",
+      "currency": "JPY",
+      "centroid": [
+        138.3,
+        36.2
+      ],
+      "slug": "japan",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Jordan",
+      "iso2": "JO",
+      "currency": "JOD",
+      "centroid": [
+        36.2,
+        30.6
+      ],
+      "slug": "jordan",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Kazakhstan",
+      "iso2": "KZ",
+      "currency": "KZT",
+      "centroid": [
+        66.9,
+        48
+      ],
+      "slug": "kazakhstan",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Kenya",
+      "iso2": "KE",
+      "currency": "KES",
+      "centroid": [
+        37.9,
+        0
+      ],
+      "slug": "kenya",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Kosovo",
+      "iso2": "XK",
+      "currency": "EUR",
+      "centroid": [
+        20.9,
+        42.6
+      ],
+      "slug": "kosovo",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Kuwait",
+      "iso2": "KW",
+      "currency": "KWD",
+      "centroid": [
+        47.5,
+        29.3
+      ],
+      "slug": "kuwait",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Laos",
+      "iso2": "LA",
+      "currency": "LAK",
+      "centroid": [
+        103.9,
+        17.4
+      ],
+      "slug": "laos",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Latvia",
+      "iso2": "LV",
+      "currency": "EUR",
+      "centroid": [
+        24.9,
+        56.9
+      ],
+      "slug": "latvia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Lebanon",
+      "iso2": "LB",
+      "currency": "LBP",
+      "centroid": [
+        35.9,
+        33.9
+      ],
+      "slug": "lebanon",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Lesotho",
+      "iso2": "LS",
+      "currency": "LSL",
+      "centroid": [
+        28.2,
+        -29.6
+      ],
+      "slug": "lesotho",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Liberia",
+      "iso2": "LR",
+      "currency": "LRD",
+      "centroid": [
+        -9.4,
+        6.4
+      ],
+      "slug": "liberia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Libya",
+      "iso2": "LY",
+      "currency": "LYD",
+      "centroid": [
+        17.2,
+        27
+      ],
+      "slug": "libya",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Liechtenstein",
+      "iso2": "LI",
+      "currency": "CHF",
+      "centroid": [
+        9.5,
+        47.2
+      ],
+      "slug": "liechtenstein",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Lithuania",
+      "iso2": "LT",
+      "currency": "EUR",
+      "centroid": [
+        23.9,
+        55.2
+      ],
+      "slug": "lithuania",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Luxembourg",
+      "iso2": "LU",
+      "currency": "EUR",
+      "centroid": [
+        6.1,
+        49.8
+      ],
+      "slug": "luxembourg",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Madagascar",
+      "iso2": "MG",
+      "currency": "MGA",
+      "centroid": [
+        46.9,
+        -19.4
+      ],
+      "slug": "madagascar",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Malawi",
+      "iso2": "MW",
+      "currency": "MWK",
+      "centroid": [
+        34.3,
+        -13.3
+      ],
+      "slug": "malawi",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Malaysia",
+      "iso2": "MY",
+      "currency": "MYR",
+      "centroid": [
+        109.7,
+        4.2
+      ],
+      "slug": "malaysia",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Mali",
+      "iso2": "ML",
+      "currency": "XOF",
+      "centroid": [
+        -2,
+        17.6
+      ],
+      "slug": "mali",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Mauritania",
+      "iso2": "MR",
+      "currency": "MRU",
+      "centroid": [
+        -10.9,
+        20.3
+      ],
+      "slug": "mauritania",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Mexico",
+      "iso2": "MX",
+      "currency": "MXN",
+      "centroid": [
+        -102.6,
+        23.6
+      ],
+      "slug": "mexico",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Moldova",
+      "iso2": "MD",
+      "currency": "MDL",
+      "centroid": [
+        28.4,
+        47.4
+      ],
+      "slug": "moldova",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Mongolia",
+      "iso2": "MN",
+      "currency": "MNT",
+      "centroid": [
+        103.8,
+        46.9
+      ],
+      "slug": "mongolia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Montenegro",
+      "iso2": "ME",
+      "currency": "EUR",
+      "centroid": [
+        19.4,
+        42.7
+      ],
+      "slug": "montenegro",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Montserrat",
+      "iso2": "MS",
+      "currency": "XCD",
+      "centroid": [
+        -62.2,
+        16.7
+      ],
+      "slug": "montserrat",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Morocco",
+      "iso2": "MA",
+      "currency": "MAD",
+      "centroid": [
+        -7.1,
+        31.8
+      ],
+      "slug": "morocco",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Mozambique",
+      "iso2": "MZ",
+      "currency": "MZN",
+      "centroid": [
+        35.5,
+        -18.7
+      ],
+      "slug": "mozambique",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Myanmar",
+      "iso2": "MM",
+      "currency": "MMK",
+      "centroid": [
+        96.7,
+        17.1
+      ],
+      "slug": "myanmar",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Namibia",
+      "iso2": "NA",
+      "currency": "NAD",
+      "centroid": [
+        18.5,
+        -22
+      ],
+      "slug": "namibia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Nepal",
+      "iso2": "NP",
+      "currency": "NPR",
+      "centroid": [
+        84.1,
+        28.4
+      ],
+      "slug": "nepal",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "NL",
+      "currency": "EUR",
+      "centroid": [
+        5.3,
+        52.1
+      ],
+      "slug": "netherlands",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "New Caledonia",
+      "iso2": "NC",
+      "currency": "XPF",
+      "centroid": [
+        165.6,
+        -20.9
+      ],
+      "slug": "new-caledonia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "New Zealand",
+      "iso2": "NZ",
+      "currency": "NZD",
+      "centroid": [
+        172,
+        -42
+      ],
+      "slug": "new-zealand",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Nicaragua",
+      "iso2": "NI",
+      "currency": "NIO",
+      "centroid": [
+        -85.2,
+        12.9
+      ],
+      "slug": "nicaragua",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Niger",
+      "iso2": "NE",
+      "currency": "XOF",
+      "centroid": [
+        8.1,
+        16.1
+      ],
+      "slug": "niger",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Nigeria",
+      "iso2": "NG",
+      "currency": "NGN",
+      "centroid": [
+        8.7,
+        9.1
+      ],
+      "slug": "nigeria",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "North Korea",
+      "iso2": "KP",
+      "currency": "KPW",
+      "centroid": [
+        127.5,
+        40.3
+      ],
+      "slug": "north-korea",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "North Macedonia",
+      "iso2": "MK",
+      "currency": "MKD",
+      "centroid": [
+        21.7,
+        41.6
+      ],
+      "slug": "north-macedonia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Norway",
+      "iso2": "NO",
+      "currency": "NOK",
+      "centroid": [
+        8.5,
+        60.5
+      ],
+      "slug": "norway",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Oman",
+      "iso2": "OM",
+      "currency": "OMR",
+      "centroid": [
+        57.6,
+        21.5
+      ],
+      "slug": "oman",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Pakistan",
+      "iso2": "PK",
+      "currency": "PKR",
+      "centroid": [
+        69.3,
+        30.4
+      ],
+      "slug": "pakistan",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Palestine",
+      "iso2": "PS",
+      "currency": "ILS",
+      "centroid": [
+        35.2,
+        31.9
+      ],
+      "slug": "palestine",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Panama",
+      "iso2": "PA",
+      "currency": "USD",
+      "centroid": [
+        -80.8,
+        8.5
+      ],
+      "slug": "panama",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Papua New Guinea",
+      "iso2": "PG",
+      "currency": "PGK",
+      "centroid": [
+        143.9,
+        -6.3
+      ],
+      "slug": "papua-new-guinea",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Peru",
+      "iso2": "PE",
+      "currency": "PEN",
+      "centroid": [
+        -75,
+        -9.2
+      ],
+      "slug": "peru",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Philippines",
+      "iso2": "PH",
+      "currency": "PHP",
+      "centroid": [
+        121.8,
+        12.9
+      ],
+      "slug": "philippines",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Poland",
+      "iso2": "PL",
+      "currency": "PLN",
+      "centroid": [
+        19.1,
+        52.1
+      ],
+      "slug": "poland",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Portugal",
+      "iso2": "PT",
+      "currency": "EUR",
+      "centroid": [
+        -8.2,
+        39.4
+      ],
+      "slug": "portugal",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Qatar",
+      "iso2": "QA",
+      "currency": "QAR",
+      "centroid": [
+        51.2,
+        25.4
+      ],
+      "slug": "qatar",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Republic of Congo",
+      "iso2": "CG",
+      "currency": "XAF",
+      "centroid": [
+        15.8,
+        -0.2
+      ],
+      "slug": "republic-of-congo",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Romania",
+      "iso2": "RO",
+      "currency": "RON",
+      "centroid": [
+        24.9,
+        45.9
+      ],
+      "slug": "romania",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Russia",
+      "iso2": "RU",
+      "currency": "RUB",
+      "centroid": [
+        99,
+        61.5
+      ],
+      "slug": "russia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Rwanda",
+      "iso2": "RW",
+      "currency": "RWF",
+      "centroid": [
+        29.9,
+        -1.9
+      ],
+      "slug": "rwanda",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Samoa",
+      "iso2": "WS",
+      "currency": "WST",
+      "centroid": [
+        -172.5,
+        -13.8
+      ],
+      "slug": "samoa",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Saudi Arabia",
+      "iso2": "SA",
+      "currency": "SAR",
+      "centroid": [
+        45.1,
+        24.2
+      ],
+      "slug": "saudi-arabia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Senegal",
+      "iso2": "SN",
+      "currency": "XOF",
+      "centroid": [
+        -14.5,
+        14.5
+      ],
+      "slug": "senegal",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Serbia",
+      "iso2": "RS",
+      "currency": "RSD",
+      "centroid": [
+        21,
+        44
+      ],
+      "slug": "serbia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Sierra Leone",
+      "iso2": "SL",
+      "currency": "SLL",
+      "centroid": [
+        -11.8,
+        8.5
+      ],
+      "slug": "sierra-leone",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Slovakia",
+      "iso2": "SK",
+      "currency": "EUR",
+      "centroid": [
+        19.7,
+        48.7
+      ],
+      "slug": "slovakia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Slovenia",
+      "iso2": "SI",
+      "currency": "EUR",
+      "centroid": [
+        14.8,
+        46.1
+      ],
+      "slug": "slovenia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Solomon Islands",
+      "iso2": "SB",
+      "currency": "SBD",
+      "centroid": [
+        160.2,
+        -9.6
+      ],
+      "slug": "solomon-islands",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Somalia",
+      "iso2": "SO",
+      "currency": "SOS",
+      "centroid": [
+        46.2,
+        6.1
+      ],
+      "slug": "somalia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "South Africa",
+      "iso2": "ZA",
+      "currency": "ZAR",
+      "centroid": [
+        25.1,
+        -29
+      ],
+      "slug": "south-africa",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "South Korea",
+      "iso2": "KR",
+      "currency": "KRW",
+      "centroid": [
+        127.8,
+        36.5
+      ],
+      "slug": "south-korea",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "South Sudan",
+      "iso2": "SS",
+      "currency": "SSP",
+      "centroid": [
+        31.3,
+        7
+      ],
+      "slug": "south-sudan",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Spain",
+      "iso2": "ES",
+      "currency": "EUR",
+      "centroid": [
+        -3.7,
+        40.2
+      ],
+      "slug": "spain",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Sri Lanka",
+      "iso2": "LK",
+      "currency": "LKR",
+      "centroid": [
+        80.7,
+        7.9
+      ],
+      "slug": "sri-lanka",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Sudan",
+      "iso2": "SD",
+      "currency": "SDG",
+      "centroid": [
+        30.2,
+        15.9
+      ],
+      "slug": "sudan",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Suriname",
+      "iso2": "SR",
+      "currency": "SRD",
+      "centroid": [
+        -56,
+        4
+      ],
+      "slug": "suriname",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Sweden",
+      "iso2": "SE",
+      "currency": "SEK",
+      "centroid": [
+        15.2,
+        62.2
+      ],
+      "slug": "sweden",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "CH",
+      "currency": "CHF",
+      "centroid": [
+        8.2,
+        46.8
+      ],
+      "slug": "switzerland",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Syria",
+      "iso2": "SY",
+      "currency": "SYP",
+      "centroid": [
+        38.3,
+        35
+      ],
+      "slug": "syria",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Taiwan",
+      "iso2": "TW",
+      "currency": "TWD",
+      "centroid": [
+        120.9,
+        23.7
+      ],
+      "slug": "taiwan",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Tajikistan",
+      "iso2": "TJ",
+      "currency": "TJS",
+      "centroid": [
+        71.3,
+        38.9
+      ],
+      "slug": "tajikistan",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Tanzania",
+      "iso2": "TZ",
+      "currency": "TZS",
+      "centroid": [
+        34.9,
+        -6.4
+      ],
+      "slug": "tanzania",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Thailand",
+      "iso2": "TH",
+      "currency": "THB",
+      "centroid": [
+        101,
+        15.9
+      ],
+      "slug": "thailand",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Timor-Leste",
+      "iso2": "TL",
+      "currency": "USD",
+      "centroid": [
+        125.7,
+        -8.8
+      ],
+      "slug": "timor-leste",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Togo",
+      "iso2": "TG",
+      "currency": "XOF",
+      "centroid": [
+        0.8,
+        8.6
+      ],
+      "slug": "togo",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "iso2": "TT",
+      "currency": "TTD",
+      "centroid": [
+        -61.2,
+        10.7
+      ],
+      "slug": "trinidad-and-tobago",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Tunisia",
+      "iso2": "TN",
+      "currency": "TND",
+      "centroid": [
+        9.5,
+        33.9
+      ],
+      "slug": "tunisia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Turkey",
+      "iso2": "TR",
+      "currency": "TRY",
+      "centroid": [
+        35.2,
+        39.1
+      ],
+      "slug": "turkey",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Turkmenistan",
+      "iso2": "TM",
+      "currency": "TMT",
+      "centroid": [
+        58.4,
+        39
+      ],
+      "slug": "turkmenistan",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "UAE",
+      "iso2": "AE",
+      "currency": "AED",
+      "centroid": [
+        53.8,
+        24
+      ],
+      "slug": "uae",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Uganda",
+      "iso2": "UG",
+      "currency": "UGX",
+      "centroid": [
+        32.3,
+        1.4
+      ],
+      "slug": "uganda",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Ukraine",
+      "iso2": "UA",
+      "currency": "UAH",
+      "centroid": [
+        31.2,
+        49
+      ],
+      "slug": "ukraine",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "GB",
+      "currency": "GBP",
+      "centroid": [
+        -3.4,
+        55.4
+      ],
+      "slug": "united-kingdom",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "United States",
+      "iso2": "US",
+      "currency": "USD",
+      "centroid": [
+        -99.1,
+        38.5
+      ],
+      "slug": "united-states",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Uruguay",
+      "iso2": "UY",
+      "currency": "UYU",
+      "centroid": [
+        -56,
+        -32.5
+      ],
+      "slug": "uruguay",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Uzbekistan",
+      "iso2": "UZ",
+      "currency": "UZS",
+      "centroid": [
+        63.9,
+        41.4
+      ],
+      "slug": "uzbekistan",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Vanuatu",
+      "iso2": "VU",
+      "currency": "VUV",
+      "centroid": [
+        166.9,
+        -15.4
+      ],
+      "slug": "vanuatu",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Venezuela",
+      "iso2": "VE",
+      "currency": "VES",
+      "centroid": [
+        -66.6,
+        6.4
+      ],
+      "slug": "venezuela",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Vietnam",
+      "iso2": "VN",
+      "currency": "VND",
+      "centroid": [
+        108.3,
+        14.1
+      ],
+      "slug": "vietnam",
+      "dedicatedProviders": true
+    },
+    {
+      "name": "Western Sahara",
+      "iso2": "EH",
+      "currency": "MAD",
+      "centroid": [
+        -13,
+        24.5
+      ],
+      "slug": "western-sahara",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Yemen",
+      "iso2": "YE",
+      "currency": "YER",
+      "centroid": [
+        47.6,
+        15.9
+      ],
+      "slug": "yemen",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Zambia",
+      "iso2": "ZM",
+      "currency": "ZMW",
+      "centroid": [
+        27.8,
+        -13.1
+      ],
+      "slug": "zambia",
+      "dedicatedProviders": false
+    },
+    {
+      "name": "Zimbabwe",
+      "iso2": "ZW",
+      "currency": "ZWL",
+      "centroid": [
+        29.2,
+        -19
+      ],
+      "slug": "zimbabwe",
+      "dedicatedProviders": false
+    }
+  ],
+  "currencies": {
+    "Afghanistan": "AFN",
+    "Albania": "ALL",
+    "Algeria": "DZD",
+    "Angola": "AOA",
+    "Argentina": "ARS",
+    "Australia": "AUD",
+    "Austria": "EUR",
+    "Bangladesh": "BDT",
+    "Belgium": "EUR",
+    "Bhutan": "BTN",
+    "Bolivia": "BOB",
+    "Brazil": "BRL",
+    "Bulgaria": "BGN",
+    "Myanmar": "MMK",
+    "Cambodia": "KHR",
+    "Cameroon": "XAF",
+    "Canada": "CAD",
+    "Sri Lanka": "LKR",
+    "Chile": "CLP",
+    "China": "CNY",
+    "Taiwan": "TWD",
+    "Colombia": "COP",
+    "Republic of Congo": "XAF",
+    "DR Congo": "CDF",
+    "Costa Rica": "CRC",
+    "Croatia": "EUR",
+    "Cuba": "CUP",
+    "Cyprus": "EUR",
+    "Czech Republic": "CZK",
+    "Denmark": "DKK",
+    "Dominican Republic": "DOP",
+    "Ecuador": "USD",
+    "Egypt": "EGP",
+    "El Salvador": "USD",
+    "Ethiopia": "ETB",
+    "Finland": "EUR",
+    "France": "EUR",
+    "Gabon": "XAF",
+    "Germany": "EUR",
+    "Ghana": "GHS",
+    "Greece": "EUR",
+    "Guatemala": "GTQ",
+    "Guinea": "GNF",
+    "Haiti": "HTG",
+    "Honduras": "HNL",
+    "Hungary": "HUF",
+    "India": "INR",
+    "Indonesia": "IDR",
+    "Iran": "IRR",
+    "Iraq": "IQD",
+    "Ireland": "EUR",
+    "Israel": "ILS",
+    "Italy": "EUR",
+    "Jamaica": "JMD",
+    "Japan": "JPY",
+    "Jordan": "JOD",
+    "Kazakhstan": "KZT",
+    "Kenya": "KES",
+    "North Korea": "KPW",
+    "South Korea": "KRW",
+    "Kuwait": "KWD",
+    "Laos": "LAK",
+    "Lebanon": "LBP",
+    "Lesotho": "LSL",
+    "Liberia": "LRD",
+    "Libya": "LYD",
+    "Lithuania": "EUR",
+    "Luxembourg": "EUR",
+    "Madagascar": "MGA",
+    "Malawi": "MWK",
+    "Malaysia": "MYR",
+    "Mali": "XOF",
+    "Mexico": "MXN",
+    "Mongolia": "MNT",
+    "Morocco": "MAD",
+    "Mozambique": "MZN",
+    "Namibia": "NAD",
+    "Nepal": "NPR",
+    "Netherlands": "EUR",
+    "New Zealand": "NZD",
+    "Nicaragua": "NIO",
+    "Niger": "XOF",
+    "Nigeria": "NGN",
+    "Norway": "NOK",
+    "Pakistan": "PKR",
+    "Panama": "USD",
+    "Papua New Guinea": "PGK",
+    "Peru": "PEN",
+    "Philippines": "PHP",
+    "Poland": "PLN",
+    "Portugal": "EUR",
+    "Qatar": "QAR",
+    "Romania": "RON",
+    "Russia": "RUB",
+    "Rwanda": "RWF",
+    "Saudi Arabia": "SAR",
+    "Senegal": "XOF",
+    "Sierra Leone": "SLL",
+    "Slovakia": "EUR",
+    "Slovenia": "EUR",
+    "Somalia": "SOS",
+    "South Africa": "ZAR",
+    "Zimbabwe": "ZWL",
+    "Spain": "EUR",
+    "Sudan": "SDG",
+    "Suriname": "SRD",
+    "Sweden": "SEK",
+    "Switzerland": "CHF",
+    "Syria": "SYP",
+    "Tajikistan": "TJS",
+    "Tanzania": "TZS",
+    "Thailand": "THB",
+    "Togo": "XOF",
+    "Trinidad and Tobago": "TTD",
+    "Tunisia": "TND",
+    "Turkey": "TRY",
+    "UAE": "AED",
+    "Uganda": "UGX",
+    "Ukraine": "UAH",
+    "United Kingdom": "GBP",
+    "United States": "USD",
+    "Uruguay": "UYU",
+    "Uzbekistan": "UZS",
+    "Venezuela": "VES",
+    "Vietnam": "VND",
+    "Yemen": "YER",
+    "Zambia": "ZMW",
+    "Falkland Islands": "FKP",
+    "Botswana": "BWP",
+    "Burundi": "BIF",
+    "Equatorial Guinea": "XAF",
+    "Eritrea": "ERN",
+    "Georgia": "GEL",
+    "Palestine": "ILS",
+    "Greenland": "DKK",
+    "Guyana": "GYD",
+    "Iceland": "ISK",
+    "Kosovo": "EUR",
+    "New Caledonia": "XPF",
+    "South Sudan": "SSP",
+    "Azerbaijan": "AZN",
+    "Armenia": "AMD",
+    "Solomon Islands": "SBD",
+    "Belarus": "BYN",
+    "Central African Republic": "XAF",
+    "Estonia": "EUR",
+    "Fiji": "FJD",
+    "Hong Kong": "HKD",
+    "Latvia": "EUR",
+    "Mauritania": "MRU",
+    "Moldova": "MDL",
+    "Montenegro": "EUR",
+    "Vanuatu": "VUV",
+    "Timor-Leste": "USD",
+    "Western Sahara": "MAD",
+    "Turkmenistan": "TMT",
+    "North Macedonia": "MKD",
+    "Bosnia and Herzegovina": "BAM",
+    "Chad": "XAF",
+    "Gambia": "GMD",
+    "Ivory Coast": "XOF",
+    "Liechtenstein": "CHF",
+    "Montserrat": "XCD",
+    "Oman": "OMR",
+    "Guinea-Bissau": "XOF",
+    "Anguilla": "XCD",
+    "Serbia": "RSD",
+    "Burkina Faso": "XOF",
+    "Samoa": "WST"
+  },
+  "mno": {
+    "United States": {
+      "mno": "T-Mobile US",
+      "subs": "146 million",
+      "share": "34%",
+      "outflow": "$68B",
+      "note": "T-Mobile leads in net subscriber adds (2024); Verizon (144M) and AT&T (115M) follow. US is the world's #1 remittance sender."
+    },
+    "China": {
+      "mno": "China Mobile",
+      "subs": "1.004 billion",
+      "share": "57%",
+      "outflow": "$18B",
+      "note": "China Mobile crossed 1 billion subscribers in Q2 2024. Inflows mainly from diaspora in US, Canada, Australia."
+    },
+    "India": {
+      "mno": "Jio (Reliance)",
+      "subs": "482 million",
+      "share": "38%",
+      "outflow": "$7.5B",
+      "note": "India is the world's #1 remittance recipient for 16 years. Jio leads with 482M; Airtel (395M) is a fast-growing rival."
+    },
+    "Brazil": {
+      "mno": "Vivo (Telefónica)",
+      "subs": "96 million",
+      "share": "33%",
+      "outflow": "$2.1B",
+      "note": "Vivo leads Brazil ahead of Claro and TIM. Inflows arrive mainly from the US, Japan, and Portugal."
+    },
+    "Russia": {
+      "mno": "MTS (Mobile TeleSystems)",
+      "subs": "81 million",
+      "share": "30%",
+      "outflow": "$14B",
+      "note": "MTS leads the Big Three despite geopolitical disruption. Major sender to CIS nations."
+    },
+    "Japan": {
+      "mno": "NTT Docomo",
+      "subs": "88 million",
+      "share": "37%",
+      "outflow": "$3.6B",
+      "note": "NTT Docomo dominates Japan's premium mobile market; sends remittances to Philippines, Brazil, and Vietnam."
+    },
+    "Germany": {
+      "mno": "Deutsche Telekom",
+      "subs": "47 million",
+      "share": "38%",
+      "outflow": "$24B",
+      "note": "Europe's largest remittance sender, primarily to Turkey, Poland, Romania."
+    },
+    "United Kingdom": {
+      "mno": "EE (BT Group)",
+      "subs": "35 million",
+      "share": "29%",
+      "outflow": "$25B",
+      "note": "Major flows to India, Nigeria, Pakistan, Ghana. EE leads; MVNOs gained 1.6M UK subscribers in 2024."
+    },
+    "France": {
+      "mno": "Orange",
+      "subs": "32 million",
+      "share": "38%",
+      "outflow": "$13B",
+      "note": "Large flows to Morocco, Algeria, Senegal, Sub-Saharan Africa. Orange leads both in France and across Africa."
+    },
+    "Mexico": {
+      "mno": "Telcel (América Móvil)",
+      "subs": "82 million",
+      "share": "62%",
+      "outflow": "$1.7B",
+      "note": "Mexico received $68B in remittances in 2024, the world's 2nd largest recipient. Telcel's dominance is unmatched in LatAm."
+    },
+    "Nigeria": {
+      "mno": "MTN Nigeria",
+      "subs": "79 million",
+      "share": "38%",
+      "outflow": "$520M",
+      "note": "Nigeria hit a 5-year remittance high in 2024 following FX reforms. MTN leads Airtel, Glo, and 9mobile."
+    },
+    "Pakistan": {
+      "mno": "Jazz (Veon)",
+      "subs": "72 million",
+      "share": "37%",
+      "outflow": "$820M",
+      "note": "Received ~$33B in 2024. Exchange rate stabilisation boosted formal flows. Jazz leads ahead of Telenor and Zong."
+    },
+    "Bangladesh": {
+      "mno": "Grameenphone (Telenor)",
+      "subs": "86 million",
+      "share": "44%",
+      "outflow": "$415M",
+      "note": "Received ~$22B in 2024. Policy incentives redirected hundi flows to formal banking."
+    },
+    "Philippines": {
+      "mno": "Smart Communications (PLDT)",
+      "subs": "73 million",
+      "share": "54%",
+      "outflow": "$620M",
+      "note": "Received ~$40B in 2024. Smart/PLDT is a confirmed Telcoin MNO partner, enabling direct wallet delivery for international transfers."
+    },
+    "Egypt": {
+      "mno": "Vodafone Egypt",
+      "subs": "47 million",
+      "share": "37%",
+      "outflow": "$940M",
+      "note": "Record ~$28B in 2024 after the March 2024 FX reform closed the official-parallel rate gap."
+    },
+    "Vietnam": {
+      "mno": "Viettel",
+      "subs": "120 million",
+      "share": "50%",
+      "outflow": "$720M",
+      "note": "Received ~$16B in 2024. Viettel is state-owned, operates in 11 countries."
+    },
+    "Ethiopia": {
+      "mno": "Ethio Telecom",
+      "subs": "74 million",
+      "share": "97%",
+      "outflow": "$205M",
+      "note": "Ethio Telecom near-monopoly; Safaricom Ethiopia entered 2022. Diaspora in US and Europe drive ~$5.5B in inflows."
+    },
+    "Turkey": {
+      "mno": "Turkcell",
+      "subs": "37 million",
+      "share": "41%",
+      "outflow": "$2.0B",
+      "note": "Turkcell is dominant. Turkish workers in Germany (~$2.8B) are the largest source of inward remittances."
+    },
+    "South Africa": {
+      "mno": "Vodacom",
+      "subs": "46 million",
+      "share": "43%",
+      "outflow": "$2.0B",
+      "note": "South Africa sends to Zimbabwe, Mozambique, Malawi, Lesotho. Vodacom leads ahead of MTN."
+    },
+    "Kenya": {
+      "mno": "Safaricom",
+      "subs": "45 million",
+      "share": "65%",
+      "outflow": "$310M",
+      "note": "Safaricom's M-Pesa is the world's leading mobile money platform. Received $4.2B in 2024."
+    },
+    "Ghana": {
+      "mno": "MTN Ghana",
+      "subs": "25 million",
+      "share": "45%",
+      "outflow": "$260M",
+      "note": "Received ~$4.9B in 2024. MTN Ghana leads with a strong mobile money ecosystem."
+    },
+    "Morocco": {
+      "mno": "Maroc Telecom",
+      "subs": "22.5 million",
+      "share": "42%",
+      "outflow": "$720M",
+      "note": "Received ~$11.8B in 2024 (~8% of GDP). Mainly from diaspora in France, Spain, Italy, Belgium."
+    },
+    "Ukraine": {
+      "mno": "Kyivstar (Veon)",
+      "subs": "24 million",
+      "share": "43%",
+      "outflow": "$2.2B",
+      "note": "Received ~$20B in 2024 (~11% of GDP). Wartime displacement massively boosted inflows."
+    },
+    "Indonesia": {
+      "mno": "Telkomsel",
+      "subs": "158 million",
+      "share": "51%",
+      "outflow": "$3.2B",
+      "note": "Telkomsel dominates the world's 4th most populous nation. Large workforce in Malaysia and Gulf drives inflows."
+    },
+    "Malaysia": {
+      "mno": "Maxis",
+      "subs": "11 million",
+      "share": "24%",
+      "outflow": "$7.2B",
+      "note": "Malaysia is a confirmed Telcoin MNO-integrated market. Significant sender to Bangladesh, Indonesia, Nepal."
+    },
+    "Thailand": {
+      "mno": "AIS (Advanced Info Service)",
+      "subs": "44 million",
+      "share": "43%",
+      "outflow": "$3.9B",
+      "note": "AIS leads. Hosts millions of Cambodian and Myanmar migrants."
+    },
+    "Saudi Arabia": {
+      "mno": "STC (Saudi Telecom Co.)",
+      "subs": "43 million",
+      "share": "45%",
+      "outflow": "$38B",
+      "note": "World's 3rd largest remittance sender. Millions of South Asian and Arab migrant workers."
+    },
+    "UAE": {
+      "mno": "Etisalat (e&)",
+      "subs": "14 million",
+      "share": "52%",
+      "outflow": "$45B",
+      "note": "World's 2nd largest remittance sender. Expats make up ~88% of the population."
+    },
+    "Iran": {
+      "mno": "Hamrahe Aval (MCI)",
+      "subs": "63 million",
+      "share": "48%",
+      "outflow": "$620M",
+      "note": "MCI is state-owned and leads. US and EU sanctions heavily constrain formal remittance channels."
+    },
+    "Iraq": {
+      "mno": "Zain Iraq",
+      "subs": "16 million",
+      "share": "37%",
+      "outflow": "$820M",
+      "note": "Zain leads Iraq's fragmented market. Active remittance corridors run to Jordan, Turkey, Lebanon."
+    },
+    "Argentina": {
+      "mno": "Claro Argentina",
+      "subs": "22 million",
+      "share": "37%",
+      "outflow": "$800M",
+      "note": "Claro leads. Peso crisis drives significant informal and crypto-based remittance activity."
+    },
+    "Colombia": {
+      "mno": "Claro Colombia",
+      "subs": "31 million",
+      "share": "44%",
+      "outflow": "$950M",
+      "note": "Received ~$9.8B in 2024. Diaspora in the US, Spain, Chile are the primary senders."
+    },
+    "Peru": {
+      "mno": "Claro Perú",
+      "subs": "12.5 million",
+      "share": "35%",
+      "outflow": "$620M",
+      "note": "Claro Perú leads. Remittances ($4B+) arrive mainly from Chile, the US, and Spain."
+    },
+    "Venezuela": {
+      "mno": "Movistar Venezuela",
+      "subs": "9.5 million",
+      "share": "38%",
+      "outflow": "$310M",
+      "note": "Economic collapse pushed 7M+ Venezuelans abroad; diaspora remittances are now a critical income source."
+    },
+    "Ecuador": {
+      "mno": "Claro Ecuador",
+      "subs": "8.6 million",
+      "share": "44%",
+      "outflow": "$510M",
+      "note": "Received $4.4B in 2024. US, Spain, and Italy diaspora are the top senders."
+    },
+    "Guatemala": {
+      "mno": "Tigo Guatemala",
+      "subs": "9.6 million",
+      "share": "49%",
+      "outflow": "$410M",
+      "note": "Received $19B+ in 2024, nearly 20% of GDP, one of the world's highest ratios."
+    },
+    "Honduras": {
+      "mno": "Tigo Honduras",
+      "subs": "5.5 million",
+      "share": "46%",
+      "outflow": "$260M",
+      "note": "Remittances ($9B+) represent over 26% of GDP, among the highest globally."
+    },
+    "El Salvador": {
+      "mno": "Tigo El Salvador",
+      "subs": "3.9 million",
+      "share": "44%",
+      "outflow": "$205M",
+      "note": "Received $8.2B in 2024 (~24% of GDP). First country with Bitcoin as legal tender."
+    },
+    "Dominican Republic": {
+      "mno": "Claro DR",
+      "subs": "3.8 million",
+      "share": "44%",
+      "outflow": "$310M",
+      "note": "Received $10.4B in 2024. Large diaspora in New York City is the primary source."
+    },
+    "Haiti": {
+      "mno": "Digicel Haiti",
+      "subs": "4.2 million",
+      "share": "65%",
+      "outflow": "$105M",
+      "note": "Remittances (~$4B, ~37% of GDP) are Haiti's largest foreign income source."
+    },
+    "Jamaica": {
+      "mno": "Digicel Jamaica",
+      "subs": "2.9 million",
+      "share": "70%",
+      "outflow": "$205M",
+      "note": "Received ~$3.8B in 2024 (~20% of GDP). Large diaspora in US, UK, Canada."
+    },
+    "Nicaragua": {
+      "mno": "Claro Nicaragua",
+      "subs": "5.5 million",
+      "share": "52%",
+      "outflow": "$205M",
+      "note": "Received $4.5B+ in 2024 (~14% of GDP); surging as migration to US and Costa Rica accelerated."
+    },
+    "Bolivia": {
+      "mno": "Tigo Bolivia",
+      "subs": "8.4 million",
+      "share": "54%",
+      "outflow": "$305M",
+      "note": "Tigo leads. Large communities in Argentina, Brazil, and Spain send regular flows home."
+    },
+    "Nepal": {
+      "mno": "Ncell (Axiata)",
+      "subs": "18.5 million",
+      "share": "48%",
+      "outflow": "$310M",
+      "note": "Received ~$9.7B in 2024 (~22% of GDP). Migrant workforce concentrated in Qatar, UAE, and Malaysia."
+    },
+    "Sri Lanka": {
+      "mno": "Dialog Axiata",
+      "subs": "15.5 million",
+      "share": "44%",
+      "outflow": "$415M",
+      "note": "Received ~$6B in 2024. Vital to post-crisis recovery. Dialog Axiata is the clear market leader."
+    },
+    "Cambodia": {
+      "mno": "Cellcard",
+      "subs": "8.8 million",
+      "share": "36%",
+      "outflow": "$620M",
+      "note": "Both receives and sends remittances. Cellcard leads ahead of Smart and Metfone."
+    },
+    "Myanmar": {
+      "mno": "Telenor Myanmar",
+      "subs": "17 million",
+      "share": "37%",
+      "outflow": "$310M",
+      "note": "Political instability has driven mass migration; informal channels dominate."
+    },
+    "Senegal": {
+      "mno": "Orange Senegal",
+      "subs": "11.5 million",
+      "share": "43%",
+      "outflow": "$205M",
+      "note": "Remittances ~10% of GDP. Diaspora in France and Italy are the main senders ($2.7B+)."
+    },
+    "Rwanda": {
+      "mno": "MTN Rwanda",
+      "subs": "5.3 million",
+      "share": "47%",
+      "outflow": "$63M",
+      "note": "MTN leads Rwanda. Active fintech ecosystem helping reduce remittance transfer costs."
+    },
+    "Uganda": {
+      "mno": "MTN Uganda",
+      "subs": "18 million",
+      "share": "50%",
+      "outflow": "$155M",
+      "note": "MTN Uganda leads with strong mobile money penetration. Received $1.5B+ in 2024."
+    },
+    "Tanzania": {
+      "mno": "Vodacom Tanzania",
+      "subs": "18 million",
+      "share": "39%",
+      "outflow": "$185M",
+      "note": "Vodacom leads. M-Pesa Tanzania is key to receiving cross-border remittances."
+    },
+    "Mozambique": {
+      "mno": "Vodacom Mozambique",
+      "subs": "8.8 million",
+      "share": "42%",
+      "outflow": "$205M",
+      "note": "Vodacom leads. Large share of remittances ($625M) come from workers in South Africa."
+    },
+    "Zimbabwe": {
+      "mno": "Econet Wireless",
+      "subs": "12.5 million",
+      "share": "57%",
+      "outflow": "$105M",
+      "note": "Econet dominates. Received ~$1.7B in 2024 (~9% of GDP). Critical amid economic challenges."
+    },
+    "Zambia": {
+      "mno": "MTN Zambia",
+      "subs": "10 million",
+      "share": "44%",
+      "outflow": "$125M",
+      "note": "MTN leads ahead of Airtel. Small but growing remittance footprint ($190M)."
+    },
+    "Angola": {
+      "mno": "Unitel",
+      "subs": "14.5 million",
+      "share": "51%",
+      "outflow": "$830M",
+      "note": "Unitel dominates. Oil revenues dwarf remittances; inflows ($210M) are modest."
+    },
+    "Cameroon": {
+      "mno": "MTN Cameroon",
+      "subs": "11.5 million",
+      "share": "47%",
+      "outflow": "$185M",
+      "note": "MTN Cameroon leads. Diaspora in France and US are main senders (~$640M)."
+    },
+    "Somalia": {
+      "mno": "Hormuud Telecom",
+      "subs": "5.4 million",
+      "share": "55%",
+      "outflow": "$83M",
+      "note": "Remittances (~$2B, ~20% of GDP) are Somalia's economic lifeline. Hormuud's EVC Plus dominates."
+    },
+    "Jordan": {
+      "mno": "Zain Jordan",
+      "subs": "4.2 million",
+      "share": "37%",
+      "outflow": "$1.9B",
+      "note": "Received ~$3.9B in 2024. Hosts large refugee populations; Gulf workers are the main senders."
+    },
+    "Lebanon": {
+      "mno": "touch (MTC)",
+      "subs": "2.5 million",
+      "share": "52%",
+      "outflow": "$620M",
+      "note": "Received ~$6.8B in 2024 (~20% of GDP). Lifeline amid deep economic and political crisis."
+    },
+    "Tunisia": {
+      "mno": "Tunisie Telecom",
+      "subs": "8 million",
+      "share": "36%",
+      "outflow": "$415M",
+      "note": "Tunisie Telecom leads. Large diaspora in France and Italy send regular flows ($2.4B)."
+    },
+    "Algeria": {
+      "mno": "Mobilis (ATM)",
+      "subs": "21.5 million",
+      "share": "35%",
+      "outflow": "$1.3B",
+      "note": "Mobilis leads Algeria. Large diaspora in France is the primary remittance source (~$2.5B)."
+    },
+    "Kazakhstan": {
+      "mno": "Kcell",
+      "subs": "10 million",
+      "share": "38%",
+      "outflow": "$1.9B",
+      "note": "Sends significant remittances to Kyrgyzstan and Tajikistan. Kcell leads the market."
+    },
+    "Uzbekistan": {
+      "mno": "Ucell (Coscom)",
+      "subs": "12.5 million",
+      "share": "35%",
+      "outflow": "$820M",
+      "note": "Central Asia's top remittance recipient (~$16B in 2024, ~15% of GDP). Mainly from workers in Russia."
+    },
+    "Tajikistan": {
+      "mno": "Tcell",
+      "subs": "4.8 million",
+      "share": "42%",
+      "outflow": "$310M",
+      "note": "One of the world's highest remittance-to-GDP ratios (~35%). Most flows from workers in Russia."
+    },
+    "Qatar": {
+      "mno": "Ooredoo Qatar",
+      "subs": "3.0 million",
+      "share": "52%",
+      "outflow": "$14.5B",
+      "note": "Major sender; South Asian migrant workers vastly outnumber Qatari citizens (~90% expat population)."
+    },
+    "Kuwait": {
+      "mno": "Zain Kuwait",
+      "subs": "3.7 million",
+      "share": "44%",
+      "outflow": "$14.5B",
+      "note": "One of the world's top per-capita senders. Large expat workforce sends money to South Asia and Egypt."
+    },
+    "Israel": {
+      "mno": "Cellcom",
+      "subs": "2.7 million",
+      "share": "23%",
+      "outflow": "$2.2B",
+      "note": "Cellcom leads Israel's competitive market. Israel both receives (diaspora) and sends (migrant worker wages)."
+    },
+    "Syria": {
+      "mno": "Syriatel",
+      "subs": "7.6 million",
+      "share": "61%",
+      "outflow": "$310M",
+      "note": "Large Syrian diaspora in Germany, Turkey, Lebanon, and Gulf send vital flows to war-affected families."
+    },
+    "Yemen": {
+      "mno": "Yemen Mobile",
+      "subs": "9.2 million",
+      "share": "38%",
+      "outflow": "$205M",
+      "note": "Received ~$3.9B in 2024. Critical amid conflict. Yemen Mobile leads despite severe damage."
+    },
+    "Poland": {
+      "mno": "Play (P4)",
+      "subs": "15.2 million",
+      "share": "28%",
+      "outflow": "$3.9B",
+      "note": "Received ~$9.8B in 2024 from Poles in UK and Germany. Play leads very competitive market."
+    },
+    "Romania": {
+      "mno": "Orange Romania",
+      "subs": "11 million",
+      "share": "34%",
+      "outflow": "$1.3B",
+      "note": "Top EU remittance recipient (~$10B). Large diaspora in Italy, Spain, Germany, UK."
+    },
+    "South Korea": {
+      "mno": "SK Telecom",
+      "subs": "32 million",
+      "share": "42%",
+      "outflow": "$4.2B",
+      "note": "SK Telecom leads South Korea's advanced 5G market. Sends remittances across Southeast Asia."
+    },
+    "Australia": {
+      "mno": "Telstra",
+      "subs": "21 million",
+      "share": "42%",
+      "outflow": "$5.5B",
+      "note": "Telstra leads. Australia is a confirmed Telcoin active market. Significant sender to Philippines, India, and Pacific Islands."
+    },
+    "Canada": {
+      "mno": "Bell Canada",
+      "subs": "10.8 million",
+      "share": "27%",
+      "outflow": "$25B",
+      "note": "Major sender to India and Philippines from large South Asian and Filipino diaspora. Canada is a confirmed Telcoin active sending market."
+    },
+    "Spain": {
+      "mno": "Movistar (Telefónica)",
+      "subs": "17.5 million",
+      "share": "27%",
+      "outflow": "$12.5B",
+      "note": "Large Latin American immigrant population drives outflows."
+    },
+    "Italy": {
+      "mno": "TIM (Telecom Italia)",
+      "subs": "30 million",
+      "share": "28%",
+      "outflow": "$10B",
+      "note": "Top sender to Romania, Morocco, Bangladesh. TIM competes with Vodafone and Wind Tre."
+    },
+    "Portugal": {
+      "mno": "MEO (Altice Portugal)",
+      "subs": "7.9 million",
+      "share": "44%",
+      "outflow": "$3.2B",
+      "note": "Large diaspora in France, Switzerland, Luxembourg, Angola send substantial inflows."
+    },
+    "Netherlands": {
+      "mno": "T-Mobile NL",
+      "subs": "5.8 million",
+      "share": "32%",
+      "outflow": "$6.1B",
+      "note": "T-Mobile NL overtook KPN as market leader in 2024. Sends to Morocco, Turkey, Suriname."
+    },
+    "Belgium": {
+      "mno": "Proximus",
+      "subs": "5.4 million",
+      "share": "38%",
+      "outflow": "$4.7B",
+      "note": "Proximus is Belgium's incumbent. Large Moroccan and Congolese diaspora receive Belgian remittances."
+    },
+    "Sweden": {
+      "mno": "Telia Sweden",
+      "subs": "6.4 million",
+      "share": "35%",
+      "outflow": "$2.4B",
+      "note": "Telia leads. Significant flows to Somalia, Iraq, Syria from diaspora communities."
+    },
+    "Switzerland": {
+      "mno": "Swisscom",
+      "subs": "6.1 million",
+      "share": "55%",
+      "outflow": "$4.0B",
+      "note": "Swisscom dominates. Large Portuguese, Italian, Kosovar diasporas drive remittance flows."
+    },
+    "New Zealand": {
+      "mno": "Spark NZ",
+      "subs": "2.5 million",
+      "share": "40%",
+      "outflow": "$2.4B",
+      "note": "Spark leads. Pacific Islander communities send significant flows to Samoa, Tonga, Fiji."
+    },
+    "Afghanistan": {
+      "mno": "Roshan (TDCA)",
+      "subs": "7 million",
+      "share": "35%",
+      "outflow": "$410M",
+      "note": "Roshan leads Afghanistan's telecom market. Remittances (~$800M) are a critical lifeline amid economic collapse."
+    },
+    "Albania": {
+      "mno": "ONE Telecommunications",
+      "subs": "1.5 million",
+      "share": "43%",
+      "outflow": "$250M",
+      "note": "ONE Telecommunications (4iG group) emerged as Albania's leading operator after merging with ALBtelecom Mobile in 2023. Three operators compete in this small Balkan market. Albanian diaspora in Italy and Greece send ~$1.5B annually."
+    },
+    "Austria": {
+      "mno": "A1 Telekom Austria",
+      "subs": "5.9 million",
+      "share": "36%",
+      "outflow": "$2.1B",
+      "note": "A1 Telekom Austria is the incumbent and market leader. Magenta Telekom (T-Mobile) and Drei (3) compete closely. Austria is a significant sender to Bosnia, Serbia, and Turkey from its large diaspora communities."
+    },
+    "Bulgaria": {
+      "mno": "Vivacom",
+      "subs": "3.1 million",
+      "share": "39%",
+      "outflow": "$620M",
+      "note": "Vivacom (formerly BTC) leads Bulgaria ahead of A1 Bulgaria and Yettel. Bulgaria is a major EU remittance recipient (~$10B) with large diaspora in Germany, Spain, and the UK."
+    },
+    "Chile": {
+      "mno": "Entel Chile",
+      "subs": "9.2 million",
+      "share": "32%",
+      "outflow": "$1.2B",
+      "note": "Entel Chile leads ahead of Movistar and Claro. Chile is a significant sender to Peru and Bolivia, and receives from Chileans abroad."
+    },
+    "Croatia": {
+      "mno": "HT (Hrvatski Telekom)",
+      "subs": "2.4 million",
+      "share": "51%",
+      "outflow": "$415M",
+      "note": "HT (Deutsche Telekom subsidiary) dominates Croatia. Large diaspora in Germany and Austria sends substantial inflows. Croatia joined the Eurozone in 2023."
+    },
+    "Cuba": {
+      "mno": "ETECSA",
+      "subs": "5.8 million",
+      "share": "100%",
+      "outflow": "N/A",
+      "note": "ETECSA is Cuba's sole state-owned operator. Remittances (~$3.5B) are the main foreign income source but are significantly constrained by US sanctions and restrictions."
+    },
+    "Cyprus": {
+      "mno": "Epic (formerly MTN Cyprus)",
+      "subs": "0.6 million",
+      "share": "43%",
+      "outflow": "$415M",
+      "note": "Epic leads Cyprus's compact market ahead of CYTA and Cablenet. Cyprus is both a receiver (from diaspora in UK) and sender (migrant worker wages)."
+    },
+    "Czech Republic": {
+      "mno": "T-Mobile Czech Republic",
+      "subs": "6.6 million",
+      "share": "36%",
+      "outflow": "$1.6B",
+      "note": "T-Mobile CZ leads ahead of O2 Czech Republic and Vodafone. Large Slovak, Ukrainian, and Vietnamese communities shape remittance patterns."
+    },
+    "Denmark": {
+      "mno": "TDC NET",
+      "subs": "2.6 million",
+      "share": "34%",
+      "outflow": "$1.3B",
+      "note": "TDC leads Denmark's market. Significant flows to Pakistan, Turkey, Lebanon, and Somalia from established diaspora communities."
+    },
+    "Finland": {
+      "mno": "Elisa",
+      "subs": "2.9 million",
+      "share": "38%",
+      "outflow": "$720M",
+      "note": "Elisa leads Finland ahead of Telia and DNA. Finnish Somali and Russian diaspora communities are the most active remittance senders."
+    },
+    "Greece": {
+      "mno": "Cosmote (OTE Group)",
+      "subs": "7.6 million",
+      "share": "42%",
+      "outflow": "$1.5B",
+      "note": "Cosmote (OTE Group, Deutsche Telekom subsidiary) dominates Greece. Greeks in Germany and the US send substantial inflows; Albania is a major recipient of Greek outflows."
+    },
+    "Hungary": {
+      "mno": "Magyar Telekom",
+      "subs": "5.2 million",
+      "share": "46%",
+      "outflow": "$1.3B",
+      "note": "Magyar Telekom (Deutsche Telekom subsidiary) leads Hungary. Hungarian diaspora in Germany, Austria, and the UK send regular remittances home."
+    },
+    "Ireland": {
+      "mno": "Three Ireland",
+      "subs": "2.2 million",
+      "share": "34%",
+      "outflow": "$1.3B",
+      "note": "Three Ireland leads ahead of Vodafone Ireland and eir. Ireland sends flows to Poland, Philippines, India, and Brazil from its large immigrant communities."
+    },
+    "Lithuania": {
+      "mno": "Telia Lithuania",
+      "subs": "1.7 million",
+      "share": "40%",
+      "outflow": "$415M",
+      "note": "Telia Lithuania leads. Large Lithuanian communities in the UK, Germany, and Norway send significant inflows (~$1.5B, ~4% of GDP)."
+    },
+    "Luxembourg": {
+      "mno": "POST Luxembourg",
+      "subs": "0.5 million",
+      "share": "44%",
+      "outflow": "$1.3B",
+      "note": "POST Luxembourg leads. As a major EU financial hub, Luxembourg punches above its weight in outward remittances to neighbouring countries and beyond."
+    },
+    "Norway": {
+      "mno": "Telenor Norway",
+      "subs": "3.9 million",
+      "share": "44%",
+      "outflow": "$1.9B",
+      "note": "Telenor Norway leads ahead of Telia and Ice. Significant flows to Somalia, Pakistan, Eritrea, and Poland from Norway's established immigrant communities."
+    },
+    "Slovakia": {
+      "mno": "Orange Slovakia",
+      "subs": "2.9 million",
+      "share": "39%",
+      "outflow": "$515M",
+      "note": "Orange Slovakia leads ahead of Slovak Telekom and 4ka. Slovak workers in Germany, Austria, and the UK send regular remittances home (~$1.8B annually)."
+    },
+    "Slovenia": {
+      "mno": "Telekom Slovenije",
+      "subs": "1.1 million",
+      "share": "44%",
+      "outflow": "$205M",
+      "note": "Telekom Slovenije is the incumbent operator. Slovenia is a high-income Eurozone member with modest but steady remittance flows."
+    },
+    "DR Congo": {
+      "mno": "Vodacom Congo",
+      "subs": "14.5 million",
+      "share": "28%",
+      "outflow": "$205M",
+      "note": "Vodacom Congo leads a highly fragmented market ahead of Airtel and Orange Congo. Large diaspora in Belgium and France sends flows (~$750M). DR Congo is one of Africa's most complex remittance markets."
+    },
+    "Gabon": {
+      "mno": "Airtel Gabon",
+      "subs": "2.1 million",
+      "share": "48%",
+      "outflow": "$205M",
+      "note": "Airtel Gabon leads ahead of Moov Africa and Libertis. As a relatively wealthy oil producer, Gabon sends more remittances than it receives from the sub-regional workforce."
+    },
+    "Guinea": {
+      "mno": "Orange Guinée",
+      "subs": "6 million",
+      "share": "40%",
+      "outflow": "$83M",
+      "note": "Orange Guinée leads Guinea's market. Guinean diaspora in France, Senegal, and Côte d'Ivoire are the primary remittance sources (~$600M annually)."
+    },
+    "Lesotho": {
+      "mno": "Vodacom Lesotho",
+      "subs": "1.5 million",
+      "share": "54%",
+      "outflow": "$42M",
+      "note": "Vodacom Lesotho dominates ahead of Econet. Remittances ($505M, ~17% of GDP) from Basotho mineworkers in South Africa are the country's primary external income source."
+    },
+    "Liberia": {
+      "mno": "Lonestar Cell MTN",
+      "subs": "2.4 million",
+      "share": "48%",
+      "outflow": "$26M",
+      "note": "Lonestar Cell MTN leads ahead of Orange Liberia. Liberian diaspora in the US (~460K people) is the primary remittance source, sending ~$460M annually."
+    },
+    "Libya": {
+      "mno": "Libyana",
+      "subs": "8 million",
+      "share": "54%",
+      "outflow": "$2.9B",
+      "note": "Libyana is the dominant operator in Libya. Libya serves as a significant transit and destination country for Sub-Saharan migrants; it sends substantial remittances southward while receiving oil-linked inflows."
+    },
+    "Madagascar": {
+      "mno": "Telma",
+      "subs": "5.3 million",
+      "share": "37%",
+      "outflow": "$63M",
+      "note": "Telma leads Madagascar ahead of Airtel and Orange. Malagasy diaspora in France and Réunion are the primary remittance sources (~$450M, ~4% of GDP)."
+    },
+    "Malawi": {
+      "mno": "Airtel Malawi",
+      "subs": "5.3 million",
+      "share": "46%",
+      "outflow": "$42M",
+      "note": "Airtel Malawi leads ahead of TNM (Telekom Networks Malawi). Remittances from Malawians working in South Africa are an important supplementary income source (~$55M)."
+    },
+    "Mali": {
+      "mno": "Orange Mali",
+      "subs": "9.1 million",
+      "share": "43%",
+      "outflow": "$155M",
+      "note": "Orange Mali leads ahead of Moov Africa. Remittances from Malians in France and Côte d'Ivoire ($1.1B+) represent ~7% of GDP and are critical to rural household incomes."
+    },
+    "Namibia": {
+      "mno": "MTC Namibia",
+      "subs": "2.9 million",
+      "share": "66%",
+      "outflow": "$83M",
+      "note": "MTC Namibia dominates with a strong majority share ahead of TN Mobile. South Africa is both the main source of inward remittances and the main destination of Namibian outflows."
+    },
+    "Niger": {
+      "mno": "Airtel Niger",
+      "subs": "5.5 million",
+      "share": "44%",
+      "outflow": "$63M",
+      "note": "Airtel Niger leads ahead of Moov Africa Niger. Remittances (~$415M) from Nigerien workers in Nigeria, Côte d'Ivoire, and France are a vital income source in one of the world's poorest countries."
+    },
+    "Republic of Congo": {
+      "mno": "MTN Congo",
+      "subs": "4.1 million",
+      "share": "47%",
+      "outflow": "$165M",
+      "note": "MTN Congo leads ahead of Airtel Congo. As an oil-exporting country, the Republic of Congo's remittance footprint is modest relative to its hydrocarbon revenues."
+    },
+    "Sierra Leone": {
+      "mno": "Africell Sierra Leone",
+      "subs": "4.2 million",
+      "share": "51%",
+      "outflow": "$31M",
+      "note": "Africell dominates Sierra Leone's mobile market. The large Sierra Leonean diaspora in the UK and US sends substantial flows (~$240M+) relative to the small economy."
+    },
+    "Sudan": {
+      "mno": "Zain Sudan",
+      "subs": "13 million",
+      "share": "40%",
+      "outflow": "$415M",
+      "note": "Zain Sudan leads a severely disrupted market. The 2023 civil war has devastated infrastructure and formal remittance channels, yet diaspora flows remain critical for survival."
+    },
+    "Togo": {
+      "mno": "Togocom",
+      "subs": "4.6 million",
+      "share": "48%",
+      "outflow": "$83M",
+      "note": "Togocom (state-owned) leads ahead of Moov Africa. Remittances (~$460M, ~7% of GDP) arrive mainly from Togolese in France and Germany."
+    },
+    "Bhutan": {
+      "mno": "B-Mobile (Bhutan Telecom)",
+      "subs": "0.8 million",
+      "share": "52%",
+      "outflow": "$22M",
+      "note": "B-Mobile (Bhutan Telecom) leads ahead of TashiCell. Most remittances come from the large Bhutanese workforce in India and a growing number in Gulf countries."
+    },
+    "Laos": {
+      "mno": "Unitel",
+      "subs": "4.3 million",
+      "share": "48%",
+      "outflow": "$205M",
+      "note": "Unitel leads Laos ahead of Lao Telecom and ETL. Lao workers in Thailand and South Korea are the primary inward remittance source. Laos also has growing outflows to regional partners."
+    },
+    "Mongolia": {
+      "mno": "MobiCom",
+      "subs": "1.7 million",
+      "share": "37%",
+      "outflow": "$155M",
+      "note": "MobiCom leads Mongolia ahead of Unitel and G-Mobile. Workers in South Korea are the largest remittance source (~$350M). South Korea hosts ~50,000 Mongolian workers."
+    },
+    "North Korea": {
+      "mno": "Koryolink",
+      "subs": "6 million",
+      "share": "N/A",
+      "outflow": "N/A",
+      "note": "Koryolink (joint venture with Orascom Telecom) is the only operator. All economic statistics are state secrets. Informal cross-border flows from ethnic Koreans in China exist but are unquantifiable."
+    },
+    "Papua New Guinea": {
+      "mno": "Digicel PNG",
+      "subs": "3.6 million",
+      "share": "55%",
+      "outflow": "$52M",
+      "note": "Digicel PNG dominates ahead of Telikom PNG. Australia is the main source of inward remittances for PNG. The country has among the lowest financial inclusion rates in the Pacific."
+    },
+    "Taiwan": {
+      "mno": "Chunghwa Telecom",
+      "subs": "12 million",
+      "share": "35%",
+      "outflow": "$4.2B",
+      "note": "Chunghwa Telecom is Taiwan's state-backed incumbent. Taiwan is a significant sender to Southeast Asia from its large foreign worker population, and receives flows from the Taiwanese diaspora abroad."
+    },
+    "Costa Rica": {
+      "mno": "Kolbi (ICE)",
+      "subs": "3.6 million",
+      "share": "39%",
+      "outflow": "$510M",
+      "note": "Kolbi (state-owned ICE) is the market leader. Costa Rica receives flows from Ticos abroad (~$1B) and sends to Nicaragua from its large Nicaraguan immigrant workforce."
+    },
+    "Panama": {
+      "mno": "Cable & Wireless Panama (Liberty)",
+      "subs": "2.5 million",
+      "share": "36%",
+      "outflow": "$415M",
+      "note": "Cable & Wireless (now Liberty Latin America) leads Panama's dollarized market ahead of Claro and Movistar. Panama serves as a regional financial hub and remittance transit point."
+    },
+    "Suriname": {
+      "mno": "Telesur",
+      "subs": "0.6 million",
+      "share": "48%",
+      "outflow": "$52M",
+      "note": "Telesur (Telecommunicatiebedrijf Suriname) is the state-owned market leader. Surinamese diaspora in the Netherlands (~400K people) are the primary remittance link."
+    },
+    "Trinidad and Tobago": {
+      "mno": "Digicel T&T",
+      "subs": "1.7 million",
+      "share": "60%",
+      "outflow": "$305M",
+      "note": "Digicel T&T dominates ahead of bmobile (TSTT). As a relatively wealthy Caribbean energy exporter, T&T sends more remittances than it receives, primarily to other Caribbean islands and Guyana."
+    },
+    "Uruguay": {
+      "mno": "Antel",
+      "subs": "2.1 million",
+      "share": "46%",
+      "outflow": "$155M",
+      "note": "Antel (state-owned Administración Nacional de Telecomunicaciones) leads ahead of Claro and Movistar. Uruguay has a small but steady remittance footprint from its diaspora in Spain and Argentina."
+    },
+    "Falkland Islands": {
+      "mno": "Sure South Atlantic",
+      "subs": "3,500",
+      "share": "100%",
+      "outflow": "N/A",
+      "note": "Sure South Atlantic is the sole operator providing mobile services to the Falkland Islands' small population of ~3,500. Remittance flows are negligible given the territory's small size."
+    },
+    "Botswana": {
+      "mno": "Mascom Wireless",
+      "subs": "2.0 million",
+      "share": "42%",
+      "outflow": "$42M",
+      "note": "Mascom Wireless leads Botswana ahead of Orange and BTC Mobile. Botswana is one of Africa's most stable economies with a small but growing remittance footprint."
+    },
+    "Burundi": {
+      "mno": "Econet Leo",
+      "subs": "3.8 million",
+      "share": "48%",
+      "outflow": "$15M",
+      "note": "Econet Leo dominates Burundi's mobile market. One of the world's poorest countries, diaspora in Belgium and Tanzania send critical flows (~$56M annually)."
+    },
+    "Equatorial Guinea": {
+      "mno": "Muni (GETel)",
+      "subs": "0.6 million",
+      "share": "52%",
+      "outflow": "$105M",
+      "note": "GETel's Muni leads Equatorial Guinea. As a small oil exporter, EG sends more than it receives and has limited formal remittance infrastructure."
+    },
+    "Eritrea": {
+      "mno": "EriTel",
+      "subs": "1.4 million",
+      "share": "100%",
+      "outflow": "$42M",
+      "note": "EriTel is the sole state-owned operator. Eritrea has one of the world's highest diaspora ratios, over 500K Eritreans abroad send ~$400M annually despite strict government controls."
+    },
+    "Georgia": {
+      "mno": "Magti",
+      "subs": "2.1 million",
+      "share": "42%",
+      "outflow": "$820M",
+      "note": "Magti leads Georgia ahead of Geocell and Beeline. Georgia receives ~$2.7B in remittances (16% of GDP) primarily from Russia, Greece, Italy, and the US."
+    },
+    "Palestine": {
+      "mno": "Jawwal (PalTel)",
+      "subs": "3.6 million",
+      "share": "60%",
+      "outflow": "$105M",
+      "note": "Jawwal (PalTel Group) is the dominant operator. Palestinian diaspora in Jordan, Chile, US, and Gulf states send vital flows (~$2.8B, ~20% of GDP)."
+    },
+    "Greenland": {
+      "mno": "Tusass (Tele-Post)",
+      "subs": "48,000",
+      "share": "~100%",
+      "outflow": "N/A",
+      "note": "Tusass (formerly Tele-Post) is Greenland's sole operator serving ~56,000 people. As an autonomous Danish territory, remittance flows are minimal and linked primarily to Denmark."
+    },
+    "Guyana": {
+      "mno": "Digicel Guyana",
+      "subs": "0.55 million",
+      "share": "53%",
+      "outflow": "$26M",
+      "note": "Digicel Guyana leads ahead of GTT. The large Guyanese diaspora in New York and Toronto sends ~$480M annually, among the highest remittance-to-GDP ratios in the Americas."
+    },
+    "Iceland": {
+      "mno": "Síminn",
+      "subs": "0.23 million",
+      "share": "44%",
+      "outflow": "$205M",
+      "note": "Síminn leads Iceland's small market ahead of Nova and Vodafone Iceland. Iceland sends flows to Poland and Eastern Europe from its immigrant workforce."
+    },
+    "Kosovo": {
+      "mno": "Vala (PTK Telecom)",
+      "subs": "1.05 million",
+      "share": "55%",
+      "outflow": "$205M",
+      "note": "Vala (PTK Telecom) dominates Kosovo. Remittances (~$1.0B, ~16% of GDP) from the large diaspora in Germany, Switzerland, and Austria are a cornerstone of the economy."
+    },
+    "New Caledonia": {
+      "mno": "Mobilis (OPT-NC)",
+      "subs": "0.26 million",
+      "share": "100%",
+      "outflow": "N/A",
+      "note": "Mobilis (OPT-NC, state-owned) is the sole operator in this French territory. As a high-income Pacific territory, remittance flows are limited and linked to France."
+    },
+    "South Sudan": {
+      "mno": "MTN South Sudan",
+      "subs": "2.9 million",
+      "share": "42%",
+      "outflow": "$42M",
+      "note": "MTN South Sudan leads ahead of Zain and Digitel. Remittances are critical to South Sudan's conflict-affected population but highly constrained by infrastructure limitations."
+    },
+    "Azerbaijan": {
+      "mno": "Azercell",
+      "subs": "5.1 million",
+      "share": "44%",
+      "outflow": "$1.9B",
+      "note": "Azercell leads Azerbaijan ahead of Bakcell and Nar. Azerbaijan receives ~$2.7B in remittances mainly from Russia and Turkey, and sends significant flows to neighbouring countries."
+    },
+    "Armenia": {
+      "mno": "Viva-MTS",
+      "subs": "2.0 million",
+      "share": "54%",
+      "outflow": "$415M",
+      "note": "Viva-MTS (Russian-Armenian joint venture) leads ahead of Ucom and Beeline. Remittances (~$2.1B, ~13% of GDP) flow mainly from Russia and the large Armenian diaspora in the US and France."
+    },
+    "Belarus": {
+      "mno": "A1 Belarus",
+      "subs": "4.8 million",
+      "share": "41%",
+      "outflow": "$820M",
+      "note": "A1 Belarus (formerly Velcom) leads ahead of MTS and life:). Russia is the dominant source of inward remittances. Western sanctions have constrained formal transfer channels since 2020."
+    },
+    "Central African Republic": {
+      "mno": "Orange CAR",
+      "subs": "1.2 million",
+      "share": "52%",
+      "outflow": "$15M",
+      "note": "Orange CAR leads the fragmented market. One of the world's poorest countries, formal remittance infrastructure is extremely limited; diaspora in France and Chad send ~$42M annually."
+    },
+    "Estonia": {
+      "mno": "Telia Estonia",
+      "subs": "0.9 million",
+      "share": "40%",
+      "outflow": "$415M",
+      "note": "Telia Estonia leads ahead of Elisa and Tele2. Estonia sends flows to Ukraine and beyond from its immigrant communities, and receives from Estonians working abroad in Finland and the UK."
+    },
+    "Fiji": {
+      "mno": "Vodafone Fiji",
+      "subs": "0.7 million",
+      "share": "55%",
+      "outflow": "$26M",
+      "note": "Vodafone Fiji dominates ahead of Digicel. Remittances (~$470M, ~9% of GDP) from Fijians in Australia, New Zealand, and the US are a key income source."
+    },
+    "Hong Kong": {
+      "mno": "HKT (PCCW)",
+      "subs": "3.6 million",
+      "share": "34%",
+      "outflow": "$3.8B",
+      "note": "HKT (PCCW Group) leads Hong Kong's highly competitive market. As a global financial hub, Hong Kong sends significant remittances to mainland China and Southeast Asia from its large Filipino and Indonesian domestic worker population."
+    },
+    "Latvia": {
+      "mno": "LMT",
+      "subs": "0.8 million",
+      "share": "36%",
+      "outflow": "$415M",
+      "note": "LMT leads Latvia ahead of Tele2 and Bite. Latvia receives substantial flows from Latvians working in the UK, Germany, and Ireland (~$1.0B, ~4% of GDP)."
+    },
+    "Mauritania": {
+      "mno": "Mauritel",
+      "subs": "3.2 million",
+      "share": "42%",
+      "outflow": "$83M",
+      "note": "Mauritel (state-owned) leads ahead of Mattel and Chinguitel. Remittances (~$265M) from Mauritanian workers in France and Senegal are an important income source."
+    },
+    "Moldova": {
+      "mno": "Orange Moldova",
+      "subs": "1.9 million",
+      "share": "43%",
+      "outflow": "$620M",
+      "note": "Orange Moldova leads ahead of Moldcell. Moldova has one of Europe's highest remittance-to-GDP ratios (~$2.5B, ~17% of GDP), mainly from workers in Russia, Italy, and Germany."
+    },
+    "Montenegro": {
+      "mno": "Crnogorski Telekom",
+      "subs": "0.45 million",
+      "share": "42%",
+      "outflow": "$205M",
+      "note": "Crnogorski Telekom (Deutsche Telekom subsidiary) leads. Montenegro receives flows from its diaspora in Serbia, Germany, and Switzerland. It adopted the Euro without being an EU member."
+    },
+    "North Macedonia": {
+      "mno": "Makedonski Telekom",
+      "subs": "0.82 million",
+      "share": "44%",
+      "outflow": "$205M",
+      "note": "Makedonski Telekom (Deutsche Telekom) leads. Remittances (~$470M, ~9% of GDP) from Macedonians in Germany, Switzerland, Austria, and Italy are significant."
+    },
+    "Solomon Islands": {
+      "mno": "Our Telekom",
+      "subs": "0.35 million",
+      "share": "58%",
+      "outflow": "$15M",
+      "note": "Our Telekom leads the Solomon Islands. Remittances (~$70M) from Solomonese working in Australia and New Zealand under seasonal worker programmes are growing."
+    },
+    "Timor-Leste": {
+      "mno": "Timor Telecom",
+      "subs": "0.75 million",
+      "share": "48%",
+      "outflow": "$15M",
+      "note": "Timor Telecom leads ahead of Telemor. As one of Asia's youngest nations, Timor-Leste receives remittances from workers in Australia and South Korea (~$85M)."
+    },
+    "Turkmenistan": {
+      "mno": "Altyn Asyr",
+      "subs": "3.5 million",
+      "share": "100%",
+      "outflow": "$205M",
+      "note": "Altyn Asyr (state-owned) is the sole operator. Turkmenistan's closed economy severely restricts formal remittance channels; unofficial flows from workers in Russia and Turkey dominate."
+    },
+    "Vanuatu": {
+      "mno": "Digicel Vanuatu",
+      "subs": "0.22 million",
+      "share": "58%",
+      "outflow": "$15M",
+      "note": "Digicel Vanuatu leads ahead of TVL. Remittances from Vanuatuans working in Australia and New Zealand under seasonal worker schemes have grown rapidly."
+    },
+    "Western Sahara": {
+      "mno": "Maroc Telecom (via Morocco)",
+      "subs": "N/A",
+      "share": "N/A",
+      "outflow": "N/A",
+      "note": "Western Sahara is administered by Morocco; Maroc Telecom operates in Moroccan-controlled areas. As a disputed territory with no internationally recognised government, remittance and mobile data are subsumed under Morocco's statistics."
+    },
+    "Bosnia and Herzegovina": {
+      "mno": "BH Telecom",
+      "subs": "2.0 million",
+      "share": "48%",
+      "outflow": "$820M",
+      "note": "BH Telecom leads Bosnia and Herzegovina ahead of m:tel and HT Eronet. Remittances (~$2.5B, ~14% of GDP) from Bosniaks in Germany, Austria, Sweden and Switzerland are a vital income source."
+    },
+    "Chad": {
+      "mno": "Airtel Chad",
+      "subs": "4.5 million",
+      "share": "42%",
+      "outflow": "$52M",
+      "note": "Airtel Chad leads ahead of Moov Africa. One of Africa's poorest and most landlocked countries, diaspora in France and Sudan send modest flows (~$180M annually)."
+    },
+    "Gambia": {
+      "mno": "Africell Gambia",
+      "subs": "2.8 million",
+      "share": "46%",
+      "outflow": "$15M",
+      "note": "Africell Gambia dominates ahead of QCell and Comium. Remittances (~$500M, ~27% of GDP) from Gambians in the UK, US, and Scandinavia are the country's largest foreign income source."
+    },
+    "Ivory Coast": {
+      "mno": "Orange Côte d'Ivoire",
+      "subs": "12.5 million",
+      "share": "36%",
+      "outflow": "$415M",
+      "note": "Orange Côte d'Ivoire leads ahead of MTN and Moov Africa. Ivory Coast is both a major remittance receiver (~$1.1B) from diaspora in France and a sender to Burkina Faso, Mali, and Guinea."
+    },
+    "Liechtenstein": {
+      "mno": "FL1 (Telecom Liechtenstein)",
+      "subs": "35,000",
+      "share": "~100%",
+      "outflow": "N/A",
+      "note": "FL1 (formerly Telecom FL) is the sole national operator in this tiny principality. As a global financial centre with ~38,000 residents, Liechtenstein's remittance flows are minimal and linked to Switzerland."
+    },
+    "Montserrat": {
+      "mno": "Cable & Wireless Montserrat",
+      "subs": "4,000",
+      "share": "~100%",
+      "outflow": "N/A",
+      "note": "Cable & Wireless serves this tiny British Overseas Territory of ~4,500 people. Most of the pre-1995 population emigrated after the Soufrière Hills volcanic eruptions; diaspora in the UK send vital flows."
+    },
+    "Oman": {
+      "mno": "Omantel",
+      "subs": "4.1 million",
+      "share": "41%",
+      "outflow": "$11B",
+      "note": "Omantel (state-owned) leads Oman ahead of Ooredoo Oman. Oman is a significant remittance sender, a large South Asian workforce of over 1.5 million workers sends roughly $11B home annually to India, Bangladesh, and Pakistan."
+    },
+    "Guinea-Bissau": {
+      "mno": "MTN Guinea-Bissau",
+      "subs": "1.8 million",
+      "share": "48%",
+      "outflow": "$15M",
+      "note": "MTN Guinea-Bissau leads ahead of Orange. One of West Africa's smallest economies, remittances (~$95M) from the diaspora in Portugal, France, and Senegal are relatively significant at ~8% of GDP."
+    },
+    "Anguilla": {
+      "mno": "Digicel Anguilla",
+      "subs": "18,000",
+      "share": "~100%",
+      "outflow": "N/A",
+      "note": "Digicel Anguilla serves this British Overseas Territory of ~18,000 people. As a high-income Caribbean territory linked to the UK, remittance flows are minimal."
+    },
+    "Serbia": {
+      "mno": "Telekom Srbija",
+      "subs": "5.2 million",
+      "share": "43%",
+      "outflow": "$1.3B",
+      "note": "Telekom Srbija leads ahead of Yettel (formerly Telenor) and A1 Serbia. Serbia receives ~$4.5B in remittances (12% of GDP) mainly from its large diaspora in Germany, Austria, and Switzerland."
+    },
+    "Burkina Faso": {
+      "mno": "Orange Burkina Faso",
+      "subs": "7.2 million",
+      "share": "41%",
+      "outflow": "$83M",
+      "note": "Orange Burkina Faso leads ahead of Telecel and Moov Africa. Remittances (~$415M) from Burkinabè workers in Ivory Coast, France, and Italy are important despite the country's ongoing security challenges."
+    },
+    "Samoa": {
+      "mno": "Digicel Samoa",
+      "subs": "0.18 million",
+      "share": "61%",
+      "outflow": "$15M",
+      "note": "Digicel Samoa leads ahead of Vodafone Samoa. Remittances (~$230M, ~23% of GDP) from Samoans in New Zealand, Australia, and the US are among the Pacific's highest remittance-to-GDP ratios."
+    }
+  },
+  "providers": {
+    "default": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "Instant to 2 days",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Mid-market rate, no hidden fees",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 1.5,
+        "delivery": "3 to 5 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "Express delivery, first transfer often free",
+        "mnoPartner": false
+      },
+      {
+        "name": "Western Union",
+        "feeUsd": 5,
+        "fxPct": 2.5,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://westernunion.com",
+        "note": "Widest global coverage, 500K+ locations",
+        "mnoPartner": false
+      }
+    ],
+    "India": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant. Best USD to INR blockchain rate available.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "Instant",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Best traditional USD to INR rate, any Indian bank",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 1.2,
+        "delivery": "3 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "UPI & bank transfers, 3-min express",
+        "mnoPartner": false
+      },
+      {
+        "name": "ICICI Money2India",
+        "feeUsd": 0,
+        "fxPct": 1.8,
+        "delivery": "1 to 2 hrs",
+        "type": "bank",
+        "url": "https://money2india.icicibank.com",
+        "note": "NRI specialist, widest Indian bank network",
+        "mnoPartner": false
+      }
+    ],
+    "Philippines": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.5,
+        "fxPct": 0.35,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Direct MNO integration, funds arrive in mobile wallet on recipient's network. Smart/PLDT MNO partnership, funds delivered to GCash or Smart Money wallet.",
+        "mnoPartner": true
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 0.5,
+        "delivery": "3 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "GCash/bank transfers, near mid-market PHP rate",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "Instant",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Mid-market rate, BDO/BPI/UnionBank",
+        "mnoPartner": false
+      },
+      {
+        "name": "WorldRemit",
+        "feeUsd": 3.99,
+        "fxPct": 1.2,
+        "delivery": "Minutes",
+        "type": "digital",
+        "url": "https://worldremit.com",
+        "note": "Cash pickup at 13K+ Philippine locations",
+        "mnoPartner": false
+      }
+    ],
+    "Malaysia": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.5,
+        "fxPct": 0.35,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Direct MNO integration, funds arrive in mobile wallet on recipient's network. Confirmed MNO integration, competitive MYR delivery rates.",
+        "mnoPartner": true
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "Instant",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Best USD to MYR rate for bank transfers",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 1.2,
+        "delivery": "3 to 5 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "Maybank, CIMB, Public Bank delivery",
+        "mnoPartner": false
+      },
+      {
+        "name": "Western Union",
+        "feeUsd": 5,
+        "fxPct": 2.5,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://westernunion.com",
+        "note": "Cash pickup at Maybank & agents",
+        "mnoPartner": false
+      }
+    ],
+    "Mexico": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant. Competitive USD to MXN blockchain rate.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 0.5,
+        "delivery": "3 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "Best traditional USD to MXN rate, Banorte/BBVA",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "Instant",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Transparent fees, bank transfer only",
+        "mnoPartner": false
+      },
+      {
+        "name": "Xoom",
+        "feeUsd": 4.99,
+        "fxPct": 1.8,
+        "delivery": "Minutes",
+        "type": "digital",
+        "url": "https://xoom.com",
+        "note": "PayPal-owned, cash pickup at 30K+ locations",
+        "mnoPartner": false
+      }
+    ],
+    "China": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "1 to 2 days",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Best USD to CNY rate for bank transfers",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 1.3,
+        "delivery": "1 day",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "Bank account delivery across China",
+        "mnoPartner": false
+      },
+      {
+        "name": "Western Union",
+        "feeUsd": 5,
+        "fxPct": 2.5,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://westernunion.com",
+        "note": "Cash pickup or bank in China",
+        "mnoPartner": false
+      }
+    ],
+    "Pakistan": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant. Strong USD to PKR blockchain rate post-liberalisation.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "1 to 2 days",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Best USD to PKR rate post-liberalisation",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 1.5,
+        "delivery": "3 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "Jazz Cash, Easypaisa, HBL, Meezan",
+        "mnoPartner": false
+      },
+      {
+        "name": "ACE Money Transfer",
+        "feeUsd": 0,
+        "fxPct": 1.8,
+        "delivery": "Minutes",
+        "type": "digital",
+        "url": "https://acemoneytransfer.com",
+        "note": "Competitive PKR rates, popular UK to PK corridor",
+        "mnoPartner": false
+      }
+    ],
+    "Egypt": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant. Post-EGP liberalisation blockchain corridor.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "1 to 2 days",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Post-EGP liberalisation, best rate available",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 1.8,
+        "delivery": "3 to 5 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "Cash at Egypt Post or bank deposit",
+        "mnoPartner": false
+      },
+      {
+        "name": "MoneyGram",
+        "feeUsd": 5.99,
+        "fxPct": 2.8,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://moneygram.com",
+        "note": "20K+ Egypt locations via Fawry & Egypt Post",
+        "mnoPartner": false
+      }
+    ],
+    "Bangladesh": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "1 to 2 days",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Best USD to BDT rate, bank transfer",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 1.5,
+        "delivery": "3 to 5 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "bKash, Nagad, and bank delivery",
+        "mnoPartner": false
+      },
+      {
+        "name": "Western Union",
+        "feeUsd": 5,
+        "fxPct": 2.5,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://westernunion.com",
+        "note": "Cash pickup at Dutch Bangla & agents",
+        "mnoPartner": false
+      }
+    ],
+    "Nigeria": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Sendwave",
+        "feeUsd": 0,
+        "fxPct": 0.8,
+        "delivery": "Instant",
+        "type": "digital",
+        "url": "https://sendwave.com",
+        "note": "No fees, best NGN rates from US/UK",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 1.5,
+        "delivery": "3 to 5 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "Guarantees exchange rate at time of transfer",
+        "mnoPartner": false
+      },
+      {
+        "name": "WorldRemit",
+        "feeUsd": 3.99,
+        "fxPct": 1.5,
+        "delivery": "Minutes",
+        "type": "digital",
+        "url": "https://worldremit.com",
+        "note": "Bank, cash pickup, airtime top-up",
+        "mnoPartner": false
+      }
+    ],
+    "Ghana": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Sendwave",
+        "feeUsd": 0,
+        "fxPct": 0.8,
+        "delivery": "Instant",
+        "type": "digital",
+        "url": "https://sendwave.com",
+        "note": "No fees, best GHS rates, MoMo delivery",
+        "mnoPartner": false
+      },
+      {
+        "name": "WorldRemit",
+        "feeUsd": 3.99,
+        "fxPct": 1.5,
+        "delivery": "Minutes",
+        "type": "digital",
+        "url": "https://worldremit.com",
+        "note": "MTN MoMo, bank, and cash pickup",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 1.8,
+        "delivery": "3 to 5 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "Mobile money and bank transfer",
+        "mnoPartner": false
+      }
+    ],
+    "Kenya": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Sendwave",
+        "feeUsd": 0,
+        "fxPct": 0.8,
+        "delivery": "Instant",
+        "type": "digital",
+        "url": "https://sendwave.com",
+        "note": "No fees, M-Pesa delivery in seconds",
+        "mnoPartner": false
+      },
+      {
+        "name": "WorldRemit",
+        "feeUsd": 3.99,
+        "fxPct": 1.2,
+        "delivery": "Minutes",
+        "type": "digital",
+        "url": "https://worldremit.com",
+        "note": "M-Pesa, Airtel Money, bank, cash",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "1 to 2 days",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Best rate for KES bank transfers",
+        "mnoPartner": false
+      }
+    ],
+    "Vietnam": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "Instant",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Best USD to VND rate, bank transfer",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 1.2,
+        "delivery": "3 to 5 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "VietinBank, Vietcombank, Techcombank",
+        "mnoPartner": false
+      },
+      {
+        "name": "Ria",
+        "feeUsd": 4.99,
+        "fxPct": 1.5,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://riamoneytransfer.com",
+        "note": "Cash pickup across Vietnam provinces",
+        "mnoPartner": false
+      }
+    ],
+    "Indonesia": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "Instant",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Best USD to IDR rate, BCA/Mandiri/BRI",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 1.5,
+        "delivery": "3 to 5 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "GoPay, OVO, Dana, bank transfer",
+        "mnoPartner": false
+      },
+      {
+        "name": "Western Union",
+        "feeUsd": 5,
+        "fxPct": 2.5,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://westernunion.com",
+        "note": "Cash at Bank BRI, 200K+ locations",
+        "mnoPartner": false
+      }
+    ],
+    "Morocco": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "1 to 2 days",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Best USD to MAD rate for bank transfer",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 1.5,
+        "delivery": "3 to 5 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "CIH Bank, Attijariwafa, cash pickup",
+        "mnoPartner": false
+      },
+      {
+        "name": "Ria",
+        "feeUsd": 4.99,
+        "fxPct": 1.5,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://riamoneytransfer.com",
+        "note": "Cash pickup at BMCE & Attijariwafa",
+        "mnoPartner": false
+      }
+    ],
+    "Ukraine": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "Instant",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Best USD to UAH rate, PrivatBank/Monobank",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 1.5,
+        "delivery": "3 to 5 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "Fast delivery to Ukrainian banks",
+        "mnoPartner": false
+      },
+      {
+        "name": "Western Union",
+        "feeUsd": 5,
+        "fxPct": 2,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://westernunion.com",
+        "note": "Cash at Ukrposhta, operational despite war",
+        "mnoPartner": false
+      }
+    ],
+    "Nepal": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 1.2,
+        "delivery": "3 to 5 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "eSewa, Khalti, bank, near mid-market",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "1 to 2 days",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Best USD to NPR rate for bank transfer",
+        "mnoPartner": false
+      },
+      {
+        "name": "IME",
+        "feeUsd": 2,
+        "fxPct": 1.5,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://imepay.com.np",
+        "note": "Nepal's largest inbound remittance network",
+        "mnoPartner": false
+      }
+    ],
+    "Sri Lanka": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "1 to 2 days",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Best USD to LKR rate for bank transfer",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 1.5,
+        "delivery": "3 to 5 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "Sampath, Commercial Bank, HNB",
+        "mnoPartner": false
+      },
+      {
+        "name": "Western Union",
+        "feeUsd": 5,
+        "fxPct": 2.5,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://westernunion.com",
+        "note": "Cash at Bank of Ceylon, Sampath Bank",
+        "mnoPartner": false
+      }
+    ],
+    "Guatemala": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 0.8,
+        "delivery": "3 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "Best GTQ rates, Banrural & G&T",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "Instant",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Transparent fees, bank transfer",
+        "mnoPartner": false
+      },
+      {
+        "name": "Ria",
+        "feeUsd": 4.99,
+        "fxPct": 1.5,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://riamoneytransfer.com",
+        "note": "Cash at 3,000+ Guatemala locations",
+        "mnoPartner": false
+      }
+    ],
+    "Honduras": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 1,
+        "delivery": "3 to 5 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "Best HNL rate, Banco Atlántida & Ficohsa",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "Instant",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Mid-market rate, bank transfer only",
+        "mnoPartner": false
+      },
+      {
+        "name": "MoneyGram",
+        "feeUsd": 5.99,
+        "fxPct": 2.5,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://moneygram.com",
+        "note": "Cash pickup nationwide",
+        "mnoPartner": false
+      }
+    ],
+    "El Salvador": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant. USD corridor, no FX conversion needed.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 0.5,
+        "delivery": "3 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "USD corridor, best fees for SV",
+        "mnoPartner": false
+      },
+      {
+        "name": "Xoom",
+        "feeUsd": 4.99,
+        "fxPct": 0,
+        "delivery": "Minutes",
+        "type": "digital",
+        "url": "https://xoom.com",
+        "note": "USD to USD bank or cash in El Salvador",
+        "mnoPartner": false
+      },
+      {
+        "name": "Western Union",
+        "feeUsd": 5,
+        "fxPct": 0,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://westernunion.com",
+        "note": "USD cash at 1,000+ SV locations",
+        "mnoPartner": false
+      }
+    ],
+    "Dominican Republic": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 0.8,
+        "delivery": "3 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "Best DOP rate, Banreservas, BHD",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "Instant",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Best USD to DOP transparent rate",
+        "mnoPartner": false
+      },
+      {
+        "name": "Ria",
+        "feeUsd": 4.99,
+        "fxPct": 1.5,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://riamoneytransfer.com",
+        "note": "3,000+ cash pickup locations in DR",
+        "mnoPartner": false
+      }
+    ],
+    "Colombia": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "Instant",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Best USD to COP rate, bank transfer",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 1.2,
+        "delivery": "3 to 5 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "Bancolombia, Nequi, Davivienda",
+        "mnoPartner": false
+      },
+      {
+        "name": "Ria",
+        "feeUsd": 4.99,
+        "fxPct": 1.5,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://riamoneytransfer.com",
+        "note": "Cash at Efecty, 18,000+ Colombia locations",
+        "mnoPartner": false
+      }
+    ],
+    "Ecuador": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant. USD corridor, no FX conversion needed.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 0.5,
+        "delivery": "3 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "USD corridor (Ecuador uses USD)",
+        "mnoPartner": false
+      },
+      {
+        "name": "Xoom",
+        "feeUsd": 4.99,
+        "fxPct": 0,
+        "delivery": "Minutes",
+        "type": "digital",
+        "url": "https://xoom.com",
+        "note": "USD to USD bank or cash in Ecuador",
+        "mnoPartner": false
+      },
+      {
+        "name": "Western Union",
+        "feeUsd": 5,
+        "fxPct": 0,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://westernunion.com",
+        "note": "USD cash pickup, wide Ecuador network",
+        "mnoPartner": false
+      }
+    ],
+    "Haiti": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Sendwave",
+        "feeUsd": 0,
+        "fxPct": 1,
+        "delivery": "Instant",
+        "type": "digital",
+        "url": "https://sendwave.com",
+        "note": "No fees, best HTG rate for Haitian diaspora",
+        "mnoPartner": false
+      },
+      {
+        "name": "WorldRemit",
+        "feeUsd": 3.99,
+        "fxPct": 2,
+        "delivery": "Minutes",
+        "type": "digital",
+        "url": "https://worldremit.com",
+        "note": "Cash pickup at Digicel & MonCash",
+        "mnoPartner": false
+      },
+      {
+        "name": "MoneyGram",
+        "feeUsd": 5.99,
+        "fxPct": 2.5,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://moneygram.com",
+        "note": "Nationwide cash network in Haiti",
+        "mnoPartner": false
+      }
+    ],
+    "Senegal": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "WorldRemit",
+        "feeUsd": 3.99,
+        "fxPct": 1.2,
+        "delivery": "Minutes",
+        "type": "digital",
+        "url": "https://worldremit.com",
+        "note": "Wave, Orange Money, Free Money, bank",
+        "mnoPartner": false
+      },
+      {
+        "name": "Sendwave",
+        "feeUsd": 0,
+        "fxPct": 0.8,
+        "delivery": "Instant",
+        "type": "digital",
+        "url": "https://sendwave.com",
+        "note": "Wave app delivery, no fees",
+        "mnoPartner": false
+      },
+      {
+        "name": "Ria",
+        "feeUsd": 4.99,
+        "fxPct": 2,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://riamoneytransfer.com",
+        "note": "Cash pickup at Ecobank & agencies",
+        "mnoPartner": false
+      }
+    ],
+    "Tanzania": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Sendwave",
+        "feeUsd": 0,
+        "fxPct": 0.8,
+        "delivery": "Instant",
+        "type": "digital",
+        "url": "https://sendwave.com",
+        "note": "No fees, M-Pesa Tanzania delivery",
+        "mnoPartner": false
+      },
+      {
+        "name": "WorldRemit",
+        "feeUsd": 3.99,
+        "fxPct": 1.5,
+        "delivery": "Minutes",
+        "type": "digital",
+        "url": "https://worldremit.com",
+        "note": "M-Pesa, Tigo Pesa, Airtel Money",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 2,
+        "delivery": "3 to 5 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "Mobile money and bank accounts",
+        "mnoPartner": false
+      }
+    ],
+    "Jordan": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "1 to 2 days",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Best USD to JOD rate, low fee corridor",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 1.5,
+        "delivery": "3 to 5 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "Arab Bank, Cairo Amman Bank, CBJ",
+        "mnoPartner": false
+      },
+      {
+        "name": "Western Union",
+        "feeUsd": 5,
+        "fxPct": 2.5,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://westernunion.com",
+        "note": "Bank of Jordan & Ahli Bank agents",
+        "mnoPartner": false
+      }
+    ],
+    "Lebanon": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "1 to 2 days",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Best rate for LBP (at official rate)",
+        "mnoPartner": false
+      },
+      {
+        "name": "Western Union",
+        "feeUsd": 5,
+        "fxPct": 2.5,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://westernunion.com",
+        "note": "Widely used given banking restrictions",
+        "mnoPartner": false
+      },
+      {
+        "name": "MoneyGram",
+        "feeUsd": 5.99,
+        "fxPct": 2.5,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://moneygram.com",
+        "note": "Cash pickup at OMT and BOB agents",
+        "mnoPartner": false
+      }
+    ],
+    "Uzbekistan": [
+      {
+        "name": "Telcoin",
+        "feeUsd": 0.99,
+        "fxPct": 0.5,
+        "delivery": "< 1 min",
+        "type": "crypto",
+        "url": "https://www.telco.in/en",
+        "note": "Via Telcoin App, blockchain-settled, near-instant.",
+        "mnoPartner": false
+      },
+      {
+        "name": "Wise",
+        "feeUsd": 1.14,
+        "fxPct": 0.41,
+        "delivery": "1 to 2 days",
+        "type": "digital",
+        "url": "https://wise.com",
+        "note": "Best USD to UZS rate, bank transfer",
+        "mnoPartner": false
+      },
+      {
+        "name": "Remitly",
+        "feeUsd": 0,
+        "fxPct": 2,
+        "delivery": "3 to 5 min",
+        "type": "digital",
+        "url": "https://remitly.com",
+        "note": "Hamkorbank, Ipotekabank, Payme wallet",
+        "mnoPartner": false
+      },
+      {
+        "name": "Western Union",
+        "feeUsd": 5,
+        "fxPct": 2.5,
+        "delivery": "Minutes",
+        "type": "agent",
+        "url": "https://westernunion.com",
+        "note": "Widespread agents across Uzbekistan",
+        "mnoPartner": false
+      }
+    ]
+  },
+  "dedicatedDestinations": [
+    "India",
+    "Philippines",
+    "Malaysia",
+    "Mexico",
+    "China",
+    "Pakistan",
+    "Egypt",
+    "Bangladesh",
+    "Nigeria",
+    "Ghana",
+    "Kenya",
+    "Vietnam",
+    "Indonesia",
+    "Morocco",
+    "Ukraine",
+    "Nepal",
+    "Sri Lanka",
+    "Guatemala",
+    "Honduras",
+    "El Salvador",
+    "Dominican Republic",
+    "Colombia",
+    "Ecuador",
+    "Haiti",
+    "Senegal",
+    "Tanzania",
+    "Jordan",
+    "Lebanon",
+    "Uzbekistan"
+  ],
+  "storedCorridors": [
+    {
+      "id": "us-to-mexico",
+      "from": "United States",
+      "to": "Mexico",
+      "storedUsdBillions": 68,
+      "tier": 4,
+      "href": "/send/us-to-mexico"
+    },
+    {
+      "id": "us-to-india",
+      "from": "United States",
+      "to": "India",
+      "storedUsdBillions": 54,
+      "tier": 4,
+      "href": "/send/us-to-india"
+    },
+    {
+      "id": "uae-to-india",
+      "from": "UAE",
+      "to": "India",
+      "storedUsdBillions": 42,
+      "tier": 4,
+      "href": "/send/uae-to-india"
+    },
+    {
+      "id": "us-to-china",
+      "from": "United States",
+      "to": "China",
+      "storedUsdBillions": 35,
+      "tier": 4,
+      "href": "/send/us-to-china"
+    },
+    {
+      "id": "saudi-arabia-to-india",
+      "from": "Saudi Arabia",
+      "to": "India",
+      "storedUsdBillions": 32,
+      "tier": 4,
+      "href": "/send/saudi-arabia-to-india"
+    },
+    {
+      "id": "us-to-philippines",
+      "from": "United States",
+      "to": "Philippines",
+      "storedUsdBillions": 22,
+      "tier": 3,
+      "href": "/send/us-to-philippines"
+    },
+    {
+      "id": "us-to-guatemala",
+      "from": "United States",
+      "to": "Guatemala",
+      "storedUsdBillions": 19,
+      "tier": 3,
+      "href": "/send/us-to-guatemala"
+    },
+    {
+      "id": "uae-to-pakistan",
+      "from": "UAE",
+      "to": "Pakistan",
+      "storedUsdBillions": 18,
+      "tier": 3,
+      "href": "/send/uae-to-pakistan"
+    },
+    {
+      "id": "saudi-arabia-to-pakistan",
+      "from": "Saudi Arabia",
+      "to": "Pakistan",
+      "storedUsdBillions": 16,
+      "tier": 3,
+      "href": "/send/saudi-arabia-to-pakistan"
+    },
+    {
+      "id": "us-to-vietnam",
+      "from": "United States",
+      "to": "Vietnam",
+      "storedUsdBillions": 14,
+      "tier": 3,
+      "href": "/send/us-to-vietnam"
+    },
+    {
+      "id": "united-kingdom-to-india",
+      "from": "United Kingdom",
+      "to": "India",
+      "storedUsdBillions": 15,
+      "tier": 3,
+      "href": "/send/united-kingdom-to-india"
+    },
+    {
+      "id": "germany-to-turkey",
+      "from": "Germany",
+      "to": "Turkey",
+      "storedUsdBillions": 13,
+      "tier": 3,
+      "href": "/send/germany-to-turkey"
+    },
+    {
+      "id": "france-to-morocco",
+      "from": "France",
+      "to": "Morocco",
+      "storedUsdBillions": 11,
+      "tier": 3,
+      "href": "/send/france-to-morocco"
+    },
+    {
+      "id": "russia-to-uzbekistan",
+      "from": "Russia",
+      "to": "Uzbekistan",
+      "storedUsdBillions": 14,
+      "tier": 3,
+      "href": "/send/russia-to-uzbekistan"
+    },
+    {
+      "id": "us-to-dominican-republic",
+      "from": "United States",
+      "to": "Dominican Republic",
+      "storedUsdBillions": 10.4,
+      "tier": 3,
+      "href": "/send/us-to-dominican-republic"
+    },
+    {
+      "id": "us-to-honduras",
+      "from": "United States",
+      "to": "Honduras",
+      "storedUsdBillions": 9.1,
+      "tier": 3,
+      "href": "/send/us-to-honduras"
+    },
+    {
+      "id": "us-to-colombia",
+      "from": "United States",
+      "to": "Colombia",
+      "storedUsdBillions": 9.8,
+      "tier": 3,
+      "href": "/send/us-to-colombia"
+    },
+    {
+      "id": "canada-to-india",
+      "from": "Canada",
+      "to": "India",
+      "storedUsdBillions": 8,
+      "tier": 3,
+      "href": "/send/canada-to-india"
+    },
+    {
+      "id": "kuwait-to-india",
+      "from": "Kuwait",
+      "to": "India",
+      "storedUsdBillions": 9,
+      "tier": 3,
+      "href": "/send/kuwait-to-india"
+    },
+    {
+      "id": "qatar-to-india",
+      "from": "Qatar",
+      "to": "India",
+      "storedUsdBillions": 8,
+      "tier": 3,
+      "href": "/send/qatar-to-india"
+    },
+    {
+      "id": "us-to-el-salvador",
+      "from": "United States",
+      "to": "El Salvador",
+      "storedUsdBillions": 8.2,
+      "tier": 3,
+      "href": "/send/us-to-el-salvador"
+    },
+    {
+      "id": "us-to-nigeria",
+      "from": "United States",
+      "to": "Nigeria",
+      "storedUsdBillions": 7,
+      "tier": 2,
+      "href": "/send/us-to-nigeria"
+    },
+    {
+      "id": "us-to-ecuador",
+      "from": "United States",
+      "to": "Ecuador",
+      "storedUsdBillions": 4.4,
+      "tier": 2,
+      "href": "/send/us-to-ecuador"
+    },
+    {
+      "id": "us-to-jamaica",
+      "from": "United States",
+      "to": "Jamaica",
+      "storedUsdBillions": 3.8,
+      "tier": 2,
+      "href": "/send/us-to-jamaica"
+    },
+    {
+      "id": "us-to-haiti",
+      "from": "United States",
+      "to": "Haiti",
+      "storedUsdBillions": 4,
+      "tier": 2,
+      "href": "/send/us-to-haiti"
+    },
+    {
+      "id": "us-to-nicaragua",
+      "from": "United States",
+      "to": "Nicaragua",
+      "storedUsdBillions": 4.5,
+      "tier": 2,
+      "href": "/send/us-to-nicaragua"
+    },
+    {
+      "id": "us-to-kenya",
+      "from": "United States",
+      "to": "Kenya",
+      "storedUsdBillions": 3,
+      "tier": 2,
+      "href": "/send/us-to-kenya"
+    },
+    {
+      "id": "uae-to-bangladesh",
+      "from": "UAE",
+      "to": "Bangladesh",
+      "storedUsdBillions": 7,
+      "tier": 2,
+      "href": "/send/uae-to-bangladesh"
+    },
+    {
+      "id": "uae-to-philippines",
+      "from": "UAE",
+      "to": "Philippines",
+      "storedUsdBillions": 6,
+      "tier": 2,
+      "href": "/send/uae-to-philippines"
+    },
+    {
+      "id": "uae-to-nepal",
+      "from": "UAE",
+      "to": "Nepal",
+      "storedUsdBillions": 5,
+      "tier": 2,
+      "href": "/send/uae-to-nepal"
+    },
+    {
+      "id": "saudi-arabia-to-bangladesh",
+      "from": "Saudi Arabia",
+      "to": "Bangladesh",
+      "storedUsdBillions": 5,
+      "tier": 2,
+      "href": "/send/saudi-arabia-to-bangladesh"
+    },
+    {
+      "id": "saudi-arabia-to-egypt",
+      "from": "Saudi Arabia",
+      "to": "Egypt",
+      "storedUsdBillions": 6,
+      "tier": 2,
+      "href": "/send/saudi-arabia-to-egypt"
+    },
+    {
+      "id": "saudi-arabia-to-philippines",
+      "from": "Saudi Arabia",
+      "to": "Philippines",
+      "storedUsdBillions": 4,
+      "tier": 2,
+      "href": "/send/saudi-arabia-to-philippines"
+    },
+    {
+      "id": "kuwait-to-pakistan",
+      "from": "Kuwait",
+      "to": "Pakistan",
+      "storedUsdBillions": 4,
+      "tier": 2,
+      "href": "/send/kuwait-to-pakistan"
+    },
+    {
+      "id": "qatar-to-nepal",
+      "from": "Qatar",
+      "to": "Nepal",
+      "storedUsdBillions": 3.5,
+      "tier": 2,
+      "href": "/send/qatar-to-nepal"
+    },
+    {
+      "id": "united-kingdom-to-nigeria",
+      "from": "United Kingdom",
+      "to": "Nigeria",
+      "storedUsdBillions": 4,
+      "tier": 2,
+      "href": "/send/united-kingdom-to-nigeria"
+    },
+    {
+      "id": "united-kingdom-to-pakistan",
+      "from": "United Kingdom",
+      "to": "Pakistan",
+      "storedUsdBillions": 3.5,
+      "tier": 2,
+      "href": "/send/united-kingdom-to-pakistan"
+    },
+    {
+      "id": "united-kingdom-to-ghana",
+      "from": "United Kingdom",
+      "to": "Ghana",
+      "storedUsdBillions": 2.5,
+      "tier": 2,
+      "href": "/send/united-kingdom-to-ghana"
+    },
+    {
+      "id": "united-kingdom-to-kenya",
+      "from": "United Kingdom",
+      "to": "Kenya",
+      "storedUsdBillions": 2.5,
+      "tier": 2,
+      "href": "/send/united-kingdom-to-kenya"
+    },
+    {
+      "id": "germany-to-india",
+      "from": "Germany",
+      "to": "India",
+      "storedUsdBillions": 3,
+      "tier": 2,
+      "href": "/send/germany-to-india"
+    },
+    {
+      "id": "france-to-algeria",
+      "from": "France",
+      "to": "Algeria",
+      "storedUsdBillions": 2.5,
+      "tier": 2,
+      "href": "/send/france-to-algeria"
+    },
+    {
+      "id": "france-to-tunisia",
+      "from": "France",
+      "to": "Tunisia",
+      "storedUsdBillions": 2.4,
+      "tier": 2,
+      "href": "/send/france-to-tunisia"
+    },
+    {
+      "id": "france-to-senegal",
+      "from": "France",
+      "to": "Senegal",
+      "storedUsdBillions": 2.7,
+      "tier": 2,
+      "href": "/send/france-to-senegal"
+    },
+    {
+      "id": "italy-to-romania",
+      "from": "Italy",
+      "to": "Romania",
+      "storedUsdBillions": 3,
+      "tier": 2,
+      "href": "/send/italy-to-romania"
+    },
+    {
+      "id": "italy-to-morocco",
+      "from": "Italy",
+      "to": "Morocco",
+      "storedUsdBillions": 2.5,
+      "tier": 2,
+      "href": "/send/italy-to-morocco"
+    },
+    {
+      "id": "spain-to-colombia",
+      "from": "Spain",
+      "to": "Colombia",
+      "storedUsdBillions": 3,
+      "tier": 2,
+      "href": "/send/spain-to-colombia"
+    },
+    {
+      "id": "spain-to-morocco",
+      "from": "Spain",
+      "to": "Morocco",
+      "storedUsdBillions": 2,
+      "tier": 2,
+      "href": "/send/spain-to-morocco"
+    },
+    {
+      "id": "russia-to-ukraine",
+      "from": "Russia",
+      "to": "Ukraine",
+      "storedUsdBillions": 2.5,
+      "tier": 2,
+      "href": "/send/russia-to-ukraine"
+    },
+    {
+      "id": "russia-to-tajikistan",
+      "from": "Russia",
+      "to": "Tajikistan",
+      "storedUsdBillions": 2.5,
+      "tier": 2,
+      "href": "/send/russia-to-tajikistan"
+    },
+    {
+      "id": "south-africa-to-zimbabwe",
+      "from": "South Africa",
+      "to": "Zimbabwe",
+      "storedUsdBillions": 1.7,
+      "tier": 2,
+      "href": "/send/south-africa-to-zimbabwe"
+    },
+    {
+      "id": "canada-to-philippines",
+      "from": "Canada",
+      "to": "Philippines",
+      "storedUsdBillions": 3,
+      "tier": 2,
+      "href": "/send/canada-to-philippines"
+    },
+    {
+      "id": "australia-to-philippines",
+      "from": "Australia",
+      "to": "Philippines",
+      "storedUsdBillions": 2.5,
+      "tier": 2,
+      "href": "/send/australia-to-philippines"
+    },
+    {
+      "id": "australia-to-india",
+      "from": "Australia",
+      "to": "India",
+      "storedUsdBillions": 3,
+      "tier": 2,
+      "href": "/send/australia-to-india"
+    },
+    {
+      "id": "japan-to-philippines",
+      "from": "Japan",
+      "to": "Philippines",
+      "storedUsdBillions": 2,
+      "tier": 2,
+      "href": "/send/japan-to-philippines"
+    },
+    {
+      "id": "japan-to-vietnam",
+      "from": "Japan",
+      "to": "Vietnam",
+      "storedUsdBillions": 2,
+      "tier": 2,
+      "href": "/send/japan-to-vietnam"
+    },
+    {
+      "id": "south-korea-to-vietnam",
+      "from": "South Korea",
+      "to": "Vietnam",
+      "storedUsdBillions": 2,
+      "tier": 2,
+      "href": "/send/south-korea-to-vietnam"
+    },
+    {
+      "id": "malaysia-to-bangladesh",
+      "from": "Malaysia",
+      "to": "Bangladesh",
+      "storedUsdBillions": 2.5,
+      "tier": 2,
+      "href": "/send/malaysia-to-bangladesh"
+    },
+    {
+      "id": "portugal-to-brazil",
+      "from": "Portugal",
+      "to": "Brazil",
+      "storedUsdBillions": 2,
+      "tier": 2,
+      "href": "/send/portugal-to-brazil"
+    },
+    {
+      "id": "south-africa-to-mozambique",
+      "from": "South Africa",
+      "to": "Mozambique",
+      "storedUsdBillions": 1.5,
+      "tier": 2,
+      "href": "/send/south-africa-to-mozambique"
+    },
+    {
+      "id": "malaysia-to-indonesia",
+      "from": "Malaysia",
+      "to": "Indonesia",
+      "storedUsdBillions": 2,
+      "tier": 2,
+      "href": "/send/malaysia-to-indonesia"
+    },
+    {
+      "id": "italy-to-bangladesh",
+      "from": "Italy",
+      "to": "Bangladesh",
+      "storedUsdBillions": 2,
+      "tier": 2,
+      "href": "/send/italy-to-bangladesh"
+    },
+    {
+      "id": "spain-to-ecuador",
+      "from": "Spain",
+      "to": "Ecuador",
+      "storedUsdBillions": 2.5,
+      "tier": 2,
+      "href": "/send/spain-to-ecuador"
+    },
+    {
+      "id": "netherlands-to-morocco",
+      "from": "Netherlands",
+      "to": "Morocco",
+      "storedUsdBillions": 1.5,
+      "tier": 1,
+      "href": "/send/netherlands-to-morocco"
+    },
+    {
+      "id": "belgium-to-morocco",
+      "from": "Belgium",
+      "to": "Morocco",
+      "storedUsdBillions": 1.2,
+      "tier": 1,
+      "href": "/send/belgium-to-morocco"
+    },
+    {
+      "id": "sweden-to-somalia",
+      "from": "Sweden",
+      "to": "Somalia",
+      "storedUsdBillions": 0.8,
+      "tier": 1,
+      "href": "/send/sweden-to-somalia"
+    },
+    {
+      "id": "norway-to-somalia",
+      "from": "Norway",
+      "to": "Somalia",
+      "storedUsdBillions": 0.7,
+      "tier": 1,
+      "href": "/send/norway-to-somalia"
+    },
+    {
+      "id": "india-to-nepal",
+      "from": "India",
+      "to": "Nepal",
+      "storedUsdBillions": 1.2,
+      "tier": 1,
+      "href": "/send/india-to-nepal"
+    },
+    {
+      "id": "mexico-to-guatemala",
+      "from": "Mexico",
+      "to": "Guatemala",
+      "storedUsdBillions": 0.8,
+      "tier": 1,
+      "href": "/send/mexico-to-guatemala"
+    },
+    {
+      "id": "china-to-vietnam",
+      "from": "China",
+      "to": "Vietnam",
+      "storedUsdBillions": 1.2,
+      "tier": 1,
+      "href": "/send/china-to-vietnam"
+    },
+    {
+      "id": "thailand-to-myanmar",
+      "from": "Thailand",
+      "to": "Myanmar",
+      "storedUsdBillions": 1,
+      "tier": 1,
+      "href": "/send/thailand-to-myanmar"
+    },
+    {
+      "id": "thailand-to-cambodia",
+      "from": "Thailand",
+      "to": "Cambodia",
+      "storedUsdBillions": 0.7,
+      "tier": 1,
+      "href": "/send/thailand-to-cambodia"
+    }
+  ],
+  "featuredCorridorIds": [
+    "us-to-mexico",
+    "us-to-india",
+    "us-to-philippines"
+  ],
+  "corridorPages": [
+    {
+      "id": "australia-to-india",
+      "from": "Australia",
+      "to": "India",
+      "href": "/send/australia-to-india",
+      "dedicated": true,
+      "storedUsdBillions": 3
+    },
+    {
+      "id": "australia-to-philippines",
+      "from": "Australia",
+      "to": "Philippines",
+      "href": "/send/australia-to-philippines",
+      "dedicated": true,
+      "storedUsdBillions": 2.5
+    },
+    {
+      "id": "belgium-to-morocco",
+      "from": "Belgium",
+      "to": "Morocco",
+      "href": "/send/belgium-to-morocco",
+      "dedicated": true,
+      "storedUsdBillions": 1.2
+    },
+    {
+      "id": "canada-to-india",
+      "from": "Canada",
+      "to": "India",
+      "href": "/send/canada-to-india",
+      "dedicated": true,
+      "storedUsdBillions": 8
+    },
+    {
+      "id": "canada-to-philippines",
+      "from": "Canada",
+      "to": "Philippines",
+      "href": "/send/canada-to-philippines",
+      "dedicated": true,
+      "storedUsdBillions": 3
+    },
+    {
+      "id": "china-to-vietnam",
+      "from": "China",
+      "to": "Vietnam",
+      "href": "/send/china-to-vietnam",
+      "dedicated": true,
+      "storedUsdBillions": 1.2
+    },
+    {
+      "id": "france-to-algeria",
+      "from": "France",
+      "to": "Algeria",
+      "href": "/send/france-to-algeria",
+      "dedicated": false,
+      "storedUsdBillions": 2.5
+    },
+    {
+      "id": "france-to-morocco",
+      "from": "France",
+      "to": "Morocco",
+      "href": "/send/france-to-morocco",
+      "dedicated": true,
+      "storedUsdBillions": 11
+    },
+    {
+      "id": "france-to-senegal",
+      "from": "France",
+      "to": "Senegal",
+      "href": "/send/france-to-senegal",
+      "dedicated": true,
+      "storedUsdBillions": 2.7
+    },
+    {
+      "id": "france-to-tunisia",
+      "from": "France",
+      "to": "Tunisia",
+      "href": "/send/france-to-tunisia",
+      "dedicated": false,
+      "storedUsdBillions": 2.4
+    },
+    {
+      "id": "germany-to-india",
+      "from": "Germany",
+      "to": "India",
+      "href": "/send/germany-to-india",
+      "dedicated": true,
+      "storedUsdBillions": 3
+    },
+    {
+      "id": "germany-to-turkey",
+      "from": "Germany",
+      "to": "Turkey",
+      "href": "/send/germany-to-turkey",
+      "dedicated": false,
+      "storedUsdBillions": 13
+    },
+    {
+      "id": "india-to-nepal",
+      "from": "India",
+      "to": "Nepal",
+      "href": "/send/india-to-nepal",
+      "dedicated": true,
+      "storedUsdBillions": 1.2
+    },
+    {
+      "id": "italy-to-bangladesh",
+      "from": "Italy",
+      "to": "Bangladesh",
+      "href": "/send/italy-to-bangladesh",
+      "dedicated": true,
+      "storedUsdBillions": 2
+    },
+    {
+      "id": "italy-to-morocco",
+      "from": "Italy",
+      "to": "Morocco",
+      "href": "/send/italy-to-morocco",
+      "dedicated": true,
+      "storedUsdBillions": 2.5
+    },
+    {
+      "id": "italy-to-romania",
+      "from": "Italy",
+      "to": "Romania",
+      "href": "/send/italy-to-romania",
+      "dedicated": false,
+      "storedUsdBillions": 3
+    },
+    {
+      "id": "japan-to-philippines",
+      "from": "Japan",
+      "to": "Philippines",
+      "href": "/send/japan-to-philippines",
+      "dedicated": true,
+      "storedUsdBillions": 2
+    },
+    {
+      "id": "japan-to-vietnam",
+      "from": "Japan",
+      "to": "Vietnam",
+      "href": "/send/japan-to-vietnam",
+      "dedicated": true,
+      "storedUsdBillions": 2
+    },
+    {
+      "id": "kuwait-to-india",
+      "from": "Kuwait",
+      "to": "India",
+      "href": "/send/kuwait-to-india",
+      "dedicated": true,
+      "storedUsdBillions": 9
+    },
+    {
+      "id": "kuwait-to-pakistan",
+      "from": "Kuwait",
+      "to": "Pakistan",
+      "href": "/send/kuwait-to-pakistan",
+      "dedicated": true,
+      "storedUsdBillions": 4
+    },
+    {
+      "id": "malaysia-to-bangladesh",
+      "from": "Malaysia",
+      "to": "Bangladesh",
+      "href": "/send/malaysia-to-bangladesh",
+      "dedicated": true,
+      "storedUsdBillions": 2.5
+    },
+    {
+      "id": "malaysia-to-indonesia",
+      "from": "Malaysia",
+      "to": "Indonesia",
+      "href": "/send/malaysia-to-indonesia",
+      "dedicated": true,
+      "storedUsdBillions": 2
+    },
+    {
+      "id": "mexico-to-guatemala",
+      "from": "Mexico",
+      "to": "Guatemala",
+      "href": "/send/mexico-to-guatemala",
+      "dedicated": true,
+      "storedUsdBillions": 0.8
+    },
+    {
+      "id": "netherlands-to-morocco",
+      "from": "Netherlands",
+      "to": "Morocco",
+      "href": "/send/netherlands-to-morocco",
+      "dedicated": true,
+      "storedUsdBillions": 1.5
+    },
+    {
+      "id": "norway-to-somalia",
+      "from": "Norway",
+      "to": "Somalia",
+      "href": "/send/norway-to-somalia",
+      "dedicated": false,
+      "storedUsdBillions": 0.7
+    },
+    {
+      "id": "portugal-to-brazil",
+      "from": "Portugal",
+      "to": "Brazil",
+      "href": "/send/portugal-to-brazil",
+      "dedicated": false,
+      "storedUsdBillions": 2
+    },
+    {
+      "id": "qatar-to-india",
+      "from": "Qatar",
+      "to": "India",
+      "href": "/send/qatar-to-india",
+      "dedicated": true,
+      "storedUsdBillions": 8
+    },
+    {
+      "id": "qatar-to-nepal",
+      "from": "Qatar",
+      "to": "Nepal",
+      "href": "/send/qatar-to-nepal",
+      "dedicated": true,
+      "storedUsdBillions": 3.5
+    },
+    {
+      "id": "russia-to-tajikistan",
+      "from": "Russia",
+      "to": "Tajikistan",
+      "href": "/send/russia-to-tajikistan",
+      "dedicated": false,
+      "storedUsdBillions": 2.5
+    },
+    {
+      "id": "russia-to-ukraine",
+      "from": "Russia",
+      "to": "Ukraine",
+      "href": "/send/russia-to-ukraine",
+      "dedicated": true,
+      "storedUsdBillions": 2.5
+    },
+    {
+      "id": "russia-to-uzbekistan",
+      "from": "Russia",
+      "to": "Uzbekistan",
+      "href": "/send/russia-to-uzbekistan",
+      "dedicated": true,
+      "storedUsdBillions": 14
+    },
+    {
+      "id": "saudi-arabia-to-bangladesh",
+      "from": "Saudi Arabia",
+      "to": "Bangladesh",
+      "href": "/send/saudi-arabia-to-bangladesh",
+      "dedicated": true,
+      "storedUsdBillions": 5
+    },
+    {
+      "id": "saudi-arabia-to-egypt",
+      "from": "Saudi Arabia",
+      "to": "Egypt",
+      "href": "/send/saudi-arabia-to-egypt",
+      "dedicated": true,
+      "storedUsdBillions": 6
+    },
+    {
+      "id": "saudi-arabia-to-india",
+      "from": "Saudi Arabia",
+      "to": "India",
+      "href": "/send/saudi-arabia-to-india",
+      "dedicated": true,
+      "storedUsdBillions": 32
+    },
+    {
+      "id": "saudi-arabia-to-pakistan",
+      "from": "Saudi Arabia",
+      "to": "Pakistan",
+      "href": "/send/saudi-arabia-to-pakistan",
+      "dedicated": true,
+      "storedUsdBillions": 16
+    },
+    {
+      "id": "saudi-arabia-to-philippines",
+      "from": "Saudi Arabia",
+      "to": "Philippines",
+      "href": "/send/saudi-arabia-to-philippines",
+      "dedicated": true,
+      "storedUsdBillions": 4
+    },
+    {
+      "id": "south-africa-to-mozambique",
+      "from": "South Africa",
+      "to": "Mozambique",
+      "href": "/send/south-africa-to-mozambique",
+      "dedicated": false,
+      "storedUsdBillions": 1.5
+    },
+    {
+      "id": "south-africa-to-zimbabwe",
+      "from": "South Africa",
+      "to": "Zimbabwe",
+      "href": "/send/south-africa-to-zimbabwe",
+      "dedicated": false,
+      "storedUsdBillions": 1.7
+    },
+    {
+      "id": "south-korea-to-vietnam",
+      "from": "South Korea",
+      "to": "Vietnam",
+      "href": "/send/south-korea-to-vietnam",
+      "dedicated": true,
+      "storedUsdBillions": 2
+    },
+    {
+      "id": "spain-to-colombia",
+      "from": "Spain",
+      "to": "Colombia",
+      "href": "/send/spain-to-colombia",
+      "dedicated": true,
+      "storedUsdBillions": 3
+    },
+    {
+      "id": "spain-to-ecuador",
+      "from": "Spain",
+      "to": "Ecuador",
+      "href": "/send/spain-to-ecuador",
+      "dedicated": true,
+      "storedUsdBillions": 2.5
+    },
+    {
+      "id": "spain-to-morocco",
+      "from": "Spain",
+      "to": "Morocco",
+      "href": "/send/spain-to-morocco",
+      "dedicated": true,
+      "storedUsdBillions": 2
+    },
+    {
+      "id": "sweden-to-somalia",
+      "from": "Sweden",
+      "to": "Somalia",
+      "href": "/send/sweden-to-somalia",
+      "dedicated": false,
+      "storedUsdBillions": 0.8
+    },
+    {
+      "id": "thailand-to-cambodia",
+      "from": "Thailand",
+      "to": "Cambodia",
+      "href": "/send/thailand-to-cambodia",
+      "dedicated": false,
+      "storedUsdBillions": 0.7
+    },
+    {
+      "id": "thailand-to-myanmar",
+      "from": "Thailand",
+      "to": "Myanmar",
+      "href": "/send/thailand-to-myanmar",
+      "dedicated": false,
+      "storedUsdBillions": 1
+    },
+    {
+      "id": "uae-to-bangladesh",
+      "from": "UAE",
+      "to": "Bangladesh",
+      "href": "/send/uae-to-bangladesh",
+      "dedicated": true,
+      "storedUsdBillions": 7
+    },
+    {
+      "id": "uae-to-india",
+      "from": "UAE",
+      "to": "India",
+      "href": "/send/uae-to-india",
+      "dedicated": true,
+      "storedUsdBillions": 42
+    },
+    {
+      "id": "uae-to-nepal",
+      "from": "UAE",
+      "to": "Nepal",
+      "href": "/send/uae-to-nepal",
+      "dedicated": true,
+      "storedUsdBillions": 5
+    },
+    {
+      "id": "uae-to-pakistan",
+      "from": "UAE",
+      "to": "Pakistan",
+      "href": "/send/uae-to-pakistan",
+      "dedicated": true,
+      "storedUsdBillions": 18
+    },
+    {
+      "id": "uae-to-philippines",
+      "from": "UAE",
+      "to": "Philippines",
+      "href": "/send/uae-to-philippines",
+      "dedicated": true,
+      "storedUsdBillions": 6
+    },
+    {
+      "id": "united-kingdom-to-ghana",
+      "from": "United Kingdom",
+      "to": "Ghana",
+      "href": "/send/united-kingdom-to-ghana",
+      "dedicated": true,
+      "storedUsdBillions": 2.5
+    },
+    {
+      "id": "united-kingdom-to-india",
+      "from": "United Kingdom",
+      "to": "India",
+      "href": "/send/united-kingdom-to-india",
+      "dedicated": true,
+      "storedUsdBillions": 15
+    },
+    {
+      "id": "united-kingdom-to-kenya",
+      "from": "United Kingdom",
+      "to": "Kenya",
+      "href": "/send/united-kingdom-to-kenya",
+      "dedicated": true,
+      "storedUsdBillions": 2.5
+    },
+    {
+      "id": "united-kingdom-to-nigeria",
+      "from": "United Kingdom",
+      "to": "Nigeria",
+      "href": "/send/united-kingdom-to-nigeria",
+      "dedicated": true,
+      "storedUsdBillions": 4
+    },
+    {
+      "id": "united-kingdom-to-pakistan",
+      "from": "United Kingdom",
+      "to": "Pakistan",
+      "href": "/send/united-kingdom-to-pakistan",
+      "dedicated": true,
+      "storedUsdBillions": 3.5
+    },
+    {
+      "id": "us-to-bangladesh",
+      "from": "United States",
+      "to": "Bangladesh",
+      "href": "/send/us-to-bangladesh",
+      "dedicated": true
+    },
+    {
+      "id": "us-to-china",
+      "from": "United States",
+      "to": "China",
+      "href": "/send/us-to-china",
+      "dedicated": true,
+      "storedUsdBillions": 35
+    },
+    {
+      "id": "us-to-colombia",
+      "from": "United States",
+      "to": "Colombia",
+      "href": "/send/us-to-colombia",
+      "dedicated": true,
+      "storedUsdBillions": 9.8
+    },
+    {
+      "id": "us-to-dominican-republic",
+      "from": "United States",
+      "to": "Dominican Republic",
+      "href": "/send/us-to-dominican-republic",
+      "dedicated": true,
+      "storedUsdBillions": 10.4
+    },
+    {
+      "id": "us-to-ecuador",
+      "from": "United States",
+      "to": "Ecuador",
+      "href": "/send/us-to-ecuador",
+      "dedicated": true,
+      "storedUsdBillions": 4.4
+    },
+    {
+      "id": "us-to-egypt",
+      "from": "United States",
+      "to": "Egypt",
+      "href": "/send/us-to-egypt",
+      "dedicated": true
+    },
+    {
+      "id": "us-to-el-salvador",
+      "from": "United States",
+      "to": "El Salvador",
+      "href": "/send/us-to-el-salvador",
+      "dedicated": true,
+      "storedUsdBillions": 8.2
+    },
+    {
+      "id": "us-to-ghana",
+      "from": "United States",
+      "to": "Ghana",
+      "href": "/send/us-to-ghana",
+      "dedicated": true
+    },
+    {
+      "id": "us-to-guatemala",
+      "from": "United States",
+      "to": "Guatemala",
+      "href": "/send/us-to-guatemala",
+      "dedicated": true,
+      "storedUsdBillions": 19
+    },
+    {
+      "id": "us-to-haiti",
+      "from": "United States",
+      "to": "Haiti",
+      "href": "/send/us-to-haiti",
+      "dedicated": true,
+      "storedUsdBillions": 4
+    },
+    {
+      "id": "us-to-honduras",
+      "from": "United States",
+      "to": "Honduras",
+      "href": "/send/us-to-honduras",
+      "dedicated": true,
+      "storedUsdBillions": 9.1
+    },
+    {
+      "id": "us-to-india",
+      "from": "United States",
+      "to": "India",
+      "href": "/send/us-to-india",
+      "dedicated": true,
+      "storedUsdBillions": 54
+    },
+    {
+      "id": "us-to-indonesia",
+      "from": "United States",
+      "to": "Indonesia",
+      "href": "/send/us-to-indonesia",
+      "dedicated": true
+    },
+    {
+      "id": "us-to-jamaica",
+      "from": "United States",
+      "to": "Jamaica",
+      "href": "/send/us-to-jamaica",
+      "dedicated": false,
+      "storedUsdBillions": 3.8
+    },
+    {
+      "id": "us-to-jordan",
+      "from": "United States",
+      "to": "Jordan",
+      "href": "/send/us-to-jordan",
+      "dedicated": true
+    },
+    {
+      "id": "us-to-kenya",
+      "from": "United States",
+      "to": "Kenya",
+      "href": "/send/us-to-kenya",
+      "dedicated": true,
+      "storedUsdBillions": 3
+    },
+    {
+      "id": "us-to-lebanon",
+      "from": "United States",
+      "to": "Lebanon",
+      "href": "/send/us-to-lebanon",
+      "dedicated": true
+    },
+    {
+      "id": "us-to-malaysia",
+      "from": "United States",
+      "to": "Malaysia",
+      "href": "/send/us-to-malaysia",
+      "dedicated": true
+    },
+    {
+      "id": "us-to-mexico",
+      "from": "United States",
+      "to": "Mexico",
+      "href": "/send/us-to-mexico",
+      "dedicated": true,
+      "storedUsdBillions": 68
+    },
+    {
+      "id": "us-to-morocco",
+      "from": "United States",
+      "to": "Morocco",
+      "href": "/send/us-to-morocco",
+      "dedicated": true
+    },
+    {
+      "id": "us-to-nepal",
+      "from": "United States",
+      "to": "Nepal",
+      "href": "/send/us-to-nepal",
+      "dedicated": true
+    },
+    {
+      "id": "us-to-nicaragua",
+      "from": "United States",
+      "to": "Nicaragua",
+      "href": "/send/us-to-nicaragua",
+      "dedicated": false,
+      "storedUsdBillions": 4.5
+    },
+    {
+      "id": "us-to-nigeria",
+      "from": "United States",
+      "to": "Nigeria",
+      "href": "/send/us-to-nigeria",
+      "dedicated": true,
+      "storedUsdBillions": 7
+    },
+    {
+      "id": "us-to-pakistan",
+      "from": "United States",
+      "to": "Pakistan",
+      "href": "/send/us-to-pakistan",
+      "dedicated": true
+    },
+    {
+      "id": "us-to-philippines",
+      "from": "United States",
+      "to": "Philippines",
+      "href": "/send/us-to-philippines",
+      "dedicated": true,
+      "storedUsdBillions": 22
+    },
+    {
+      "id": "us-to-senegal",
+      "from": "United States",
+      "to": "Senegal",
+      "href": "/send/us-to-senegal",
+      "dedicated": true
+    },
+    {
+      "id": "us-to-sri-lanka",
+      "from": "United States",
+      "to": "Sri Lanka",
+      "href": "/send/us-to-sri-lanka",
+      "dedicated": true
+    },
+    {
+      "id": "us-to-tanzania",
+      "from": "United States",
+      "to": "Tanzania",
+      "href": "/send/us-to-tanzania",
+      "dedicated": true
+    },
+    {
+      "id": "us-to-ukraine",
+      "from": "United States",
+      "to": "Ukraine",
+      "href": "/send/us-to-ukraine",
+      "dedicated": true
+    },
+    {
+      "id": "us-to-uzbekistan",
+      "from": "United States",
+      "to": "Uzbekistan",
+      "href": "/send/us-to-uzbekistan",
+      "dedicated": true
+    },
+    {
+      "id": "us-to-vietnam",
+      "from": "United States",
+      "to": "Vietnam",
+      "href": "/send/us-to-vietnam",
+      "dedicated": true,
+      "storedUsdBillions": 14
+    }
+  ],
+  "telcoinMnoCountries": [
+    "Philippines",
+    "Malaysia",
+    "Australia",
+    "Canada"
+  ]
+}

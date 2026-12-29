@@ -1,0 +1,1896 @@
+{
+  "source": "World Bank World Development Indicators, personal remittances",
+  "indicators": {
+    "inflow": "BX.TRF.PWKR.CD.DT",
+    "outflow": "BM.TRF.PWKR.CD.DT",
+    "gdpPct": "BX.TRF.PWKR.DT.GD.ZS"
+  },
+  "fetchedAt": "2026-12-29T21:38:33.685Z",
+  "world": {
+    "year": 2025,
+    "value": 954007196014.193,
+    "source": "World Bank",
+    "indicator": "BX.TRF.PWKR.CD.DT",
+    "lastUpdated": "2026-12-16"
+  },
+  "countries": {
+    "Afghanistan": {
+      "iso2": "AF",
+      "inflowUsd": 788917115.24523,
+      "inflowYear": 2020,
+      "outflowUsd": 225420606.479917,
+      "outflowYear": 2020,
+      "gdpPct": 3.95329685319887,
+      "gdpYear": 2020
+    },
+    "Albania": {
+      "iso2": "AL",
+      "inflowUsd": 2562575021.96627,
+      "inflowYear": 2025,
+      "outflowUsd": 227248699.381388,
+      "outflowYear": 2025,
+      "gdpPct": 8.39870151096019,
+      "gdpYear": 2025
+    },
+    "Algeria": {
+      "iso2": "DZ",
+      "inflowUsd": 1690881184.93795,
+      "inflowYear": 2025,
+      "outflowUsd": 123748403.567766,
+      "outflowYear": 2025,
+      "gdpPct": 0.589093113168878,
+      "gdpYear": 2025
+    },
+    "Angola": {
+      "iso2": "AO",
+      "inflowUsd": 51721590.3392523,
+      "inflowYear": 2025,
+      "outflowUsd": 419619708.252409,
+      "outflowYear": 2025,
+      "gdpPct": 0.042648552087628,
+      "gdpYear": 2025
+    },
+    "Argentina": {
+      "iso2": "AR",
+      "inflowUsd": 922825507.949012,
+      "inflowYear": 2025,
+      "outflowUsd": 842494870.640342,
+      "outflowYear": 2025,
+      "gdpPct": 0.13467837984779,
+      "gdpYear": 2025
+    },
+    "Australia": {
+      "iso2": "AU",
+      "inflowUsd": 2006025238.58007,
+      "inflowYear": 2025,
+      "outflowUsd": 15983019755.4853,
+      "outflowYear": 2025,
+      "gdpPct": 0.111143385691452,
+      "gdpYear": 2025
+    },
+    "Austria": {
+      "iso2": "AT",
+      "inflowUsd": 3852966731.99007,
+      "inflowYear": 2025,
+      "outflowUsd": 11009088803.4923,
+      "outflowYear": 2025,
+      "gdpPct": 0.658004961389602,
+      "gdpYear": 2025
+    },
+    "Bangladesh": {
+      "iso2": "BD",
+      "inflowUsd": 33879048131.6068,
+      "inflowYear": 2025,
+      "outflowUsd": 164946704.912563,
+      "outflowYear": 2025,
+      "gdpPct": 7.42441824923219,
+      "gdpYear": 2025
+    },
+    "Belgium": {
+      "iso2": "BE",
+      "inflowUsd": 16587374272.2206,
+      "inflowYear": 2025,
+      "outflowUsd": 10251790967.361,
+      "outflowYear": 2025,
+      "gdpPct": 2.28644260229983,
+      "gdpYear": 2025
+    },
+    "Bhutan": {
+      "iso2": "BT",
+      "inflowUsd": 253228250.536968,
+      "inflowYear": 2025,
+      "outflowUsd": 65487066.3897562,
+      "outflowYear": 2025,
+      "gdpPct": 6.93006220468707,
+      "gdpYear": 2025
+    },
+    "Bolivia": {
+      "iso2": "BO",
+      "inflowUsd": 1246451596.58974,
+      "inflowYear": 2025,
+      "outflowUsd": 140533096.222054,
+      "outflowYear": 2025,
+      "gdpPct": 1.92445862440849,
+      "gdpYear": 2025
+    },
+    "Brazil": {
+      "iso2": "BR",
+      "inflowUsd": 4758109116.62,
+      "inflowYear": 2025,
+      "outflowUsd": 1860149618.28,
+      "outflowYear": 2025,
+      "gdpPct": 0.20869631055442,
+      "gdpYear": 2025
+    },
+    "Bulgaria": {
+      "iso2": "BG",
+      "inflowUsd": 2589670000,
+      "inflowYear": 2025,
+      "outflowUsd": 558780000,
+      "outflowYear": 2025,
+      "gdpPct": 1.97120565453863,
+      "gdpYear": 2025
+    },
+    "Myanmar": {
+      "iso2": "MM",
+      "inflowUsd": 2553189788.15473,
+      "inflowYear": 2019,
+      "outflowUsd": 178868962.971662,
+      "outflowYear": 2019,
+      "gdpPct": 3.40130043966145,
+      "gdpYear": 2019
+    },
+    "Cambodia": {
+      "iso2": "KH",
+      "inflowUsd": 2198195091.66519,
+      "inflowYear": 2025,
+      "outflowUsd": 345636535.070741,
+      "outflowYear": 2025,
+      "gdpPct": 4.28773337330923,
+      "gdpYear": 2025
+    },
+    "Cameroon": {
+      "iso2": "CM",
+      "inflowUsd": 690153000.670355,
+      "inflowYear": 2024,
+      "outflowUsd": 101289174.997134,
+      "outflowYear": 2024,
+      "gdpPct": 1.29492646677846,
+      "gdpYear": 2024
+    },
+    "Canada": {
+      "iso2": "CA",
+      "inflowUsd": 834011822.892797,
+      "inflowYear": 2025,
+      "outflowUsd": 15114971734.9237,
+      "outflowYear": 2025,
+      "gdpPct": 0.0359304871450384,
+      "gdpYear": 2025
+    },
+    "Sri Lanka": {
+      "iso2": "LK",
+      "inflowUsd": 8305632652.79452,
+      "inflowYear": 2025,
+      "outflowUsd": 158697236.961465,
+      "outflowYear": 2025,
+      "gdpPct": 7.63208358237983,
+      "gdpYear": 2025
+    },
+    "Chile": {
+      "iso2": "CL",
+      "inflowUsd": 100289867.6,
+      "inflowYear": 2025,
+      "outflowUsd": 691335372.399999,
+      "outflowYear": 2025,
+      "gdpPct": 0.0280632236018451,
+      "gdpYear": 2025
+    },
+    "China": {
+      "iso2": "CN",
+      "inflowUsd": 30002559370.67,
+      "inflowYear": 2025,
+      "outflowUsd": 14036676611.35,
+      "outflowYear": 2025,
+      "gdpPct": 0.153874750038044,
+      "gdpYear": 2025
+    },
+    "Taiwan": {
+      "iso2": "TW",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Colombia": {
+      "iso2": "CO",
+      "inflowUsd": 13235957681.9238,
+      "inflowYear": 2025,
+      "outflowUsd": 429158615.855671,
+      "outflowYear": 2025,
+      "gdpPct": 2.89566595071375,
+      "gdpYear": 2025
+    },
+    "Republic of Congo": {
+      "iso2": "CG",
+      "inflowUsd": 43959696.1855082,
+      "inflowYear": 2021,
+      "outflowUsd": 78323890.7341008,
+      "outflowYear": 2021,
+      "gdpPct": 0.296510284243913,
+      "gdpYear": 2021
+    },
+    "DR Congo": {
+      "iso2": "CD",
+      "inflowUsd": 3318266359.89088,
+      "inflowYear": 2025,
+      "outflowUsd": 1455739298.16385,
+      "outflowYear": 2025,
+      "gdpPct": 3.57442501917702,
+      "gdpYear": 2025
+    },
+    "Costa Rica": {
+      "iso2": "CR",
+      "inflowUsd": 845522901.988114,
+      "inflowYear": 2025,
+      "outflowUsd": 660516410.151198,
+      "outflowYear": 2025,
+      "gdpPct": 0.821654486955185,
+      "gdpYear": 2025
+    },
+    "Croatia": {
+      "iso2": "HR",
+      "inflowUsd": 7246521837.26845,
+      "inflowYear": 2025,
+      "outflowUsd": 2397117609.28897,
+      "outflowYear": 2025,
+      "gdpPct": 6.82038992423021,
+      "gdpYear": 2025
+    },
+    "Cuba": {
+      "iso2": "CU",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Cyprus": {
+      "iso2": "CY",
+      "inflowUsd": 829735584.318411,
+      "inflowYear": 2025,
+      "outflowUsd": 1476233504.30188,
+      "outflowYear": 2025,
+      "gdpPct": 1.91650333014025,
+      "gdpYear": 2025
+    },
+    "Czech Republic": {
+      "iso2": "CZ",
+      "inflowUsd": 4925413747.68388,
+      "inflowYear": 2025,
+      "outflowUsd": 5958995382.21175,
+      "outflowYear": 2025,
+      "gdpPct": 1.25960974977501,
+      "gdpYear": 2025
+    },
+    "Denmark": {
+      "iso2": "DK",
+      "inflowUsd": 1688861196.49691,
+      "inflowYear": 2025,
+      "outflowUsd": 5493522452.33973,
+      "outflowYear": 2025,
+      "gdpPct": 0.358608573918761,
+      "gdpYear": 2025
+    },
+    "Dominican Republic": {
+      "iso2": "DO",
+      "inflowUsd": 12411400000,
+      "inflowYear": 2025,
+      "outflowUsd": 1173800000,
+      "outflowYear": 2025,
+      "gdpPct": 9.74150150533788,
+      "gdpYear": 2025
+    },
+    "Ecuador": {
+      "iso2": "EC",
+      "inflowUsd": 7732594958.61812,
+      "inflowYear": 2025,
+      "outflowUsd": 447043390.870929,
+      "outflowYear": 2025,
+      "gdpPct": 5.93351880538577,
+      "gdpYear": 2025
+    },
+    "Egypt": {
+      "iso2": "EG",
+      "inflowUsd": 41517400000,
+      "inflowYear": 2025,
+      "outflowUsd": 754900000,
+      "outflowYear": 2025,
+      "gdpPct": 11.3667004965662,
+      "gdpYear": 2025
+    },
+    "El Salvador": {
+      "iso2": "SV",
+      "inflowUsd": 10098866981.4592,
+      "inflowYear": 2025,
+      "outflowUsd": 197511094.54,
+      "outflowYear": 2025,
+      "gdpPct": 27.5112692575543,
+      "gdpYear": 2025
+    },
+    "Ethiopia": {
+      "iso2": "ET",
+      "inflowUsd": 7137687012.83626,
+      "inflowYear": 2024,
+      "outflowUsd": 69266825.7046881,
+      "outflowYear": 2024,
+      "gdpPct": 4.76671083897354,
+      "gdpYear": 2024
+    },
+    "Falkland Islands": {
+      "iso2": "FK",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Finland": {
+      "iso2": "FI",
+      "inflowUsd": 876423721.076117,
+      "inflowYear": 2025,
+      "outflowUsd": 1768135174.64602,
+      "outflowYear": 2025,
+      "gdpPct": 0.275250028414992,
+      "gdpYear": 2025
+    },
+    "France": {
+      "iso2": "FR",
+      "inflowUsd": 44535945218.8091,
+      "inflowYear": 2025,
+      "outflowUsd": 22722632889.6746,
+      "outflowYear": 2025,
+      "gdpPct": 1.31769282721194,
+      "gdpYear": 2025
+    },
+    "Gabon": {
+      "iso2": "GA",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Germany": {
+      "iso2": "DE",
+      "inflowUsd": 23900454358.4594,
+      "inflowYear": 2025,
+      "outflowUsd": 26674775651.102,
+      "outflowYear": 2025,
+      "gdpPct": 0.46694292127284,
+      "gdpYear": 2025
+    },
+    "Ghana": {
+      "iso2": "GH",
+      "inflowUsd": 2422884615.85255,
+      "inflowYear": 2025,
+      "outflowUsd": 1307826418.86019,
+      "outflowYear": 2025,
+      "gdpPct": 2.12143118902723,
+      "gdpYear": 2025
+    },
+    "Greece": {
+      "iso2": "GR",
+      "inflowUsd": 582938578.521038,
+      "inflowYear": 2025,
+      "outflowUsd": 3448724597.57811,
+      "outflowYear": 2025,
+      "gdpPct": 0.20772088143721,
+      "gdpYear": 2025
+    },
+    "Guatemala": {
+      "iso2": "GT",
+      "inflowUsd": 25675464560,
+      "inflowYear": 2025,
+      "outflowUsd": 29451060,
+      "outflowYear": 2025,
+      "gdpPct": 20.8225574774497,
+      "gdpYear": 2025
+    },
+    "Guinea": {
+      "iso2": "GN",
+      "inflowUsd": 750371644.30082,
+      "inflowYear": 2025,
+      "outflowUsd": 325460625.789587,
+      "outflowYear": 2025,
+      "gdpPct": 1.7676147226882,
+      "gdpYear": 2025
+    },
+    "Haiti": {
+      "iso2": "HT",
+      "inflowUsd": 4111002565.94729,
+      "inflowYear": 2024,
+      "outflowUsd": 770001370.612673,
+      "outflowYear": 2024,
+      "gdpPct": 16.9486338151218,
+      "gdpYear": 2024
+    },
+    "Honduras": {
+      "iso2": "HN",
+      "inflowUsd": 11927362660.7513,
+      "inflowYear": 2025,
+      "outflowUsd": 328892960.339686,
+      "outflowYear": 2025,
+      "gdpPct": 30.118530958428,
+      "gdpYear": 2025
+    },
+    "Hungary": {
+      "iso2": "HU",
+      "inflowUsd": 5894784996.07492,
+      "inflowYear": 2025,
+      "outflowUsd": 1293301496.82529,
+      "outflowYear": 2025,
+      "gdpPct": 2.39148845386623,
+      "gdpYear": 2025
+    },
+    "India": {
+      "iso2": "IN",
+      "inflowUsd": 150711596171.493,
+      "inflowYear": 2025,
+      "outflowUsd": 12082648716.2297,
+      "outflowYear": 2025,
+      "gdpPct": 3.85553890578974,
+      "gdpYear": 2025
+    },
+    "Indonesia": {
+      "iso2": "ID",
+      "inflowUsd": 17601348404.982,
+      "inflowYear": 2025,
+      "outflowUsd": 11675040087.4911,
+      "outflowYear": 2025,
+      "gdpPct": 1.21754495876296,
+      "gdpYear": 2025
+    },
+    "Iran": {
+      "iso2": "IR",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Iraq": {
+      "iso2": "IQ",
+      "inflowUsd": 757000000,
+      "inflowYear": 2025,
+      "outflowUsd": 596400000,
+      "outflowYear": 2025,
+      "gdpPct": 0.33024290698875,
+      "gdpYear": 2025
+    },
+    "Ireland": {
+      "iso2": "IE",
+      "inflowUsd": 726051324.664898,
+      "inflowYear": 2025,
+      "outflowUsd": 3802292373.25131,
+      "outflowYear": 2025,
+      "gdpPct": 0.106654920542683,
+      "gdpYear": 2025
+    },
+    "Israel": {
+      "iso2": "IL",
+      "inflowUsd": 1141800000,
+      "inflowYear": 2025,
+      "outflowUsd": 1764800000,
+      "outflowYear": 2025,
+      "gdpPct": 0.185178316046507,
+      "gdpYear": 2025
+    },
+    "Italy": {
+      "iso2": "IT",
+      "inflowUsd": 14756124659.8828,
+      "inflowYear": 2025,
+      "outflowUsd": 13913930837.2866,
+      "outflowYear": 2025,
+      "gdpPct": 0.57654295173888,
+      "gdpYear": 2025
+    },
+    "Jamaica": {
+      "iso2": "JM",
+      "inflowUsd": 3698943399.34846,
+      "inflowYear": 2025,
+      "outflowUsd": 332091561.793385,
+      "outflowYear": 2025,
+      "gdpPct": 16.2913858909876,
+      "gdpYear": 2025
+    },
+    "Japan": {
+      "iso2": "JP",
+      "inflowUsd": 4726839294.97551,
+      "inflowYear": 2025,
+      "outflowUsd": 7168113690.22843,
+      "outflowYear": 2025,
+      "gdpPct": 0.10657645040329,
+      "gdpYear": 2025
+    },
+    "Jordan": {
+      "iso2": "JO",
+      "inflowUsd": 5553707795.24672,
+      "inflowYear": 2025,
+      "outflowUsd": 1766048115.99235,
+      "outflowYear": 2025,
+      "gdpPct": 9.014288361583,
+      "gdpYear": 2025
+    },
+    "Kazakhstan": {
+      "iso2": "KZ",
+      "inflowUsd": 236761388.166342,
+      "inflowYear": 2025,
+      "outflowUsd": 2764779099.198,
+      "outflowYear": 2025,
+      "gdpPct": 0.0772896988550104,
+      "gdpYear": 2025
+    },
+    "Kenya": {
+      "iso2": "KE",
+      "inflowUsd": 5113701649.81261,
+      "inflowYear": 2025,
+      "outflowUsd": 1602504.78111717,
+      "outflowYear": 2025,
+      "gdpPct": 3.76169894235822,
+      "gdpYear": 2025
+    },
+    "North Korea": {
+      "iso2": "KP",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "South Korea": {
+      "iso2": "KR",
+      "inflowUsd": 7070900000,
+      "inflowYear": 2025,
+      "outflowUsd": 14309400000,
+      "outflowYear": 2025,
+      "gdpPct": 0.375762378233609,
+      "gdpYear": 2025
+    },
+    "Kuwait": {
+      "iso2": "KW",
+      "inflowUsd": 23930165.460158,
+      "inflowYear": 2025,
+      "outflowUsd": 16741186552.6143,
+      "outflowYear": 2025,
+      "gdpPct": 0.0152218774761316,
+      "gdpYear": 2025
+    },
+    "Laos": {
+      "iso2": "LA",
+      "inflowUsd": 472987326.403881,
+      "inflowYear": 2025,
+      "outflowUsd": 159670209.317302,
+      "outflowYear": 2025,
+      "gdpPct": 2.58421076340584,
+      "gdpYear": 2025
+    },
+    "Lebanon": {
+      "iso2": "LB",
+      "inflowUsd": 6446167142.55723,
+      "inflowYear": 2025,
+      "outflowUsd": 1867334493.60537,
+      "outflowYear": 2025,
+      "gdpPct": 17.4795278616734,
+      "gdpYear": 2025
+    },
+    "Lesotho": {
+      "iso2": "LS",
+      "inflowUsd": 535008087.541367,
+      "inflowYear": 2025,
+      "outflowUsd": 3117687.62252998,
+      "outflowYear": 2025,
+      "gdpPct": 21.2391130840742,
+      "gdpYear": 2025
+    },
+    "Liberia": {
+      "iso2": "LR",
+      "inflowUsd": 979480006.759766,
+      "inflowYear": 2025,
+      "outflowUsd": 193575447.506666,
+      "outflowYear": 2025,
+      "gdpPct": 18.7783743627256,
+      "gdpYear": 2025
+    },
+    "Libya": {
+      "iso2": "LY",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": 4819400000,
+      "outflowYear": 2023,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Lithuania": {
+      "iso2": "LT",
+      "inflowUsd": 1371795745.66885,
+      "inflowYear": 2025,
+      "outflowUsd": 1054066600.72974,
+      "outflowYear": 2025,
+      "gdpPct": 1.42634886030249,
+      "gdpYear": 2025
+    },
+    "Luxembourg": {
+      "iso2": "LU",
+      "inflowUsd": 2733221442.1271,
+      "inflowYear": 2025,
+      "outflowUsd": 19426179579.349,
+      "outflowYear": 2025,
+      "gdpPct": 2.70193761162836,
+      "gdpYear": 2025
+    },
+    "Madagascar": {
+      "iso2": "MG",
+      "inflowUsd": 616368034.420318,
+      "inflowYear": 2025,
+      "outflowUsd": 78702639.9126825,
+      "outflowYear": 2025,
+      "gdpPct": 3.16430017564789,
+      "gdpYear": 2025
+    },
+    "Malawi": {
+      "iso2": "MW",
+      "inflowUsd": 305714489.319639,
+      "inflowYear": 2025,
+      "outflowUsd": 27600437.5761221,
+      "outflowYear": 2025,
+      "gdpPct": 2.16207309167848,
+      "gdpYear": 2025
+    },
+    "Malaysia": {
+      "iso2": "MY",
+      "inflowUsd": 8935072704.65926,
+      "inflowYear": 2025,
+      "outflowUsd": 13826544126.1917,
+      "outflowYear": 2025,
+      "gdpPct": 1.89009760334175,
+      "gdpYear": 2025
+    },
+    "Mali": {
+      "iso2": "ML",
+      "inflowUsd": 1068935477.1213,
+      "inflowYear": 2024,
+      "outflowUsd": 266086008.477669,
+      "outflowYear": 2024,
+      "gdpPct": 3.98632012176909,
+      "gdpYear": 2024
+    },
+    "Mexico": {
+      "iso2": "MX",
+      "inflowUsd": 65086796940,
+      "inflowYear": 2025,
+      "outflowUsd": 1184068864,
+      "outflowYear": 2025,
+      "gdpPct": 3.54688825576799,
+      "gdpYear": 2025
+    },
+    "Mongolia": {
+      "iso2": "MN",
+      "inflowUsd": 557690630.823222,
+      "inflowYear": 2025,
+      "outflowUsd": 291561379.451164,
+      "outflowYear": 2025,
+      "gdpPct": 2.19830608806501,
+      "gdpYear": 2025
+    },
+    "Morocco": {
+      "iso2": "MA",
+      "inflowUsd": 13656589125.2603,
+      "inflowYear": 2025,
+      "outflowUsd": 220144901.539794,
+      "outflowYear": 2025,
+      "gdpPct": 7.42315609035929,
+      "gdpYear": 2025
+    },
+    "Mozambique": {
+      "iso2": "MZ",
+      "inflowUsd": 265362822.38774,
+      "inflowYear": 2025,
+      "outflowUsd": 262304398.581659,
+      "outflowYear": 2025,
+      "gdpPct": 1.12737381519197,
+      "gdpYear": 2025
+    },
+    "Namibia": {
+      "iso2": "NA",
+      "inflowUsd": 130185401.679814,
+      "inflowYear": 2025,
+      "outflowUsd": 137379170.230931,
+      "outflowYear": 2025,
+      "gdpPct": 0.863278918366883,
+      "gdpYear": 2025
+    },
+    "Nepal": {
+      "iso2": "NP",
+      "inflowUsd": 14698762231.3284,
+      "inflowYear": 2025,
+      "outflowUsd": 104771036.991038,
+      "outflowYear": 2025,
+      "gdpPct": 32.3122082502615,
+      "gdpYear": 2025
+    },
+    "Netherlands": {
+      "iso2": "NL",
+      "inflowUsd": 5222836562.73248,
+      "inflowYear": 2025,
+      "outflowUsd": 20193640006.7944,
+      "outflowYear": 2025,
+      "gdpPct": 0.39485145666199,
+      "gdpYear": 2025
+    },
+    "New Zealand": {
+      "iso2": "NZ",
+      "inflowUsd": 407205402.471988,
+      "inflowYear": 2022,
+      "outflowUsd": 1148676854.09073,
+      "outflowYear": 2025,
+      "gdpPct": 0.163062815378628,
+      "gdpYear": 2022
+    },
+    "Nicaragua": {
+      "iso2": "NI",
+      "inflowUsd": 5245600000,
+      "inflowYear": 2024,
+      "outflowUsd": 145700000,
+      "outflowYear": 2024,
+      "gdpPct": 26.6323836620624,
+      "gdpYear": 2024
+    },
+    "Niger": {
+      "iso2": "NE",
+      "inflowUsd": 650387380.845593,
+      "inflowYear": 2024,
+      "outflowUsd": 466152984.305383,
+      "outflowYear": 2024,
+      "gdpPct": 3.29647457556865,
+      "gdpYear": 2024
+    },
+    "Nigeria": {
+      "iso2": "NG",
+      "inflowUsd": 22789097830.3714,
+      "inflowYear": 2025,
+      "outflowUsd": 113163487.159404,
+      "outflowYear": 2025,
+      "gdpPct": 7.83684309060138,
+      "gdpYear": 2025
+    },
+    "Norway": {
+      "iso2": "NO",
+      "inflowUsd": 1031611459.9591,
+      "inflowYear": 2025,
+      "outflowUsd": 6313365520.75453,
+      "outflowYear": 2025,
+      "gdpPct": 0.1943665272321,
+      "gdpYear": 2025
+    },
+    "Pakistan": {
+      "iso2": "PK",
+      "inflowUsd": 40478000000,
+      "inflowYear": 2025,
+      "outflowUsd": 318000000,
+      "outflowYear": 2025,
+      "gdpPct": 9.90580577973467,
+      "gdpYear": 2025
+    },
+    "Panama": {
+      "iso2": "PA",
+      "inflowUsd": 634548000.66,
+      "inflowYear": 2025,
+      "outflowUsd": 610539275.03,
+      "outflowYear": 2025,
+      "gdpPct": 0.699621255790258,
+      "gdpYear": 2025
+    },
+    "Papua New Guinea": {
+      "iso2": "PG",
+      "inflowUsd": 8711435.86165111,
+      "inflowYear": 2025,
+      "outflowUsd": 17892270.8310123,
+      "outflowYear": 2025,
+      "gdpPct": 0.0263140725866657,
+      "gdpYear": 2025
+    },
+    "Peru": {
+      "iso2": "PE",
+      "inflowUsd": 5299341957.04973,
+      "inflowYear": 2025,
+      "outflowUsd": 341131897.914642,
+      "outflowYear": 2025,
+      "gdpPct": 1.58257972876857,
+      "gdpYear": 2025
+    },
+    "Philippines": {
+      "iso2": "PH",
+      "inflowUsd": 41559641221.6247,
+      "inflowYear": 2025,
+      "outflowUsd": 293413287.718011,
+      "outflowYear": 2025,
+      "gdpPct": 8.53229827107677,
+      "gdpYear": 2025
+    },
+    "Poland": {
+      "iso2": "PL",
+      "inflowUsd": 9461000000,
+      "inflowYear": 2025,
+      "outflowUsd": 5597000000,
+      "outflowYear": 2025,
+      "gdpPct": 0.908682107308963,
+      "gdpYear": 2025
+    },
+    "Portugal": {
+      "iso2": "PT",
+      "inflowUsd": 2709116526.71765,
+      "inflowYear": 2025,
+      "outflowUsd": 524938283.934975,
+      "outflowYear": 2025,
+      "gdpPct": 0.777046008134936,
+      "gdpYear": 2025
+    },
+    "Qatar": {
+      "iso2": "QA",
+      "inflowUsd": 1257967032.96703,
+      "inflowYear": 2025,
+      "outflowUsd": 12057692307.6923,
+      "outflowYear": 2025,
+      "gdpPct": 0.583582028338453,
+      "gdpYear": 2025
+    },
+    "Romania": {
+      "iso2": "RO",
+      "inflowUsd": 11229890545.3272,
+      "inflowYear": 2025,
+      "outflowUsd": 3249485930.24563,
+      "outflowYear": 2025,
+      "gdpPct": 2.60131714684967,
+      "gdpYear": 2025
+    },
+    "Russia": {
+      "iso2": "RU",
+      "inflowUsd": 1611550000,
+      "inflowYear": 2025,
+      "outflowUsd": 8872500000,
+      "outflowYear": 2025,
+      "gdpPct": 0.0629189708953952,
+      "gdpYear": 2025
+    },
+    "Rwanda": {
+      "iso2": "RW",
+      "inflowUsd": 655568706.42629,
+      "inflowYear": 2025,
+      "outflowUsd": 91145654.4499163,
+      "outflowYear": 2025,
+      "gdpPct": 4.00417408659489,
+      "gdpYear": 2025
+    },
+    "Saudi Arabia": {
+      "iso2": "SA",
+      "inflowUsd": 350569478.584336,
+      "inflowYear": 2025,
+      "outflowUsd": 58689287433.0728,
+      "outflowYear": 2025,
+      "gdpPct": 0.0275268496720206,
+      "gdpYear": 2025
+    },
+    "Senegal": {
+      "iso2": "SN",
+      "inflowUsd": 3267137360.56511,
+      "inflowYear": 2023,
+      "outflowUsd": 339583273.689434,
+      "outflowYear": 2023,
+      "gdpPct": 9.3060883920618,
+      "gdpYear": 2023
+    },
+    "Sierra Leone": {
+      "iso2": "SL",
+      "inflowUsd": 320825634.05927,
+      "inflowYear": 2024,
+      "outflowUsd": 9682869.67405271,
+      "outflowYear": 2024,
+      "gdpPct": 4.60220597454006,
+      "gdpYear": 2024
+    },
+    "Slovakia": {
+      "iso2": "SK",
+      "inflowUsd": 3196266308.69897,
+      "inflowYear": 2025,
+      "outflowUsd": 732743268.320935,
+      "outflowYear": 2025,
+      "gdpPct": 2.06837826511668,
+      "gdpYear": 2025
+    },
+    "Slovenia": {
+      "iso2": "SI",
+      "inflowUsd": 1087735088.95881,
+      "inflowYear": 2025,
+      "outflowUsd": 593459269.562885,
+      "outflowYear": 2025,
+      "gdpPct": 1.3525398601717,
+      "gdpYear": 2025
+    },
+    "Somalia": {
+      "iso2": "SO",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "South Africa": {
+      "iso2": "ZA",
+      "inflowUsd": 1004741847.38267,
+      "inflowYear": 2025,
+      "outflowUsd": 1126358729.59907,
+      "outflowYear": 2025,
+      "gdpPct": 0.223445639420332,
+      "gdpYear": 2025
+    },
+    "Zimbabwe": {
+      "iso2": "ZW",
+      "inflowUsd": 3367900484.33068,
+      "inflowYear": 2025,
+      "outflowUsd": 61192662.5653216,
+      "outflowYear": 2025,
+      "gdpPct": 6.90656956183124,
+      "gdpYear": 2025
+    },
+    "Spain": {
+      "iso2": "ES",
+      "inflowUsd": 7296983565.16421,
+      "inflowYear": 2025,
+      "outflowUsd": 1072172658.45007,
+      "outflowYear": 2025,
+      "gdpPct": 0.382104029155739,
+      "gdpYear": 2025
+    },
+    "Sudan": {
+      "iso2": "SD",
+      "inflowUsd": 11940591.8358075,
+      "inflowYear": 2025,
+      "outflowUsd": 21184051.0973082,
+      "outflowYear": 2025,
+      "gdpPct": 0.0198471890738583,
+      "gdpYear": 2025
+    },
+    "Suriname": {
+      "iso2": "SR",
+      "inflowUsd": 176127338.792722,
+      "inflowYear": 2025,
+      "outflowUsd": 106392219.405651,
+      "outflowYear": 2025,
+      "gdpPct": 3.71171198956145,
+      "gdpYear": 2025
+    },
+    "Sweden": {
+      "iso2": "SE",
+      "inflowUsd": 4975690245.79585,
+      "inflowYear": 2025,
+      "outflowUsd": 4181086138.62818,
+      "outflowYear": 2025,
+      "gdpPct": 0.735460827389091,
+      "gdpYear": 2025
+    },
+    "Switzerland": {
+      "iso2": "CH",
+      "inflowUsd": 3831533279.00723,
+      "inflowYear": 2025,
+      "outflowUsd": 43451163406.4651,
+      "outflowYear": 2025,
+      "gdpPct": 0.367170435821496,
+      "gdpYear": 2025
+    },
+    "Syria": {
+      "iso2": "SY",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Tajikistan": {
+      "iso2": "TJ",
+      "inflowUsd": 10183959278.9568,
+      "inflowYear": 2025,
+      "outflowUsd": 668305510.084061,
+      "outflowYear": 2025,
+      "gdpPct": 57.6647676849178,
+      "gdpYear": 2025
+    },
+    "Tanzania": {
+      "iso2": "TZ",
+      "inflowUsd": 1128033676.07199,
+      "inflowYear": 2025,
+      "outflowUsd": 727186726.325504,
+      "outflowYear": 2025,
+      "gdpPct": 1.17629116154125,
+      "gdpYear": 2025
+    },
+    "Thailand": {
+      "iso2": "TH",
+      "inflowUsd": 11700740944.0232,
+      "inflowYear": 2025,
+      "outflowUsd": 10426685062.5587,
+      "outflowYear": 2025,
+      "gdpPct": 2.0280338584766,
+      "gdpYear": 2025
+    },
+    "Togo": {
+      "iso2": "TG",
+      "inflowUsd": 650385610.227793,
+      "inflowYear": 2020,
+      "outflowUsd": 100728931.475861,
+      "outflowYear": 2020,
+      "gdpPct": 8.68798915490316,
+      "gdpYear": 2020
+    },
+    "Trinidad and Tobago": {
+      "iso2": "TT",
+      "inflowUsd": 199557121.670566,
+      "inflowYear": 2025,
+      "outflowUsd": 151423153.713062,
+      "outflowYear": 2025,
+      "gdpPct": 0.769728619277427,
+      "gdpYear": 2025
+    },
+    "Tunisia": {
+      "iso2": "TN",
+      "inflowUsd": 3876758456.38226,
+      "inflowYear": 2025,
+      "outflowUsd": 77215663.5682764,
+      "outflowYear": 2025,
+      "gdpPct": 6.76820802728181,
+      "gdpYear": 2025
+    },
+    "Turkey": {
+      "iso2": "TR",
+      "inflowUsd": 761000000,
+      "inflowYear": 2025,
+      "outflowUsd": 2037000000,
+      "outflowYear": 2025,
+      "gdpPct": 0.0474776469221197,
+      "gdpYear": 2025
+    },
+    "UAE": {
+      "iso2": "AE",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": 62129121851.5997,
+      "outflowYear": 2025,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Uganda": {
+      "iso2": "UG",
+      "inflowUsd": 2798033807.51781,
+      "inflowYear": 2025,
+      "outflowUsd": 490539006.562686,
+      "outflowYear": 2025,
+      "gdpPct": 4.51398947076224,
+      "gdpYear": 2025
+    },
+    "Ukraine": {
+      "iso2": "UA",
+      "inflowUsd": 9820000000,
+      "inflowYear": 2025,
+      "outflowUsd": 256000000,
+      "outflowYear": 2025,
+      "gdpPct": 4.58378758763946,
+      "gdpYear": 2025
+    },
+    "United Kingdom": {
+      "iso2": "GB",
+      "inflowUsd": 5361118945.87454,
+      "inflowYear": 2025,
+      "outflowUsd": 13222525203.946,
+      "outflowYear": 2025,
+      "gdpPct": 0.133733109294255,
+      "gdpYear": 2025
+    },
+    "United States": {
+      "iso2": "US",
+      "inflowUsd": 9345000000,
+      "inflowYear": 2025,
+      "outflowUsd": 106528000000,
+      "outflowYear": 2025,
+      "gdpPct": 0.0303707868455006,
+      "gdpYear": 2025
+    },
+    "Uruguay": {
+      "iso2": "UY",
+      "inflowUsd": 149981548.737256,
+      "inflowYear": 2025,
+      "outflowUsd": 132796292.224474,
+      "outflowYear": 2025,
+      "gdpPct": 0.175731952048357,
+      "gdpYear": 2025
+    },
+    "Uzbekistan": {
+      "iso2": "UZ",
+      "inflowUsd": 21944160468.9303,
+      "inflowYear": 2025,
+      "outflowUsd": 1163049677.62809,
+      "outflowYear": 2025,
+      "gdpPct": 12.9792098007074,
+      "gdpYear": 2025
+    },
+    "Venezuela": {
+      "iso2": "VE",
+      "inflowUsd": 4305000000,
+      "inflowYear": 2025,
+      "outflowUsd": 485000000,
+      "outflowYear": 2025,
+      "gdpPct": 4.31963300927422,
+      "gdpYear": 2025
+    },
+    "Vietnam": {
+      "iso2": "VN",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Yemen": {
+      "iso2": "YE",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Zambia": {
+      "iso2": "ZM",
+      "inflowUsd": 403524970.930336,
+      "inflowYear": 2025,
+      "outflowUsd": 141036089.73544,
+      "outflowYear": 2025,
+      "gdpPct": 1.29012047127767,
+      "gdpYear": 2025
+    },
+    "Botswana": {
+      "iso2": "BW",
+      "inflowUsd": 164890337.797875,
+      "inflowYear": 2025,
+      "outflowUsd": 235629551.811594,
+      "outflowYear": 2025,
+      "gdpPct": 0.827504698115973,
+      "gdpYear": 2025
+    },
+    "Burundi": {
+      "iso2": "BI",
+      "inflowUsd": 273863857.989158,
+      "inflowYear": 2025,
+      "outflowUsd": 22721514.9626286,
+      "outflowYear": 2025,
+      "gdpPct": 7.49854292442385,
+      "gdpYear": 2025
+    },
+    "Equatorial Guinea": {
+      "iso2": "GQ",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Eritrea": {
+      "iso2": "ER",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Georgia": {
+      "iso2": "GE",
+      "inflowUsd": 4260513474.53,
+      "inflowYear": 2025,
+      "outflowUsd": 336420784.23,
+      "outflowYear": 2025,
+      "gdpPct": 10.776111793632,
+      "gdpYear": 2025
+    },
+    "Palestine": {
+      "iso2": "PS",
+      "inflowUsd": 693291252.544127,
+      "inflowYear": 2025,
+      "outflowUsd": 840342.956103588,
+      "outflowYear": 2025,
+      "gdpPct": 4.03848787823294,
+      "gdpYear": 2025
+    },
+    "Greenland": {
+      "iso2": "GL",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Guyana": {
+      "iso2": "GY",
+      "inflowUsd": 545579977.920031,
+      "inflowYear": 2023,
+      "outflowUsd": 181335058.663133,
+      "outflowYear": 2023,
+      "gdpPct": 3.22475315141245,
+      "gdpYear": 2023
+    },
+    "Iceland": {
+      "iso2": "IS",
+      "inflowUsd": 264633635.120006,
+      "inflowYear": 2025,
+      "outflowUsd": 750017062.2652,
+      "outflowYear": 2025,
+      "gdpPct": 0.687886799218181,
+      "gdpYear": 2025
+    },
+    "Kosovo": {
+      "iso2": "XK",
+      "inflowUsd": 2156160683.31006,
+      "inflowYear": 2025,
+      "outflowUsd": 62413783.5827508,
+      "outflowYear": 2025,
+      "gdpPct": 17.2751174557585,
+      "gdpYear": 2025
+    },
+    "New Caledonia": {
+      "iso2": "NC",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "South Sudan": {
+      "iso2": "SS",
+      "inflowUsd": 1175432300,
+      "inflowYear": 2023,
+      "outflowUsd": 169766500,
+      "outflowYear": 2023,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Azerbaijan": {
+      "iso2": "AZ",
+      "inflowUsd": 1492181000,
+      "inflowYear": 2025,
+      "outflowUsd": 643393000,
+      "outflowYear": 2025,
+      "gdpPct": 1.965008211071,
+      "gdpYear": 2025
+    },
+    "Armenia": {
+      "iso2": "AM",
+      "inflowUsd": 1573652503.33445,
+      "inflowYear": 2025,
+      "outflowUsd": 630551678.486107,
+      "outflowYear": 2025,
+      "gdpPct": 5.3692652302523,
+      "gdpYear": 2025
+    },
+    "Solomon Islands": {
+      "iso2": "SB",
+      "inflowUsd": 91499519.422584,
+      "inflowYear": 2025,
+      "outflowUsd": 72255323.1280955,
+      "outflowYear": 2025,
+      "gdpPct": 5.22982170822809,
+      "gdpYear": 2025
+    },
+    "Belarus": {
+      "iso2": "BY",
+      "inflowUsd": 2368914426.64776,
+      "inflowYear": 2025,
+      "outflowUsd": 476793950.481998,
+      "outflowYear": 2025,
+      "gdpPct": 2.53638655577509,
+      "gdpYear": 2025
+    },
+    "Central African Republic": {
+      "iso2": "CF",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Estonia": {
+      "iso2": "EE",
+      "inflowUsd": 536315095.976935,
+      "inflowYear": 2025,
+      "outflowUsd": 291014467.91234,
+      "outflowYear": 2025,
+      "gdpPct": 1.13343202407333,
+      "gdpYear": 2025
+    },
+    "Fiji": {
+      "iso2": "FJ",
+      "inflowUsd": 397688136.268563,
+      "inflowYear": 2025,
+      "outflowUsd": 10749548.0969202,
+      "outflowYear": 2025,
+      "gdpPct": 6.44024066756571,
+      "gdpYear": 2025
+    },
+    "Hong Kong": {
+      "iso2": "HK",
+      "inflowUsd": 478545685.928276,
+      "inflowYear": 2025,
+      "outflowUsd": 1149028263.19337,
+      "outflowYear": 2025,
+      "gdpPct": 0.112055145917531,
+      "gdpYear": 2025
+    },
+    "Latvia": {
+      "iso2": "LV",
+      "inflowUsd": 1443051827.80288,
+      "inflowYear": 2025,
+      "outflowUsd": 672178653.434915,
+      "outflowYear": 2025,
+      "gdpPct": 2.92541084923735,
+      "gdpYear": 2025
+    },
+    "Mauritania": {
+      "iso2": "MR",
+      "inflowUsd": 94540780.7871774,
+      "inflowYear": 2024,
+      "outflowUsd": 69298165.4631698,
+      "outflowYear": 2024,
+      "gdpPct": 0.874285061862848,
+      "gdpYear": 2024
+    },
+    "Moldova": {
+      "iso2": "MD",
+      "inflowUsd": 1916364717.77,
+      "inflowYear": 2025,
+      "outflowUsd": 503763762.03,
+      "outflowYear": 2025,
+      "gdpPct": 9.41619448154724,
+      "gdpYear": 2025
+    },
+    "Montenegro": {
+      "iso2": "ME",
+      "inflowUsd": 897010791.234039,
+      "inflowYear": 2025,
+      "outflowUsd": 241493795.962431,
+      "outflowYear": 2025,
+      "gdpPct": 9.59996294624868,
+      "gdpYear": 2025
+    },
+    "Vanuatu": {
+      "iso2": "VU",
+      "inflowUsd": 197828510.730493,
+      "inflowYear": 2022,
+      "outflowUsd": 19056859.0074263,
+      "outflowYear": 2022,
+      "gdpPct": 17.1746444751632,
+      "gdpYear": 2022
+    },
+    "Timor-Leste": {
+      "iso2": "TL",
+      "inflowUsd": 189945049.683272,
+      "inflowYear": 2025,
+      "outflowUsd": 123845455.141555,
+      "outflowYear": 2025,
+      "gdpPct": 9.49440606122644,
+      "gdpYear": 2025
+    },
+    "Western Sahara": {
+      "iso2": "EH",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Turkmenistan": {
+      "iso2": "TM",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "North Macedonia": {
+      "iso2": "MK",
+      "inflowUsd": 2007585664.65685,
+      "inflowYear": 2025,
+      "outflowUsd": 106856045.332852,
+      "outflowYear": 2025,
+      "gdpPct": 9.92767424864576,
+      "gdpYear": 2025
+    },
+    "Bosnia and Herzegovina": {
+      "iso2": "BA",
+      "inflowUsd": 3494873604.39934,
+      "inflowYear": 2025,
+      "outflowUsd": 190244231.833336,
+      "outflowYear": 2025,
+      "gdpPct": 10.4293538513665,
+      "gdpYear": 2025
+    },
+    "Chad": {
+      "iso2": "TD",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Gambia": {
+      "iso2": "GM",
+      "inflowUsd": 616984736.396917,
+      "inflowYear": 2025,
+      "outflowUsd": 83035002.0117214,
+      "outflowYear": 2025,
+      "gdpPct": 22.0215147598727,
+      "gdpYear": 2025
+    },
+    "Ivory Coast": {
+      "iso2": "CI",
+      "inflowUsd": 1770769896.68065,
+      "inflowYear": 2024,
+      "outflowUsd": 2047156966.32698,
+      "outflowYear": 2024,
+      "gdpPct": 2.03272330773983,
+      "gdpYear": 2024
+    },
+    "Liechtenstein": {
+      "iso2": "LI",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Montserrat": {
+      "iso2": "MS",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Oman": {
+      "iso2": "OM",
+      "inflowUsd": 39011703.5110533,
+      "inflowYear": 2025,
+      "outflowUsd": 9465859954.72101,
+      "outflowYear": 2025,
+      "gdpPct": 0.0355534272196914,
+      "gdpYear": 2025
+    },
+    "Guinea-Bissau": {
+      "iso2": "GW",
+      "inflowUsd": 217179322.597168,
+      "inflowYear": 2024,
+      "outflowUsd": 84677703.0142848,
+      "outflowYear": 2024,
+      "gdpPct": 9.8906409483843,
+      "gdpYear": 2024
+    },
+    "Anguilla": {
+      "iso2": "AI",
+      "inflowUsd": null,
+      "inflowYear": null,
+      "outflowUsd": null,
+      "outflowYear": null,
+      "gdpPct": null,
+      "gdpYear": null
+    },
+    "Serbia": {
+      "iso2": "RS",
+      "inflowUsd": 6557615144.82146,
+      "inflowYear": 2025,
+      "outflowUsd": 1468209024.79974,
+      "outflowYear": 2025,
+      "gdpPct": 6.45768466792276,
+      "gdpYear": 2025
+    },
+    "Burkina Faso": {
+      "iso2": "BF",
+      "inflowUsd": 595244650.149578,
+      "inflowYear": 2024,
+      "outflowUsd": 203035173.411703,
+      "outflowYear": 2024,
+      "gdpPct": 2.57274984525714,
+      "gdpYear": 2024
+    },
+    "Samoa": {
+      "iso2": "WS",
+      "inflowUsd": 288111683.573139,
+      "inflowYear": 2025,
+      "outflowUsd": 44852451.372194,
+      "outflowYear": 2025,
+      "gdpPct": 22.3700202891107,
+      "gdpYear": 2025
+    }
+  },
+  "leaderboard": {
+    "receivers": [
+      {
+        "name": "India",
+        "iso2": "IN",
+        "valueUsd": 150711596171.493,
+        "year": 2025
+      },
+      {
+        "name": "Mexico",
+        "iso2": "MX",
+        "valueUsd": 65086796940,
+        "year": 2025
+      },
+      {
+        "name": "France",
+        "iso2": "FR",
+        "valueUsd": 44535945218.8091,
+        "year": 2025
+      },
+      {
+        "name": "Philippines",
+        "iso2": "PH",
+        "valueUsd": 41559641221.6247,
+        "year": 2025
+      },
+      {
+        "name": "Egypt",
+        "iso2": "EG",
+        "valueUsd": 41517400000,
+        "year": 2025
+      },
+      {
+        "name": "Pakistan",
+        "iso2": "PK",
+        "valueUsd": 40478000000,
+        "year": 2025
+      },
+      {
+        "name": "Bangladesh",
+        "iso2": "BD",
+        "valueUsd": 33879048131.6068,
+        "year": 2025
+      },
+      {
+        "name": "China",
+        "iso2": "CN",
+        "valueUsd": 30002559370.67,
+        "year": 2025
+      },
+      {
+        "name": "Guatemala",
+        "iso2": "GT",
+        "valueUsd": 25675464560,
+        "year": 2025
+      },
+      {
+        "name": "Germany",
+        "iso2": "DE",
+        "valueUsd": 23900454358.4594,
+        "year": 2025
+      },
+      {
+        "name": "Nigeria",
+        "iso2": "NG",
+        "valueUsd": 22789097830.3714,
+        "year": 2025
+      },
+      {
+        "name": "Uzbekistan",
+        "iso2": "UZ",
+        "valueUsd": 21944160468.9303,
+        "year": 2025
+      },
+      {
+        "name": "Indonesia",
+        "iso2": "ID",
+        "valueUsd": 17601348404.982,
+        "year": 2025
+      },
+      {
+        "name": "Belgium",
+        "iso2": "BE",
+        "valueUsd": 16587374272.2206,
+        "year": 2025
+      },
+      {
+        "name": "Italy",
+        "iso2": "IT",
+        "valueUsd": 14756124659.8828,
+        "year": 2025
+      }
+    ],
+    "senders": [
+      {
+        "name": "United States",
+        "iso2": "US",
+        "valueUsd": 106528000000,
+        "year": 2025
+      },
+      {
+        "name": "UAE",
+        "iso2": "AE",
+        "valueUsd": 62129121851.5997,
+        "year": 2025
+      },
+      {
+        "name": "Saudi Arabia",
+        "iso2": "SA",
+        "valueUsd": 58689287433.0728,
+        "year": 2025
+      },
+      {
+        "name": "Switzerland",
+        "iso2": "CH",
+        "valueUsd": 43451163406.4651,
+        "year": 2025
+      },
+      {
+        "name": "Germany",
+        "iso2": "DE",
+        "valueUsd": 26674775651.102,
+        "year": 2025
+      },
+      {
+        "name": "France",
+        "iso2": "FR",
+        "valueUsd": 22722632889.6746,
+        "year": 2025
+      },
+      {
+        "name": "Netherlands",
+        "iso2": "NL",
+        "valueUsd": 20193640006.7944,
+        "year": 2025
+      },
+      {
+        "name": "Luxembourg",
+        "iso2": "LU",
+        "valueUsd": 19426179579.349,
+        "year": 2025
+      },
+      {
+        "name": "Kuwait",
+        "iso2": "KW",
+        "valueUsd": 16741186552.6143,
+        "year": 2025
+      },
+      {
+        "name": "Australia",
+        "iso2": "AU",
+        "valueUsd": 15983019755.4853,
+        "year": 2025
+      },
+      {
+        "name": "Canada",
+        "iso2": "CA",
+        "valueUsd": 15114971734.9237,
+        "year": 2025
+      },
+      {
+        "name": "South Korea",
+        "iso2": "KR",
+        "valueUsd": 14309400000,
+        "year": 2025
+      },
+      {
+        "name": "China",
+        "iso2": "CN",
+        "valueUsd": 14036676611.35,
+        "year": 2025
+      },
+      {
+        "name": "Italy",
+        "iso2": "IT",
+        "valueUsd": 13913930837.2866,
+        "year": 2025
+      },
+      {
+        "name": "Malaysia",
+        "iso2": "MY",
+        "valueUsd": 13826544126.1917,
+        "year": 2025
+      }
+    ]
+  },
+  "iso2ToName": {
+    "AF": "Afghanistan",
+    "AL": "Albania",
+    "DZ": "Algeria",
+    "AO": "Angola",
+    "AR": "Argentina",
+    "AU": "Australia",
+    "AT": "Austria",
+    "BD": "Bangladesh",
+    "BE": "Belgium",
+    "BT": "Bhutan",
+    "BO": "Bolivia",
+    "BR": "Brazil",
+    "BG": "Bulgaria",
+    "MM": "Myanmar",
+    "KH": "Cambodia",
+    "CM": "Cameroon",
+    "CA": "Canada",
+    "LK": "Sri Lanka",
+    "CL": "Chile",
+    "CN": "China",
+    "TW": "Taiwan",
+    "CO": "Colombia",
+    "CG": "Republic of Congo",
+    "CD": "DR Congo",
+    "CR": "Costa Rica",
+    "HR": "Croatia",
+    "CU": "Cuba",
+    "CY": "Cyprus",
+    "CZ": "Czech Republic",
+    "DK": "Denmark",
+    "DO": "Dominican Republic",
+    "EC": "Ecuador",
+    "EG": "Egypt",
+    "SV": "El Salvador",
+    "ET": "Ethiopia",
+    "FK": "Falkland Islands",
+    "FI": "Finland",
+    "FR": "France",
+    "GA": "Gabon",
+    "DE": "Germany",
+    "GH": "Ghana",
+    "GR": "Greece",
+    "GT": "Guatemala",
+    "GN": "Guinea",
+    "HT": "Haiti",
+    "HN": "Honduras",
+    "HU": "Hungary",
+    "IN": "India",
+    "ID": "Indonesia",
+    "IR": "Iran",
+    "IQ": "Iraq",
+    "IE": "Ireland",
+    "IL": "Israel",
+    "IT": "Italy",
+    "JM": "Jamaica",
+    "JP": "Japan",
+    "JO": "Jordan",
+    "KZ": "Kazakhstan",
+    "KE": "Kenya",
+    "KP": "North Korea",
+    "KR": "South Korea",
+    "KW": "Kuwait",
+    "LA": "Laos",
+    "LB": "Lebanon",
+    "LS": "Lesotho",
+    "LR": "Liberia",
+    "LY": "Libya",
+    "LT": "Lithuania",
+    "LU": "Luxembourg",
+    "MG": "Madagascar",
+    "MW": "Malawi",
+    "MY": "Malaysia",
+    "ML": "Mali",
+    "MX": "Mexico",
+    "MN": "Mongolia",
+    "MA": "Morocco",
+    "MZ": "Mozambique",
+    "NA": "Namibia",
+    "NP": "Nepal",
+    "NL": "Netherlands",
+    "NZ": "New Zealand",
+    "NI": "Nicaragua",
+    "NE": "Niger",
+    "NG": "Nigeria",
+    "NO": "Norway",
+    "PK": "Pakistan",
+    "PA": "Panama",
+    "PG": "Papua New Guinea",
+    "PE": "Peru",
+    "PH": "Philippines",
+    "PL": "Poland",
+    "PT": "Portugal",
+    "QA": "Qatar",
+    "RO": "Romania",
+    "RU": "Russia",
+    "RW": "Rwanda",
+    "SA": "Saudi Arabia",
+    "SN": "Senegal",
+    "SL": "Sierra Leone",
+    "SK": "Slovakia",
+    "SI": "Slovenia",
+    "SO": "Somalia",
+    "ZA": "South Africa",
+    "ZW": "Zimbabwe",
+    "ES": "Spain",
+    "SD": "Sudan",
+    "SR": "Suriname",
+    "SE": "Sweden",
+    "CH": "Switzerland",
+    "SY": "Syria",
+    "TJ": "Tajikistan",
+    "TZ": "Tanzania",
+    "TH": "Thailand",
+    "TG": "Togo",
+    "TT": "Trinidad and Tobago",
+    "TN": "Tunisia",
+    "TR": "Turkey",
+    "AE": "UAE",
+    "UG": "Uganda",
+    "UA": "Ukraine",
+    "GB": "United Kingdom",
+    "US": "United States",
+    "UY": "Uruguay",
+    "UZ": "Uzbekistan",
+    "VE": "Venezuela",
+    "VN": "Vietnam",
+    "YE": "Yemen",
+    "ZM": "Zambia",
+    "BW": "Botswana",
+    "BI": "Burundi",
+    "GQ": "Equatorial Guinea",
+    "ER": "Eritrea",
+    "GE": "Georgia",
+    "PS": "Palestine",
+    "GL": "Greenland",
+    "GY": "Guyana",
+    "IS": "Iceland",
+    "XK": "Kosovo",
+    "NC": "New Caledonia",
+    "SS": "South Sudan",
+    "AZ": "Azerbaijan",
+    "AM": "Armenia",
+    "SB": "Solomon Islands",
+    "BY": "Belarus",
+    "CF": "Central African Republic",
+    "EE": "Estonia",
+    "FJ": "Fiji",
+    "HK": "Hong Kong",
+    "LV": "Latvia",
+    "MR": "Mauritania",
+    "MD": "Moldova",
+    "ME": "Montenegro",
+    "VU": "Vanuatu",
+    "TL": "Timor-Leste",
+    "EH": "Western Sahara",
+    "TM": "Turkmenistan",
+    "MK": "North Macedonia",
+    "BA": "Bosnia and Herzegovina",
+    "TD": "Chad",
+    "GM": "Gambia",
+    "CI": "Ivory Coast",
+    "LI": "Liechtenstein",
+    "MS": "Montserrat",
+    "OM": "Oman",
+    "GW": "Guinea-Bissau",
+    "AI": "Anguilla",
+    "RS": "Serbia",
+    "BF": "Burkina Faso",
+    "WS": "Samoa"
+  }
+}

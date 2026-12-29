@@ -1,0 +1,262 @@
+---
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import catalog from "../data/catalog.json";
+import worldbank from "../data/worldbank.json";
+import fx from "../data/fx.json";
+import { rankedFor } from "../lib/compare";
+import { formatDateLabel, formatFee, formatFxMargin, formatPct, formatRate, formatRecipient, formatUsdCompact, formatWorldTotal, storedBillions } from "../lib/format";
+
+const india = rankedFor("India", 200);
+const worldLabel = formatWorldTotal(worldbank.world.value);
+const featured = catalog.featuredCorridorIds
+  .map((id) => catalog.storedCorridors.find((row) => row.id === id))
+  .filter(Boolean);
+const sendingCountries = [...new Set(["United States", ...catalog.storedCorridors.map((row) => row.from)])].sort();
+const faq = [
+  {
+    q: "How is total cost calculated?",
+    a: "Total cost percent equals the stored transfer fee divided by the send amount, plus the stored FX margin. Providers are ranked by that total.",
+  },
+  {
+    q: "Are these live quotes?",
+    a: "No. Fees and FX margins are stored World Bank RPW Q1 2025 benchmarks for a $200 transfer. Confirm the live quote with the provider before sending.",
+  },
+  {
+    q: "What does a stored corridor estimate mean?",
+    a: "Corridor volumes on the map are RemitMap's earlier stored estimates. They are not a fresh 2025 bilateral World Bank release.",
+  },
+];
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "RemitMap",
+    url: "https://remitmap.com/",
+    description: "Compare stored remittance transfer costs and review World Bank remittance flows.",
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    name: "World Bank personal remittances received",
+    description: `World Bank personal remittances received totaled ${worldLabel} in ${worldbank.world.year}.`,
+    creator: { "@type": "Organization", name: "World Bank" },
+    temporalCoverage: String(worldbank.world.year),
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: { "@type": "Answer", text: item.a },
+    })),
+  },
+];
+---
+<Base
+  title="RemitMap: compare remittance costs and global flows"
+  description="Compare stored transfer costs by total cost, review World Bank remittance totals, and inspect country overviews for 169 countries."
+  path="/"
+  jsonLd={jsonLd}
+>
+  <Header current="compare" />
+  <main>
+    <section class="wrap hero" id="compare">
+      <div>
+        <p class="kicker">Transfer cost comparison</p>
+        <h1>Compare real transfer costs before you send.</h1>
+        <p class="sub">Ranked by total cost, using stored World Bank RPW benchmark fees and the ECB mid-market rate. Change the amount, route, or corridor and the table updates.</p>
+        <div class="tool">
+          <form class="controls" id="calc">
+            <div class="field">
+              <label for="amount">You send</label>
+              <div class="amt"><input id="amount" inputmode="decimal" value="200" /><span class="ccy">USD</span></div>
+            </div>
+            <div class="field">
+              <label for="from">From</label>
+              <select id="from">
+                {sendingCountries.map((name) => <option selected={name === "United States"}>{name}</option>)}
+              </select>
+            </div>
+            <div class="field">
+              <label for="to">To</label>
+              <select id="to">
+                {catalog.countries.map((country) => (
+                  <option value={country.name} selected={country.name === "India"}>{country.name}</option>
+                ))}
+              </select>
+            </div>
+            <button class="go" type="submit">Compare</button>
+          </form>
+          <table>
+            <thead>
+              <tr>
+                <th>Provider</th>
+                <th>Transfer fee</th>
+                <th>FX margin</th>
+                <th>Total cost</th>
+                <th>Recipient gets</th>
+                <th>Delivery</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="rows">
+              {india.rows.map((row, index) => (
+                <tr class={index === 0 ? "best" : undefined}>
+                  <td>
+                    <span class="pname">{row.name}</span>
+                    {index === 0 && <span class="tag">Lowest benchmark cost</span>}
+                  </td>
+                  <td>{formatFee(row.feeUsd)}</td>
+                  <td>{formatFxMargin(row.fxPct)}</td>
+                  <td class="cost">{formatPct(row.totalCostPct)}</td>
+                  <td>{row.recipientGets == null ? "Rate unavailable" : formatRecipient(row.recipientGets, india.currency)}</td>
+                  <td>{row.delivery}</td>
+                  <td><a class="visit" href={row.url} rel="noopener">Get quote</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <div class="mobile-list" id="mobileRows">
+            {india.rows.map((row, index) => (
+              <article class={index === 0 ? "mrow best" : "mrow"}>
+                <div class="mtop">
+                  <span class="pname">{row.name}</span>
+                  <span class="mright">
+                    {index === 0 && <span class="tag">Lowest benchmark cost</span>}
+                    <a class="visit" href={row.url} rel="noopener">Get quote</a>
+                  </span>
+                </div>
+                <div class="mgrid">
+                  <div><span>Transfer fee</span>{formatFee(row.feeUsd)}</div>
+                  <div><span>FX margin</span>{formatFxMargin(row.fxPct)}</div>
+                  <div><span>Total cost</span><b class="cost">{formatPct(row.totalCostPct)}</b></div>
+                  <div><span>Recipient gets</span>{row.recipientGets == null ? "Rate unavailable" : formatRecipient(row.recipientGets, india.currency)}</div>
+                  <div><span>Delivery</span>{row.delivery}</div>
+                </div>
+              </article>
+            ))}
+          </div>
+          <p class="note" id="source">
+            Mid-market rate: 1 USD = {formatRate(india.rate || 0)} INR (ECB, {formatDateLabel(fx.date)}). Fee benchmarks: World Bank RPW Q1 2025, recorded for a $200 transfer. Figures match the stored $200 benchmark. Provider links are not affiliate links. Confirm the live quote before sending.
+          </p>
+        </div>
+      </div>
+      <aside class="mapcard" aria-label="Global flows preview">
+        <div class="maphead">
+          <div>
+            <h2>Global flows</h2>
+            <p>Select a corridor or country to load its comparison.</p>
+          </div>
+          <div class="viewtoggle" role="group" aria-label="Map projection">
+            <button type="button" class="vt on" data-view="flat">Flat map</button>
+            <button type="button" class="vt" data-view="globe">3D globe</button>
+          </div>
+          <div class="stat"><b>{worldLabel}</b><span>World received, {worldbank.world.year}</span></div>
+        </div>
+        <div class="mapwrap">
+          <svg id="map" viewBox="0 0 980 500" role="img" aria-label="Flat world map of remittance corridors"></svg>
+          <svg id="globe" class="globe-svg" viewBox="0 0 640 500" role="img" aria-label="Interactive 3D globe of remittance corridors" hidden></svg>
+        </div>
+        <div class="mapfoot" id="mapChips">
+          {featured.map((corridor) => corridor && (
+            <button class={`chip${corridor.id === "us-to-india" ? " on" : ""}`} data-id={corridor.id} type="button">
+              <span>{corridor.from} to {corridor.to}</span>
+              <span>{storedBillions(corridor.storedUsdBillions)}</span>
+            </button>
+          ))}
+        </div>
+      </aside>
+    </section>
+
+    <section class="wrap" id="country-panel" hidden>
+      <article class="panel">
+        <p class="kicker">Country overview</p>
+        <h2 class="serif" id="country-name">India</h2>
+        <p class="lead" id="country-note"></p>
+        <div class="metrics">
+          <div class="metric"><span>Remittances received</span><b id="country-inflow">{formatUsdCompact(worldbank.countries.India.inflowUsd)}</b></div>
+          <div class="metric"><span>Remittances sent</span><b id="country-outflow">{formatUsdCompact(worldbank.countries.India.outflowUsd)}</b></div>
+          <div class="metric"><span>Share of GDP</span><b id="country-gdp">{worldbank.countries.India.gdpPct?.toFixed(1)}%</b></div>
+        </div>
+        <p id="country-mno"></p>
+        <p class="note" id="country-source">World Bank balance of payments, latest available year. Mobile operator figures are stored Q1 2025 notes.</p>
+      </article>
+    </section>
+
+    <section class="wrap section" id="flows">
+      <h2>Global remittance flows</h2>
+      <p class="lead">World Bank personal remittances received were about {worldLabel} in {worldbank.world.year}. The corridors below are the routes already stored in RemitMap. Their figures are the site's earlier corridor estimates, not a fresh {worldbank.world.year} bilateral release, so they are labeled as stored estimates.</p>
+      <div class="flowgrid">
+        <div class="mapcard">
+          <div class="maphead">
+            <div>
+              <h2>Corridor map</h2>
+              <p>The same Flat map and 3D globe controls as the comparison panel.</p>
+            </div>
+            <div class="viewtoggle" role="group" aria-label="Lower map projection">
+              <button type="button" class="vt on" data-view="flat">Flat map</button>
+              <button type="button" class="vt" data-view="globe">3D globe</button>
+            </div>
+          </div>
+          <div class="mapwrap">
+            <svg id="map2" viewBox="0 0 980 500" role="img" aria-label="Corridor map"></svg>
+            <svg id="globe2" class="globe-svg" viewBox="0 0 980 520" role="img" aria-label="Interactive 3D globe of remittance corridors" hidden></svg>
+          </div>
+        </div>
+        <div class="cards" id="corridorCards">
+          {featured.map((corridor) => corridor && (
+            <a class={`card${corridor.id === "us-to-india" ? " on" : ""}`} href={corridor.href} data-id={corridor.id}>
+              <div class="route">{corridor.from} to {corridor.to}</div>
+              <div class="meta">{storedBillions(corridor.storedUsdBillions)}. Opens the comparison for this route.</div>
+              <div class="path">{corridor.href}</div>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="leaderboard">
+      <h2>Global remittance leaderboard</h2>
+      <p class="lead">Top receivers and senders from the same World Bank balance of payments series used in each country overview. Latest available year is {worldbank.world.year}.</p>
+      <div class="lb-tabs">
+        <button class="lb-tab on" type="button" data-lb="receivers">Top receivers</button>
+        <button class="lb-tab" type="button" data-lb="senders">Top senders</button>
+      </div>
+      <div id="lb-receivers">
+        {worldbank.leaderboard.receivers.map((row, index) => (
+          <button class="lb-row" type="button" data-country={row.name}>
+            <span>{index + 1}</span>
+            <span>{row.name}</span>
+            <span>{formatUsdCompact(row.valueUsd)} · {row.year}</span>
+          </button>
+        ))}
+      </div>
+      <div id="lb-senders" hidden>
+        {worldbank.leaderboard.senders.map((row, index) => (
+          <button class="lb-row" type="button" data-country={row.name}>
+            <span>{index + 1}</span>
+            <span>{row.name}</span>
+            <span>{formatUsdCompact(row.valueUsd)} · {row.year}</span>
+          </button>
+        ))}
+      </div>
+    </section>
+
+    <section class="wrap section faq" id="faq">
+      <h2>Questions about these figures</h2>
+      {faq.map((item) => (
+        <details>
+          <summary>{item.q}</summary>
+          <p>{item.a}</p>
+        </details>
+      ))}
+    </section>
+  </main>
+  <Footer />
+  <script>
+    import "../scripts/app.ts";
+  </script>
+</Base>
