@@ -1,0 +1,32 @@
+---
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import catalog from "../data/catalog.json";
+import { storedBillions } from "../lib/format";
+---
+<Base
+  title="Corridors: remittance routes with stored comparisons"
+  description="Browse RemitMap corridor pages for dedicated provider comparisons and stored route estimates."
+  path="/corridors"
+>
+  <Header current="corridors" />
+  <main class="wrap section">
+    <p class="kicker">Corridor directory</p>
+    <h1>Compare a stored remittance corridor.</h1>
+    <p class="lead">Each supported page shows modeled historical estimates for that route. Those figures are not live quotes. Other listed routes hide ranked prices and say so on the page.</p>
+    <div class="dir">
+      {catalog.corridorPages.map((page) => (
+        <a class="card" href={page.href}>
+          <div class="route">{page.from} to {page.to}</div>
+          <div class="meta">{page.dedicated ? "Dedicated stored provider table." : "Default provider fallback, labeled on the page."} {page.storedUsdBillions != null ? storedBillions(page.storedUsdBillions) + "." : ""}</div>
+          <div class="path">{page.href}</div>
+        </a>
+      ))}
+    </div>
+  </main>
+  <Footer />
+  <script>
+    import "../scripts/search.ts";
+  </script>
+</Base>

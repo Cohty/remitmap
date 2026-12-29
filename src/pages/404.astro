@@ -1,0 +1,19 @@
+---
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+<Base
+  title="Page not found | RemitMap"
+  description="That RemitMap page is not available. Return to the comparison table or corridor directory."
+  path="/404"
+>
+  <Header />
+  <main class="wrap section">
+    <p class="kicker">404</p>
+    <h1>That page is not on RemitMap.</h1>
+    <p class="lead">The comparison table, country search, and corridor directory are still available.</p>
+    <p><a href="/">Return to the comparison</a> or <a href="/corridors">browse corridors</a>.</p>
+  </main>
+  <Footer />
+</Base>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://remitmap.com/sitemap.xml
+Sitemap: https://remitmap.com/sitemap-index.xml

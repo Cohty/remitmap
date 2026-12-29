@@ -1,0 +1,121 @@
+---
+import Base from "../../layouts/Base.astro";
+import Header from "../../components/Header.astro";
+import Footer from "../../components/Footer.astro";
+import catalog from "../../data/catalog.json";
+import fx from "../../data/fx.json";
+import worldbank from "../../data/worldbank.json";
+import { rankedFor } from "../../lib/compare";
+import { fxSourceLine, indicativeNote, rowCitation } from "../../lib/corridor";
+import { formatFee, formatFxMargin, formatPct, formatRecipient, formatUsdCompact } from "../../lib/format";
+
+export function getStaticPaths() {
+  return catalog.corridorPages.map((page) => ({
+    params: { slug: page.id },
+    props: { page },
+  }));
+}
+
+const { page } = Astro.props;
+const comparison = rankedFor(page.to, 200, page.from);
+const wb = worldbank.countries[page.to as keyof typeof worldbank.countries];
+const title = `Send money from ${page.from} to ${page.to} | RemitMap`;
+const description = comparison.supported
+  ? `Compare modeled historical $200 transfer estimates from ${page.from} to ${page.to}, ranked by total cost. These are not live quotes.`
+  : `Stored remittance context for ${page.from} to ${page.to}. Ranked provider prices are hidden because a matching corridor estimate is not stored.`;
+---
+<Base
+  title={title}
+  description={description}
+  path={page.href}
+  jsonLd={[
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      name: title,
+      url: `https://remitmap.com${page.href}`,
+      description,
+    },
+  ]}
+>
+  <Header current="corridors" />
+  <main class="wrap section">
+    <p class="kicker">Corridor comparison</p>
+    <h1>Send money from {page.from} to {page.to}.</h1>
+    <p class="lead">{comparison.reason} Confirm the live quote before sending.</p>
+    {wb && (
+      <p class="lead">
+        World Bank remittances received by {page.to}: {formatUsdCompact(wb.inflowUsd)} in {wb.inflowYear || "the latest available year"}.
+      </p>
+    )}
+    {comparison.supported ? (
+      <div class="tool">
+        <table>
+          <thead>
+            <tr>
+              <th>Provider</th>
+              <th>Transfer fee</th>
+              <th>FX margin</th>
+              <th>Total cost</th>
+              <th>Recipient gets</th>
+              <th>Delivery</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody>
+            {comparison.rows.map((row, index) => (
+              <tr class={index === 0 ? "best" : undefined}>
+                <td>
+                  <span class="pname">{row.name}</span>
+                  {index === 0 && <span class="tag">Lowest modeled cost</span>}
+                  <div class="cite">{rowCitation(row, page.from, page.to)}</div>
+                </td>
+                <td>{formatFee(row.feeUsd)}</td>
+                <td>{formatFxMargin(row.fxPct)}</td>
+                <td class="cost">{formatPct(row.totalCostPct)}</td>
+                <td>{row.recipientGets == null ? "Rate unavailable" : formatRecipient(row.recipientGets, comparison.currency)}</td>
+                <td>{row.delivery}</td>
+                <td><a class="visit" href={row.url} rel="noopener">Get quote</a></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <div class="mobile-list">
+          {comparison.rows.map((row, index) => (
+            <article class={index === 0 ? "mrow best" : "mrow"}>
+              <div class="mtop">
+                <span class="pname">{row.name}</span>
+                <span class="mright">
+                  {index === 0 && <span class="tag">Lowest modeled cost</span>}
+                  <a class="visit" href={row.url} rel="noopener">Get quote</a>
+                </span>
+              </div>
+              <div class="cite">{rowCitation(row, page.from, page.to)}</div>
+              <div class="mgrid">
+                <div><span>Transfer fee</span>{formatFee(row.feeUsd)}</div>
+                <div><span>FX margin</span>{formatFxMargin(row.fxPct)}</div>
+                <div><span>Total cost</span><b class="cost">{formatPct(row.totalCostPct)}</b></div>
+                <div><span>Recipient gets</span>{row.recipientGets == null ? "Rate unavailable" : formatRecipient(row.recipientGets, comparison.currency)}</div>
+                <div><span>Delivery</span>{row.delivery}</div>
+              </div>
+            </article>
+          ))}
+        </div>
+        <p class="note">
+          {fxSourceLine(fx, comparison.currency)} Figures are modeled historical estimates for a $200 {page.from} to {page.to} transfer, not verified live or directly sourced RPW quotes. Telcoin uses its own modeled fee calculation. {indicativeNote()} Provider links are not affiliate links.
+        </p>
+      </div>
+    ) : (
+      <div class="tool unsupported">
+        <p>Ranked prices are hidden for this corridor.</p>
+        <p>Illustrative default fees are not shown as a live ranked quote.</p>
+        <p class="note">{fxSourceLine(fx, comparison.currency)}</p>
+      </div>
+    )}
+    <p style="margin-top:18px"><a href={`/?to=${encodeURIComponent(page.to)}&from=${encodeURIComponent(page.from)}#compare`}>Open this route in the interactive comparison</a></p>
+  </main>
+  <Footer />
+  <script>
+    import "../../scripts/search.ts";
+  </script>
+</Base>
