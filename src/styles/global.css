@@ -49,9 +49,8 @@ img, svg { max-width: 100%; }
 }
 
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-.brand svg { width: 28px; height: 28px; display: block; }
-.word { font-size: 18px; font-weight: 600; letter-spacing: -0.02em; }
-.word span { color: var(--emerald-deep); }
+.brand-mark { width: 28px; height: 28px; display: block; flex: 0 0 auto; }
+.word { font-size: 18px; font-weight: 600; letter-spacing: -0.02em; color: #0B3D2E; }
 
 .nav { display: flex; gap: 22px; font-size: 14px; }
 .nav a { text-decoration: none; color: #334155; }
@@ -361,6 +360,7 @@ tr.best .cost, .mrow.best .cost { color: var(--emerald-deep); }
   color: var(--muted);
   font-size: 13px;
 }
+.site-footer .brand { margin-bottom: 12px; }
 
 .mobile-list { display: none; }
 .sr-only {

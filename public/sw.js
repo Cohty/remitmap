@@ -1,4 +1,4 @@
-const CACHE = "remitmap-static-v2";
+const CACHE = "remitmap-static-v3";
 const PRECACHE = ["/", "/manifest.webmanifest", "/favicon.svg"];
 
 self.addEventListener("install", (event) => {

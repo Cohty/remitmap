@@ -1,4 +1,6 @@
 ---
+import BrandMark from "./BrandMark.astro";
+
 interface Props {
   current?: "compare" | "flows" | "corridors" | "methodology";
 }
@@ -7,14 +9,8 @@ const { current } = Astro.props;
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="/" aria-label="RemitMap home">
-      <svg viewBox="0 0 32 32" role="img" aria-hidden="true">
-        <path d="M10.4 4.6C4.6 10.8 4.6 21.2 10.4 27.4" fill="none" stroke="#0F172A" stroke-width="2.5" stroke-linecap="round"></path>
-        <path d="M21.6 4.6C27.4 10.8 27.4 21.2 21.6 27.4" fill="none" stroke="#0F172A" stroke-width="2.5" stroke-linecap="round"></path>
-        <path d="M8.4 21.2L23.6 10.6" fill="none" stroke="#0F766E" stroke-width="2.5" stroke-linecap="round"></path>
-        <circle cx="8.4" cy="21.2" r="2.05" fill="#0F766E"></circle>
-        <circle cx="23.6" cy="10.6" r="2.05" fill="#0F172A"></circle>
-      </svg>
-      <span class="word">Remit<span>Map</span></span>
+      <BrandMark />
+      <span class="word">RemitMap</span>
     </a>
     <div class="search">
       <label class="sr-only" for="country-search">Search countries</label>

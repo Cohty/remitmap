@@ -1,60 +1,45 @@
 import fs from "node:fs";
 import path from "node:path";
-import zlib from "node:zlib";
 import { fileURLToPath } from "node:url";
+// Astro already installs sharp for image processing; this script uses it to rasterize favicon.svg.
+import sharp from "sharp";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const SVG = path.join(ROOT, "public", "favicon.svg");
+const BRAND = "#0B3D2E";
 
-function crc32(buf) {
-  let crc = ~0;
-  for (const byte of buf) {
-    crc ^= byte;
-    for (let i = 0; i < 8; i += 1) crc = (crc >>> 1) ^ (0xedb88320 & -(crc & 1));
-  }
-  return ~crc >>> 0;
+async function rasterize(size, outPath, { flatten = false } = {}) {
+  let pipeline = sharp(SVG, { density: Math.max(72, Math.round((72 * size) / 32)) }).resize(size, size);
+  if (flatten) pipeline = pipeline.flatten({ background: BRAND });
+  await pipeline.png().toFile(outPath);
 }
 
-function chunk(type, data) {
-  const typeBuf = Buffer.from(type);
-  const len = Buffer.alloc(4);
-  len.writeUInt32BE(data.length);
-  const crc = Buffer.alloc(4);
-  crc.writeUInt32BE(crc32(Buffer.concat([typeBuf, data])));
-  return Buffer.concat([len, typeBuf, data, crc]);
+function pngToIco(pngPath, icoPath) {
+  const png = fs.readFileSync(pngPath);
+  const header = Buffer.alloc(6);
+  header.writeUInt16LE(0, 0);
+  header.writeUInt16LE(1, 2);
+  header.writeUInt16LE(1, 4);
+  const entry = Buffer.alloc(16);
+  entry[0] = 32;
+  entry[1] = 32;
+  entry.writeUInt16LE(1, 4);
+  entry.writeUInt16LE(32, 6);
+  entry.writeUInt32LE(png.length, 8);
+  entry.writeUInt32LE(22, 12);
+  fs.writeFileSync(icoPath, Buffer.concat([header, entry, png]));
 }
 
-function png(size) {
-  const raw = Buffer.alloc((size * 4 + 1) * size);
-  for (let y = 0; y < size; y += 1) {
-    const row = y * (size * 4 + 1);
-    raw[row] = 0;
-    for (let x = 0; x < size; x += 1) {
-      const i = row + 1 + x * 4;
-      const nx = x / size;
-      const ny = y / size;
-      const ink = nx > 0.28 && nx < 0.72 && ny > 0.18 && ny < 0.82 && (nx < 0.38 || nx > 0.62);
-      const emerald = Math.abs(ny - (0.72 - nx * 0.55)) < 0.035 && nx > 0.24 && nx < 0.76;
-      raw[i] = emerald ? 15 : ink ? 15 : 247;
-      raw[i + 1] = emerald ? 118 : ink ? 23 : 246;
-      raw[i + 2] = emerald ? 110 : ink ? 42 : 242;
-      raw[i + 3] = 255;
-    }
-  }
-  const ihdr = Buffer.alloc(13);
-  ihdr.writeUInt32BE(size, 0);
-  ihdr.writeUInt32BE(size, 4);
-  ihdr[8] = 8;
-  ihdr[9] = 6;
-  return Buffer.concat([
-    Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]),
-    chunk("IHDR", ihdr),
-    chunk("IDAT", zlib.deflateSync(raw)),
-    chunk("IEND", Buffer.alloc(0)),
-  ]);
-}
+const iconsDir = path.join(ROOT, "public", "icons");
+fs.mkdirSync(iconsDir, { recursive: true });
 
-const dir = path.join(ROOT, "public", "icons");
-fs.mkdirSync(dir, { recursive: true });
-for (const size of [192, 512]) {
-  fs.writeFileSync(path.join(dir, `icon-${size}.png`), png(size));
-}
+await rasterize(192, path.join(iconsDir, "icon-192.png"));
+await rasterize(512, path.join(iconsDir, "icon-512.png"));
+await rasterize(180, path.join(ROOT, "public", "apple-touch-icon.png"), { flatten: true });
+
+const faviconPng = path.join(ROOT, "public", "favicon-32.png");
+await rasterize(32, faviconPng);
+pngToIco(faviconPng, path.join(ROOT, "public", "favicon.ico"));
+fs.unlinkSync(faviconPng);
+
+console.log("Wrote PWA, Apple touch, and favicon icons from public/favicon.svg");
