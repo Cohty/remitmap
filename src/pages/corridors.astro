@@ -14,7 +14,7 @@ import { storedBillions } from "../lib/format";
   <main class="wrap section">
     <p class="kicker">Corridor directory</p>
     <h1>Compare a stored remittance corridor.</h1>
-    <p class="lead">Each page shows the dated benchmark table for that route. Dedicated provider tables come from the stored RPW file. Other listed routes use the default benchmark set and say so on the page.</p>
+    <p class="lead">Each supported page shows modeled historical estimates for that route. Those figures are not live quotes. Other listed routes hide ranked prices and say so on the page.</p>
     <div class="dir">
       {catalog.corridorPages.map((page) => (
         <a class="card" href={page.href}>

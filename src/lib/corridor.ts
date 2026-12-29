@@ -70,6 +70,17 @@ export function fxQuote(fx: FxFile, currency: string) {
   };
 }
 
+export function rowCitation(row: { name: string }, origin: string, destination: string): string {
+  if (row.name === "Telcoin") {
+    return "Modeled Telcoin fee calculation, not a World Bank RPW record. Indicative and non-live.";
+  }
+  return `Modeled historical estimate · ${origin} to ${destination} · stored Q1 2025 figures, not a verified RPW source record.`;
+}
+
+export function indicativeNote(): string {
+  return "Provider fees, FX margins, and delivery availability are indicative, non-live estimates. Confirm the current fee, margin, and delivery option on the provider site before sending.";
+}
+
 export function fxSourceLine(fx: FxFile, currency: string): string {
   const quote = fxQuote(fx, currency);
   if (quote.rate == null) return `Mid-market rate for ${currency} is unavailable.`;
@@ -90,10 +101,10 @@ export function compareCorridor(
   const supported = origin === BENCHMARK_ORIGIN && dedicated;
   const rows = supported ? catalog.providers[destination] || [] : [];
   const reason = supported
-    ? `Stored World Bank RPW Q1 2025 benchmarks for ${origin} to ${destination}, recorded for a $200 transfer.`
+    ? `Modeled historical estimates for ${origin} to ${destination}, based on stored Q1 2025 figures for a $200 transfer. These are not verified live quotes and are not attached to an individual World Bank RPW source record.`
     : origin !== BENCHMARK_ORIGIN
-      ? `No stored provider benchmark is available for ${origin} to ${destination}. Ranked prices are hidden because the stored RPW file covers United States origin corridors only.`
-      : `No dedicated stored provider benchmark is available for ${origin} to ${destination}. Ranked prices are hidden rather than showing illustrative default fees as a corridor quote.`;
+      ? `No stored provider estimate is available for ${origin} to ${destination}. Ranked prices are hidden because the stored file covers United States origin corridors only.`
+      : `No dedicated stored provider estimate is available for ${origin} to ${destination}. Ranked prices are hidden rather than showing illustrative default fees as a corridor quote.`;
 
   return {
     supported,

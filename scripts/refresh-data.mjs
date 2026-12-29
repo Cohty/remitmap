@@ -350,9 +350,12 @@ function buildCatalog(legacy, geo) {
       destination: dest === "default" ? null : dest,
       corridor: corridorLabel,
       benchmarkPeriod: "Q1 2025",
-      benchmarkSource: "World Bank Remittance Prices Worldwide",
+      benchmarkSource: row.name === "Telcoin"
+        ? "RemitMap Telcoin helper fee model"
+        : "Modeled historical estimate from stored legacy figures",
+      rpwVerified: false,
       benchmarkAmountUsd: 200,
-      illustrative: dest === "default",
+      illustrative: dest === "default" || row.name === "Telcoin",
     }));
   }
 

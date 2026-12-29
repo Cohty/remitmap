@@ -2,8 +2,10 @@ import {
   clampAmount,
   compareCorridor,
   fxSourceLine,
+  indicativeNote,
   resolveCountry,
   resolveView,
+  rowCitation,
   type CatalogFile,
   type FxFile,
 } from "../lib/corridor";
@@ -56,11 +58,9 @@ function sourceLine() {
   const comparison = compareCorridor(state.catalog, state.fx, state.from, state.to, state.amount);
   const modeled = Math.abs(state.amount - 200) > 0.001;
   const modeledText = modeled
-    ? " This amount is modeled by treating the stored $200 benchmark fee as flat. It is not a live quote."
-    : comparison.supported
-      ? " Figures match the stored $200 benchmark."
-      : "";
-  return `${fxSourceLine(state.fx, comparison.currency)} ${comparison.reason}${modeledText} Provider links are not affiliate links. Confirm the live quote before sending.`;
+    ? " This amount is modeled by treating the stored $200 fee as flat."
+    : "";
+  return `${fxSourceLine(state.fx, comparison.currency)} ${comparison.reason}${modeledText} Telcoin uses its own modeled fee calculation. ${indicativeNote()} Provider links are not affiliate links.`;
 }
 
 function unsupportedMarkup(reason: string) {
@@ -86,13 +86,13 @@ function renderTable() {
   }
 
   table?.removeAttribute("hidden");
-  const citation = `${comparison.origin} to ${comparison.destination} · World Bank RPW Q1 2025`;
+  const citationFor = (row: { name: string }) => rowCitation(row, comparison.origin, comparison.destination);
   if (body) {
     body.innerHTML = comparison.rows
       .map(
         (row, index) => `
       <tr class="${index === 0 ? "best" : ""}">
-        <td><span class="pname">${row.name}</span>${index === 0 ? '<span class="tag">Lowest benchmark cost</span>' : ""}<div class="cite">${citation}</div></td>
+        <td><span class="pname">${row.name}</span>${index === 0 ? '<span class="tag">Lowest modeled cost</span>' : ""}<div class="cite">${citationFor(row)}</div></td>
         <td>${formatFee(row.feeUsd)}</td>
         <td>${formatFxMargin(row.fxPct)}</td>
         <td class="cost">${formatPct(row.totalCostPct)}</td>
@@ -108,8 +108,8 @@ function renderTable() {
       .map(
         (row, index) => `
       <article class="mrow ${index === 0 ? "best" : ""}">
-        <div class="mtop"><span class="pname">${row.name}</span><span class="mright">${index === 0 ? '<span class="tag">Lowest benchmark cost</span>' : ""}<a class="visit" href="${row.url}" rel="noopener">Get quote</a></span></div>
-        <div class="cite">${citation}</div>
+        <div class="mtop"><span class="pname">${row.name}</span><span class="mright">${index === 0 ? '<span class="tag">Lowest modeled cost</span>' : ""}<a class="visit" href="${row.url}" rel="noopener">Get quote</a></span></div>
+        <div class="cite">${citationFor(row)}</div>
         <div class="mgrid">
           <div><span>Transfer fee</span>${formatFee(row.feeUsd)}</div>
           <div><span>FX margin</span>${formatFxMargin(row.fxPct)}</div>
@@ -139,7 +139,7 @@ function renderCountry(name: string) {
   $("country-mno")!.textContent = mno
     ? `Leading mobile network operator: ${mno.mno}. Subscribers: ${mno.subs}. Market share: ${mno.share}.`
     : "Leading mobile network operator: not available in the stored Q1 2025 file.";
-  $("country-source")!.textContent = `World Bank balance of payments${wb?.inflowYear ? `, inflows ${wb.inflowYear}` : ""}${wb?.outflowYear ? `, outflows ${wb.outflowYear}` : ""}. Mobile operator figures are stored Q1 2025 notes.`;
+  $("country-source")!.textContent = `World Bank balance of payments${wb?.inflowYear ? `, inflows ${wb.inflowYear}` : ""}${wb?.outflowYear ? `, outflows ${wb.outflowYear}` : ""}. Mobile operator figures are stored Q1 2025 notes. Any send-money figures for this country are modeled historical estimates, not live quotes.`;
 }
 
 function setCorridorActive(id: string) {

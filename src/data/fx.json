@@ -1,7 +1,7 @@
 {
   "base": "USD",
   "date": "2026-12-29",
-  "fetchedAt": "2026-12-29T22:08:34.723Z",
+  "fetchedAt": "2026-12-29T22:22:37.799Z",
   "source": "European Central Bank reference rates via Frankfurter",
   "rates": {
     "USD": 1,

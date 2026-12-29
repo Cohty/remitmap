@@ -13,6 +13,7 @@ export type ProviderRow = {
   benchmarkPeriod?: string;
   benchmarkSource?: string;
   benchmarkAmountUsd?: number;
+  rpwVerified?: boolean;
   illustrative?: boolean;
 };
 

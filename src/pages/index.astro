@@ -6,11 +6,10 @@ import catalog from "../data/catalog.json";
 import worldbank from "../data/worldbank.json";
 import fx from "../data/fx.json";
 import { rankedFor } from "../lib/compare";
-import { fxSourceLine } from "../lib/corridor";
+import { fxSourceLine, indicativeNote, rowCitation } from "../lib/corridor";
 import { formatFee, formatFxMargin, formatPct, formatRecipient, formatUsdCompact, formatWorldTotal, storedBillions } from "../lib/format";
 
 const india = rankedFor("India", 200, "United States");
-const indiaCitation = "United States to India · World Bank RPW Q1 2025";
 const worldLabel = formatWorldTotal(worldbank.world.value);
 const featured = catalog.featuredCorridorIds
   .map((id) => catalog.storedCorridors.find((row) => row.id === id))
@@ -23,7 +22,7 @@ const faq = [
   },
   {
     q: "Are these live quotes?",
-    a: "No. Fees and FX margins are stored World Bank RPW Q1 2025 benchmarks for a $200 transfer. Confirm the live quote with the provider before sending.",
+    a: "No. Provider fees, FX margins, and delivery availability are indicative, non-live modeled historical estimates. Confirm the current figures on the provider site before sending.",
   },
   {
     q: "What does a stored corridor estimate mean?",
@@ -69,7 +68,7 @@ const jsonLd = [
       <div>
         <p class="kicker">Transfer cost comparison</p>
         <h1>Compare real transfer costs before you send.</h1>
-        <p class="sub">Ranked by total cost, using stored World Bank RPW benchmark fees and the ECB mid-market rate. Change the amount, route, or corridor and the table updates.</p>
+        <p class="sub">Ranked by total cost, using modeled historical fee and margin estimates and the dated mid-market rate. Change the amount, route, or corridor and the table updates.</p>
         <div class="tool">
           <form class="controls" id="calc">
             <div class="field">
@@ -109,8 +108,8 @@ const jsonLd = [
                 <tr class={index === 0 ? "best" : undefined}>
                   <td>
                     <span class="pname">{row.name}</span>
-                    {index === 0 && <span class="tag">Lowest benchmark cost</span>}
-                    <div class="cite">{indiaCitation}</div>
+                    {index === 0 && <span class="tag">Lowest modeled cost</span>}
+                    <div class="cite">{rowCitation(row, "United States", "India")}</div>
                   </td>
                   <td>{formatFee(row.feeUsd)}</td>
                   <td>{formatFxMargin(row.fxPct)}</td>
@@ -128,11 +127,11 @@ const jsonLd = [
                 <div class="mtop">
                   <span class="pname">{row.name}</span>
                   <span class="mright">
-                    {index === 0 && <span class="tag">Lowest benchmark cost</span>}
+                    {index === 0 && <span class="tag">Lowest modeled cost</span>}
                     <a class="visit" href={row.url} rel="noopener">Get quote</a>
                   </span>
                 </div>
-                <div class="cite">{indiaCitation}</div>
+                <div class="cite">{rowCitation(row, "United States", "India")}</div>
                 <div class="mgrid">
                   <div><span>Transfer fee</span>{formatFee(row.feeUsd)}</div>
                   <div><span>FX margin</span>{formatFxMargin(row.fxPct)}</div>
@@ -144,7 +143,7 @@ const jsonLd = [
             ))}
           </div>
           <p class="note" id="source">
-            {fxSourceLine(fx, india.currency)} Fee benchmarks: World Bank RPW Q1 2025, recorded for a $200 United States to India transfer. Figures match the stored $200 benchmark. Provider links are not affiliate links. Confirm the live quote before sending.
+            {fxSourceLine(fx, india.currency)} Figures are modeled historical estimates for a $200 United States to India transfer, not verified live or directly sourced RPW quotes. Telcoin uses its own modeled fee calculation. {indicativeNote()} Provider links are not affiliate links.
           </p>
         </div>
       </div>
@@ -186,7 +185,7 @@ const jsonLd = [
           <div class="metric"><span>Share of GDP</span><b id="country-gdp">{worldbank.countries.India.gdpPct?.toFixed(1)}%</b></div>
         </div>
         <p id="country-mno"></p>
-        <p class="note" id="country-source">World Bank balance of payments, latest available year. Mobile operator figures are stored Q1 2025 notes.</p>
+        <p class="note" id="country-source">World Bank balance of payments, latest available year. Mobile operator figures are stored Q1 2025 notes. Any send-money figures for this country are modeled historical estimates, not live quotes.</p>
       </article>
     </section>
 

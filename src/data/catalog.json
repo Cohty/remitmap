@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:08:33.595Z",
+  "generatedAt": "2026-12-29T22:22:36.764Z",
   "benchmark": {
     "amountUsd": 200,
     "period": "Q1 2025",
@@ -3239,7 +3239,8 @@
         "destination": null,
         "corridor": "Illustrative default set",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": true
       },
@@ -3256,7 +3257,8 @@
         "destination": null,
         "corridor": "Illustrative default set",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": true
       },
@@ -3273,7 +3275,8 @@
         "destination": null,
         "corridor": "Illustrative default set",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": true
       },
@@ -3290,7 +3293,8 @@
         "destination": null,
         "corridor": "Illustrative default set",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": true
       }
@@ -3309,9 +3313,10 @@
         "destination": "India",
         "corridor": "United States to India",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Wise",
@@ -3326,7 +3331,8 @@
         "destination": "India",
         "corridor": "United States to India",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3343,7 +3349,8 @@
         "destination": "India",
         "corridor": "United States to India",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3360,7 +3367,8 @@
         "destination": "India",
         "corridor": "United States to India",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -3379,9 +3387,10 @@
         "destination": "Philippines",
         "corridor": "United States to Philippines",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Remitly",
@@ -3396,7 +3405,8 @@
         "destination": "Philippines",
         "corridor": "United States to Philippines",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3413,7 +3423,8 @@
         "destination": "Philippines",
         "corridor": "United States to Philippines",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3430,7 +3441,8 @@
         "destination": "Philippines",
         "corridor": "United States to Philippines",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -3449,9 +3461,10 @@
         "destination": "Malaysia",
         "corridor": "United States to Malaysia",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Wise",
@@ -3466,7 +3479,8 @@
         "destination": "Malaysia",
         "corridor": "United States to Malaysia",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3483,7 +3497,8 @@
         "destination": "Malaysia",
         "corridor": "United States to Malaysia",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3500,7 +3515,8 @@
         "destination": "Malaysia",
         "corridor": "United States to Malaysia",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -3519,9 +3535,10 @@
         "destination": "Mexico",
         "corridor": "United States to Mexico",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Remitly",
@@ -3536,7 +3553,8 @@
         "destination": "Mexico",
         "corridor": "United States to Mexico",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3553,7 +3571,8 @@
         "destination": "Mexico",
         "corridor": "United States to Mexico",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3570,7 +3589,8 @@
         "destination": "Mexico",
         "corridor": "United States to Mexico",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -3589,9 +3609,10 @@
         "destination": "China",
         "corridor": "United States to China",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Wise",
@@ -3606,7 +3627,8 @@
         "destination": "China",
         "corridor": "United States to China",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3623,7 +3645,8 @@
         "destination": "China",
         "corridor": "United States to China",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3640,7 +3663,8 @@
         "destination": "China",
         "corridor": "United States to China",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -3659,9 +3683,10 @@
         "destination": "Pakistan",
         "corridor": "United States to Pakistan",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Wise",
@@ -3676,7 +3701,8 @@
         "destination": "Pakistan",
         "corridor": "United States to Pakistan",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3693,7 +3719,8 @@
         "destination": "Pakistan",
         "corridor": "United States to Pakistan",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3710,7 +3737,8 @@
         "destination": "Pakistan",
         "corridor": "United States to Pakistan",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -3729,9 +3757,10 @@
         "destination": "Egypt",
         "corridor": "United States to Egypt",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Wise",
@@ -3746,7 +3775,8 @@
         "destination": "Egypt",
         "corridor": "United States to Egypt",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3763,7 +3793,8 @@
         "destination": "Egypt",
         "corridor": "United States to Egypt",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3780,7 +3811,8 @@
         "destination": "Egypt",
         "corridor": "United States to Egypt",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -3799,9 +3831,10 @@
         "destination": "Bangladesh",
         "corridor": "United States to Bangladesh",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Wise",
@@ -3816,7 +3849,8 @@
         "destination": "Bangladesh",
         "corridor": "United States to Bangladesh",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3833,7 +3867,8 @@
         "destination": "Bangladesh",
         "corridor": "United States to Bangladesh",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3850,7 +3885,8 @@
         "destination": "Bangladesh",
         "corridor": "United States to Bangladesh",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -3869,9 +3905,10 @@
         "destination": "Nigeria",
         "corridor": "United States to Nigeria",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Sendwave",
@@ -3886,7 +3923,8 @@
         "destination": "Nigeria",
         "corridor": "United States to Nigeria",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3903,7 +3941,8 @@
         "destination": "Nigeria",
         "corridor": "United States to Nigeria",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3920,7 +3959,8 @@
         "destination": "Nigeria",
         "corridor": "United States to Nigeria",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -3939,9 +3979,10 @@
         "destination": "Ghana",
         "corridor": "United States to Ghana",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Sendwave",
@@ -3956,7 +3997,8 @@
         "destination": "Ghana",
         "corridor": "United States to Ghana",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3973,7 +4015,8 @@
         "destination": "Ghana",
         "corridor": "United States to Ghana",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -3990,7 +4033,8 @@
         "destination": "Ghana",
         "corridor": "United States to Ghana",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -4009,9 +4053,10 @@
         "destination": "Kenya",
         "corridor": "United States to Kenya",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Sendwave",
@@ -4026,7 +4071,8 @@
         "destination": "Kenya",
         "corridor": "United States to Kenya",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4043,7 +4089,8 @@
         "destination": "Kenya",
         "corridor": "United States to Kenya",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4060,7 +4107,8 @@
         "destination": "Kenya",
         "corridor": "United States to Kenya",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -4079,9 +4127,10 @@
         "destination": "Vietnam",
         "corridor": "United States to Vietnam",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Wise",
@@ -4096,7 +4145,8 @@
         "destination": "Vietnam",
         "corridor": "United States to Vietnam",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4113,7 +4163,8 @@
         "destination": "Vietnam",
         "corridor": "United States to Vietnam",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4130,7 +4181,8 @@
         "destination": "Vietnam",
         "corridor": "United States to Vietnam",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -4149,9 +4201,10 @@
         "destination": "Indonesia",
         "corridor": "United States to Indonesia",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Wise",
@@ -4166,7 +4219,8 @@
         "destination": "Indonesia",
         "corridor": "United States to Indonesia",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4183,7 +4237,8 @@
         "destination": "Indonesia",
         "corridor": "United States to Indonesia",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4200,7 +4255,8 @@
         "destination": "Indonesia",
         "corridor": "United States to Indonesia",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -4219,9 +4275,10 @@
         "destination": "Morocco",
         "corridor": "United States to Morocco",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Wise",
@@ -4236,7 +4293,8 @@
         "destination": "Morocco",
         "corridor": "United States to Morocco",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4253,7 +4311,8 @@
         "destination": "Morocco",
         "corridor": "United States to Morocco",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4270,7 +4329,8 @@
         "destination": "Morocco",
         "corridor": "United States to Morocco",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -4289,9 +4349,10 @@
         "destination": "Ukraine",
         "corridor": "United States to Ukraine",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Wise",
@@ -4306,7 +4367,8 @@
         "destination": "Ukraine",
         "corridor": "United States to Ukraine",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4323,7 +4385,8 @@
         "destination": "Ukraine",
         "corridor": "United States to Ukraine",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4340,7 +4403,8 @@
         "destination": "Ukraine",
         "corridor": "United States to Ukraine",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -4359,9 +4423,10 @@
         "destination": "Nepal",
         "corridor": "United States to Nepal",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Remitly",
@@ -4376,7 +4441,8 @@
         "destination": "Nepal",
         "corridor": "United States to Nepal",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4393,7 +4459,8 @@
         "destination": "Nepal",
         "corridor": "United States to Nepal",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4410,7 +4477,8 @@
         "destination": "Nepal",
         "corridor": "United States to Nepal",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -4429,9 +4497,10 @@
         "destination": "Sri Lanka",
         "corridor": "United States to Sri Lanka",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Wise",
@@ -4446,7 +4515,8 @@
         "destination": "Sri Lanka",
         "corridor": "United States to Sri Lanka",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4463,7 +4533,8 @@
         "destination": "Sri Lanka",
         "corridor": "United States to Sri Lanka",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4480,7 +4551,8 @@
         "destination": "Sri Lanka",
         "corridor": "United States to Sri Lanka",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -4499,9 +4571,10 @@
         "destination": "Guatemala",
         "corridor": "United States to Guatemala",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Remitly",
@@ -4516,7 +4589,8 @@
         "destination": "Guatemala",
         "corridor": "United States to Guatemala",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4533,7 +4607,8 @@
         "destination": "Guatemala",
         "corridor": "United States to Guatemala",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4550,7 +4625,8 @@
         "destination": "Guatemala",
         "corridor": "United States to Guatemala",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -4569,9 +4645,10 @@
         "destination": "Honduras",
         "corridor": "United States to Honduras",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Remitly",
@@ -4586,7 +4663,8 @@
         "destination": "Honduras",
         "corridor": "United States to Honduras",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4603,7 +4681,8 @@
         "destination": "Honduras",
         "corridor": "United States to Honduras",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4620,7 +4699,8 @@
         "destination": "Honduras",
         "corridor": "United States to Honduras",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -4639,9 +4719,10 @@
         "destination": "El Salvador",
         "corridor": "United States to El Salvador",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Remitly",
@@ -4656,7 +4737,8 @@
         "destination": "El Salvador",
         "corridor": "United States to El Salvador",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4673,7 +4755,8 @@
         "destination": "El Salvador",
         "corridor": "United States to El Salvador",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4690,7 +4773,8 @@
         "destination": "El Salvador",
         "corridor": "United States to El Salvador",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -4709,9 +4793,10 @@
         "destination": "Dominican Republic",
         "corridor": "United States to Dominican Republic",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Remitly",
@@ -4726,7 +4811,8 @@
         "destination": "Dominican Republic",
         "corridor": "United States to Dominican Republic",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4743,7 +4829,8 @@
         "destination": "Dominican Republic",
         "corridor": "United States to Dominican Republic",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4760,7 +4847,8 @@
         "destination": "Dominican Republic",
         "corridor": "United States to Dominican Republic",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -4779,9 +4867,10 @@
         "destination": "Colombia",
         "corridor": "United States to Colombia",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Wise",
@@ -4796,7 +4885,8 @@
         "destination": "Colombia",
         "corridor": "United States to Colombia",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4813,7 +4903,8 @@
         "destination": "Colombia",
         "corridor": "United States to Colombia",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4830,7 +4921,8 @@
         "destination": "Colombia",
         "corridor": "United States to Colombia",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -4849,9 +4941,10 @@
         "destination": "Ecuador",
         "corridor": "United States to Ecuador",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Remitly",
@@ -4866,7 +4959,8 @@
         "destination": "Ecuador",
         "corridor": "United States to Ecuador",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4883,7 +4977,8 @@
         "destination": "Ecuador",
         "corridor": "United States to Ecuador",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4900,7 +4995,8 @@
         "destination": "Ecuador",
         "corridor": "United States to Ecuador",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -4919,9 +5015,10 @@
         "destination": "Haiti",
         "corridor": "United States to Haiti",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Sendwave",
@@ -4936,7 +5033,8 @@
         "destination": "Haiti",
         "corridor": "United States to Haiti",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4953,7 +5051,8 @@
         "destination": "Haiti",
         "corridor": "United States to Haiti",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -4970,7 +5069,8 @@
         "destination": "Haiti",
         "corridor": "United States to Haiti",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -4989,9 +5089,10 @@
         "destination": "Senegal",
         "corridor": "United States to Senegal",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "WorldRemit",
@@ -5006,7 +5107,8 @@
         "destination": "Senegal",
         "corridor": "United States to Senegal",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -5023,7 +5125,8 @@
         "destination": "Senegal",
         "corridor": "United States to Senegal",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -5040,7 +5143,8 @@
         "destination": "Senegal",
         "corridor": "United States to Senegal",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -5059,9 +5163,10 @@
         "destination": "Tanzania",
         "corridor": "United States to Tanzania",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Sendwave",
@@ -5076,7 +5181,8 @@
         "destination": "Tanzania",
         "corridor": "United States to Tanzania",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -5093,7 +5199,8 @@
         "destination": "Tanzania",
         "corridor": "United States to Tanzania",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -5110,7 +5217,8 @@
         "destination": "Tanzania",
         "corridor": "United States to Tanzania",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -5129,9 +5237,10 @@
         "destination": "Jordan",
         "corridor": "United States to Jordan",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Wise",
@@ -5146,7 +5255,8 @@
         "destination": "Jordan",
         "corridor": "United States to Jordan",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -5163,7 +5273,8 @@
         "destination": "Jordan",
         "corridor": "United States to Jordan",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -5180,7 +5291,8 @@
         "destination": "Jordan",
         "corridor": "United States to Jordan",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -5199,9 +5311,10 @@
         "destination": "Lebanon",
         "corridor": "United States to Lebanon",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Wise",
@@ -5216,7 +5329,8 @@
         "destination": "Lebanon",
         "corridor": "United States to Lebanon",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -5233,7 +5347,8 @@
         "destination": "Lebanon",
         "corridor": "United States to Lebanon",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -5250,7 +5365,8 @@
         "destination": "Lebanon",
         "corridor": "United States to Lebanon",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
@@ -5269,9 +5385,10 @@
         "destination": "Uzbekistan",
         "corridor": "United States to Uzbekistan",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "RemitMap Telcoin helper fee model",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
-        "illustrative": false
+        "illustrative": true
       },
       {
         "name": "Wise",
@@ -5286,7 +5403,8 @@
         "destination": "Uzbekistan",
         "corridor": "United States to Uzbekistan",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -5303,7 +5421,8 @@
         "destination": "Uzbekistan",
         "corridor": "United States to Uzbekistan",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       },
@@ -5320,7 +5439,8 @@
         "destination": "Uzbekistan",
         "corridor": "United States to Uzbekistan",
         "benchmarkPeriod": "Q1 2025",
-        "benchmarkSource": "World Bank Remittance Prices Worldwide",
+        "benchmarkSource": "Modeled historical estimate from stored legacy figures",
+        "rpwVerified": false,
         "benchmarkAmountUsd": 200,
         "illustrative": false
       }
