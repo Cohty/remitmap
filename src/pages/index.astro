@@ -10,6 +10,7 @@ import { fxSourceLine, indicativeNote, rowCitation } from "../lib/corridor";
 import { formatDateLabel, formatFee, formatFxMargin, formatPct, formatRate, formatRecipient, formatUsdCompact, formatWorldTotal, storedBillions } from "../lib/format";
 import { REGIONS, regionForIso } from "../lib/regions";
 import { compareDelivery } from "../lib/delivery";
+import { chartBarHeightPct, chartMaxCost } from "../lib/chart";
 
 const india = rankedFor("India", 200, "United States");
 const indiaBest = india.rows[0];
@@ -26,6 +27,7 @@ const regionStats = REGIONS.map((region) => {
   return { ...region, count: members.length, inflow };
 });
 const regionTotal = regionStats.reduce((sum, region) => sum + region.inflow, 0) || 1;
+const indiaChartMax = chartMaxCost(india.rows.map((row) => row.totalCostPct));
 const faq = [
   {
     q: "How is total cost calculated?",
@@ -220,9 +222,11 @@ const jsonLd = [
             const feePct = (row.feeUsd / 200) * 100;
             return (
             <div class="bar-col">
-              <div class="bar-stack" style={`height:${Math.max(8, row.totalCostPct * 42)}%`}>
-                <i class="bar-fx" style={`flex:${Math.max(row.fxPct, 0)}`}></i>
-                <i class={`bar-fee${row.feeUsd === 0 ? " is-free" : ""}`} style={`flex:${Math.max(feePct, 0)}`}></i>
+              <div class="bar-plot">
+                <div class="bar-stack" style={`height:${chartBarHeightPct(row.totalCostPct, indiaChartMax)}%`}>
+                  <i class="bar-fx" style={`flex:${Math.max(row.fxPct, 0)} 1 0%`}></i>
+                  <i class={`bar-fee${row.feeUsd === 0 ? " is-free" : ""}`} style={`flex:${row.feeUsd === 0 ? "0 0 0" : `${Math.max(feePct, 0)} 1 0%`}`}></i>
+                </div>
               </div>
               <span>{row.name}</span>
               <b>{formatPct(row.totalCostPct)}</b>

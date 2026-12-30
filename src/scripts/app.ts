@@ -21,6 +21,7 @@ import {
 } from "../lib/format";
 import { tweenNumber } from "../lib/motion";
 import { regionForIso, type RegionId } from "../lib/regions";
+import { chartBarHeightPct, chartMaxCost } from "../lib/chart";
 import { compareDelivery } from "../lib/delivery";
 import { FlowMap } from "./map";
 
@@ -401,16 +402,18 @@ function renderDashboard() {
     if (!comparison.supported || !comparison.rows.length) {
       chart.innerHTML = `<p class="note-inline">${comparison.supported ? "No stored quote remains at this amount." : "Ranked prices are hidden for this corridor."}</p>`;
     } else {
-      const max = Math.max(...comparison.rows.map((row) => row.totalCostPct), 0.01);
+      const max = chartMaxCost(comparison.rows.map((row) => row.totalCostPct));
       chart.innerHTML = comparison.rows
         .map((row) => {
           const feePct = (row.feeUsd / state.amount) * 100;
           const stacked = Number.isFinite(feePct) && Number.isFinite(row.fxPct);
           return `
         <div class="bar-col">
-          <div class="bar-stack${stacked ? "" : " total-only"}" style="height:${Math.max(8, (row.totalCostPct / max) * 100)}%">
-            <i class="bar-fx" style="flex:${stacked ? Math.max(row.fxPct, 0) : 1}"></i>
-            <i class="bar-fee${row.feeUsd === 0 ? " is-free" : ""}" style="flex:${stacked ? Math.max(feePct, 0) : 0}"></i>
+          <div class="bar-plot">
+            <div class="bar-stack${stacked ? "" : " total-only"}" style="height:${chartBarHeightPct(row.totalCostPct, max)}%">
+              <i class="bar-fx" style="flex:${stacked ? `${Math.max(row.fxPct, 0)} 1 0%` : "1 1 0%"}"></i>
+              <i class="bar-fee${row.feeUsd === 0 ? " is-free" : ""}" style="flex:${!stacked || row.feeUsd === 0 ? "0 0 0" : `${Math.max(feePct, 0)} 1 0%`}"></i>
+            </div>
           </div>
           <span>${row.name}</span>
           <b>${formatPct(row.totalCostPct)}</b>

@@ -1,4 +1,4 @@
-const CACHE = "remitmap-static-v6";
+const CACHE = "remitmap-static-v7";
 const CACHE_PREFIX = "remitmap-";
 const PRECACHE = ["/", "/manifest.webmanifest", "/favicon.svg"];
 
@@ -37,8 +37,9 @@ self.addEventListener("fetch", (event) => {
           if (response.ok) {
             const copy = response.clone();
             caches.open(CACHE).then((cache) => cache.put(request, copy));
+            return response;
           }
-          return response;
+          return caches.match(request).then((cached) => cached || response);
         })
         .catch(() => caches.match(request).then((cached) => cached || Response.error())),
     );
