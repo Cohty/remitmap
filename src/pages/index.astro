@@ -215,25 +215,30 @@ const jsonLd = [
       </aside>
     </section>
 
-    <section class="wrap lower-row">
+    <div class="wrap dash-block">
+    <section class="lower-row">
       <article class="chart-card">
         <div class="card-head">
           <h2>Provider total cost</h2>
           <p>Stacked fee and FX margin for the selected amount. Modeled historical estimates.</p>
         </div>
         <div class="bars" id="costChart">
-          {india.rows.map((row) => (
+          {india.rows.map((row) => {
+            const feePct = (row.feeUsd / 200) * 100;
+            return (
             <div class="bar-col">
               <div class="bar-stack" style={`height:${Math.max(8, row.totalCostPct * 42)}%`}>
-                <i class="bar-fx" style={`flex:${Math.max(row.fxPct, 0.01)}`}></i>
-                <i class="bar-fee" style={`flex:${Math.max((row.feeUsd / 200) * 100, 0.01)}`}></i>
+                <i class="bar-fx" style={`flex:${Math.max(row.fxPct, 0)}`}></i>
+                <i class={`bar-fee${row.feeUsd === 0 ? " is-free" : ""}`} style={`flex:${Math.max(feePct, 0)}`}></i>
               </div>
               <span>{row.name}</span>
               <b>{formatPct(row.totalCostPct)}</b>
+              <small>{row.feeUsd === 0 ? "Free" : formatFee(row.feeUsd)} fee, FX {formatFxMargin(row.fxPct)}</small>
             </div>
-          ))}
+            );
+          })}
         </div>
-        <div class="chart-legend"><span><i class="bar-fee"></i> Transfer fee</span><span><i class="bar-fx"></i> FX margin</span></div>
+        <div class="chart-legend"><span><i class="bar-fee"></i> Transfer fee</span><span><i class="bar-fx"></i> FX margin</span><span>Free fees stay in the stack at zero height, so those bars read as FX margin only.</span></div>
       </article>
       <article class="rank-card">
         <div class="card-head">
@@ -254,7 +259,7 @@ const jsonLd = [
       </article>
     </section>
 
-    <section class="wrap section" id="full-compare">
+    <section class="section" id="full-compare">
       <div class="tool">
         <table>
           <thead>
@@ -312,6 +317,7 @@ const jsonLd = [
         </p>
       </div>
     </section>
+    </div>
 
     <section class="wrap" id="country-panel" hidden>
       <article class="panel">

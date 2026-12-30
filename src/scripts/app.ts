@@ -394,17 +394,20 @@ function renderDashboard() {
     } else {
       const max = Math.max(...comparison.rows.map((row) => row.totalCostPct), 0.01);
       chart.innerHTML = comparison.rows
-        .map(
-          (row) => `
+        .map((row) => {
+          const feePct = (row.feeUsd / state.amount) * 100;
+          const stacked = Number.isFinite(feePct) && Number.isFinite(row.fxPct);
+          return `
         <div class="bar-col">
-          <div class="bar-stack" style="height:${Math.max(8, (row.totalCostPct / max) * 100)}%">
-            <i class="bar-fx" style="flex:${Math.max(row.fxPct, 0.01)}"></i>
-            <i class="bar-fee" style="flex:${Math.max((row.feeUsd / state.amount) * 100, 0.01)}"></i>
+          <div class="bar-stack${stacked ? "" : " total-only"}" style="height:${Math.max(8, (row.totalCostPct / max) * 100)}%">
+            <i class="bar-fx" style="flex:${stacked ? Math.max(row.fxPct, 0) : 1}"></i>
+            <i class="bar-fee${row.feeUsd === 0 ? " is-free" : ""}" style="flex:${stacked ? Math.max(feePct, 0) : 0}"></i>
           </div>
           <span>${row.name}</span>
           <b>${formatPct(row.totalCostPct)}</b>
-        </div>`,
-        )
+          <small>${stacked ? `${row.feeUsd === 0 ? "Free" : formatFee(row.feeUsd)} fee, FX ${formatFxMargin(row.fxPct)}` : "Total only"}</small>
+        </div>`;
+        })
         .join("");
     }
   }
