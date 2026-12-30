@@ -192,6 +192,28 @@ function detailModel(name: string) {
   };
 }
 
+function overlapArea(
+  a: { left: number; top: number; right: number; bottom: number },
+  b: { left: number; top: number; right: number; bottom: number },
+) {
+  const width = Math.max(0, Math.min(a.right, b.right) - Math.max(a.left, b.left));
+  const height = Math.max(0, Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top));
+  return width * height;
+}
+
+function avoidBoxes(wrap: HTMLElement) {
+  const wrapRect = wrap.getBoundingClientRect();
+  return [...wrap.querySelectorAll<HTMLElement>(".map-pin, .map-pill")].map((node) => {
+    const rect = node.getBoundingClientRect();
+    return {
+      left: rect.left - wrapRect.left - 8,
+      top: rect.top - wrapRect.top - 8,
+      right: rect.right - wrapRect.left + 8,
+      bottom: rect.bottom - wrapRect.top + 8,
+    };
+  });
+}
+
 function placeDetail(card: HTMLElement, point: { x: number; y: number } | null) {
   if (!point) {
     card.classList.remove("show");
@@ -200,20 +222,48 @@ function placeDetail(card: HTMLElement, point: { x: number; y: number } | null) 
   }
   const wrap = card.parentElement;
   if (!wrap) return;
-    card.hidden = false;
-    card.classList.add("show");
-    const width = wrap.clientWidth;
+  card.hidden = false;
+  card.classList.add("show");
+  const width = wrap.clientWidth;
   const height = wrap.clientHeight;
   const cardW = card.clientWidth || 280;
   const cardH = card.clientHeight || 140;
-  let left = point.x + 16;
-  let top = point.y - cardH - 12;
-  if (left + cardW > width - 10) left = point.x - cardW - 16;
-  if (left < 10) left = 10;
-  if (top < 10) top = point.y + 16;
-  if (top + cardH > height - 10) top = Math.max(10, height - cardH - 10);
-  card.style.left = `${left}px`;
-  card.style.top = `${top}px`;
+  const pad = 10;
+  const clamp = (left: number, top: number) => ({
+    left: Math.min(Math.max(pad, left), Math.max(pad, width - cardW - pad)),
+    top: Math.min(Math.max(pad, top), Math.max(pad, height - cardH - pad)),
+  });
+  const candidates = [
+    clamp(point.x + 18, point.y - cardH - 14),
+    clamp(point.x - cardW - 18, point.y - cardH - 14),
+    clamp(point.x + 18, point.y + 16),
+    clamp(point.x - cardW - 18, point.y + 16),
+    clamp(point.x - cardW / 2, point.y + 18),
+    clamp(point.x - cardW / 2, point.y - cardH - 18),
+    clamp(width - cardW - pad, pad),
+    clamp(pad, pad),
+    clamp(width - cardW - pad, height - cardH - pad),
+    clamp(pad, height - cardH - pad),
+  ];
+  const boxes = avoidBoxes(wrap);
+  let best = candidates[0];
+  let bestScore = Number.POSITIVE_INFINITY;
+  for (const candidate of candidates) {
+    const rect = {
+      left: candidate.left,
+      top: candidate.top,
+      right: candidate.left + cardW,
+      bottom: candidate.top + cardH,
+    };
+    const score = boxes.reduce((sum, box) => sum + overlapArea(rect, box), 0);
+    if (score < bestScore) {
+      best = candidate;
+      bestScore = score;
+    }
+    if (score === 0) break;
+  }
+  card.style.left = `${best.left}px`;
+  card.style.top = `${best.top}px`;
 }
 
 function renderMapChrome() {
