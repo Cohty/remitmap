@@ -725,7 +725,7 @@ tr.best .cost, .mrow.best .cost { color: var(--emerald-deep); }
   .go { height: 38px; }
   .mapwrap { min-height: 340px; }
   .detail-stats { grid-template-columns: 1fr; }
-  .map-detail { width: min(260px, calc(100% - 20px)); }
+  .map-detail { width: auto; }
   .note { font-size: 11px; padding: 8px 12px; }
   .mrow { padding: 8px 12px; }
   .mgrid { grid-template-columns: repeat(3, 1fr); margin-top: 4px; gap: 3px 10px; font-size: 12px; }

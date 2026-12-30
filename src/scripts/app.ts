@@ -228,6 +228,11 @@ function placeDetail(card: HTMLElement, point: { x: number; y: number } | null) 
   if (!wrap) return;
   card.hidden = false;
   card.classList.add("show");
+  if (window.matchMedia("(max-width: 980px)").matches) {
+    card.style.left = "";
+    card.style.top = "";
+    return;
+  }
   const width = wrap.clientWidth;
   const height = wrap.clientHeight;
   const cardW = card.clientWidth || 280;
@@ -524,12 +529,18 @@ function readAmountField() {
   return amount;
 }
 
+async function readJson(url: string) {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(url);
+  return response.json();
+}
+
 async function boot() {
   const [catalog, worldbank, fx, geo] = await Promise.all([
-    fetch("/data/catalog.json").then((response) => response.json()),
-    fetch("/data/worldbank.json").then((response) => response.json()),
-    fetch("/data/fx.json").then((response) => response.json()),
-    fetch("/geo/countries.json").then((response) => response.json()),
+    readJson("/data/catalog.json"),
+    readJson("/data/worldbank.json"),
+    readJson("/data/fx.json"),
+    readJson("/geo/countries.json"),
   ]);
   state.catalog = catalog;
   state.worldbank = worldbank;
@@ -651,10 +662,9 @@ async function boot() {
   document.querySelector(".dash")?.classList.remove("is-loading");
 }
 
-boot().catch((error) => {
-  console.error(error);
+boot().catch(() => {
   const live = document.getElementById("fxLive");
-  if (live && !live.textContent?.includes("Latest reference FX")) {
+  if (live && !/\d/.test(live.textContent || "")) {
     live.textContent = "Latest reference FX (USD) · cached date unavailable";
   }
 });
