@@ -53,7 +53,7 @@ export function resolveCountry(
 }
 
 export function resolveView(value: unknown): "flat" | "globe" {
-  return String(value ?? "").toLowerCase() === "globe" ? "globe" : "flat";
+  return String(value ?? "").toLowerCase() === "flat" ? "flat" : "globe";
 }
 
 export function fxQuote(fx: FxFile, currency: string) {

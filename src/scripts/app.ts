@@ -1,6 +1,7 @@
 import {
   clampAmount,
   compareCorridor,
+  fxQuote,
   fxSourceLine,
   indicativeNote,
   resolveCountry,
@@ -10,12 +11,16 @@ import {
   type FxFile,
 } from "../lib/corridor";
 import {
+  formatDateLabel,
   formatFee,
   formatFxMargin,
   formatPct,
+  formatRate,
   formatRecipient,
   formatUsdCompact,
 } from "../lib/format";
+import { tweenNumber } from "../lib/motion";
+import { regionForIso, type RegionId } from "../lib/regions";
 import { FlowMap } from "./map";
 
 type Country = {
@@ -46,7 +51,10 @@ const state = {
   from: "United States",
   to: "India",
   activeCorridor: "us-to-india",
+  hoverCountry: "" as string,
+  hoverRegion: "" as RegionId | "",
   map: new FlowMap(),
+  tweens: {} as Record<string, number>,
 };
 
 function $(id: string) {
@@ -72,7 +80,7 @@ function renderTable() {
   const comparison = compareCorridor(state.catalog, state.fx, state.from, state.to, state.amount);
   const body = $("rows");
   const mobile = $("mobileRows");
-  const table = document.querySelector("#compare table");
+  const table = document.querySelector("#full-compare table");
   const unsupported = $("unsupported");
   unsupported?.remove();
 
@@ -142,6 +150,111 @@ function renderCountry(name: string) {
   $("country-source")!.textContent = `World Bank balance of payments${wb?.inflowYear ? `, inflows ${wb.inflowYear}` : ""}${wb?.outflowYear ? `, outflows ${wb.outflowYear}` : ""}. Mobile operator figures are stored Q1 2025 notes. Any send-money figures for this country are modeled historical estimates, not live quotes.`;
 }
 
+function medianCheapestCost() {
+  if (!state.catalog || !state.fx) return null;
+  const costs = state.catalog.dedicatedDestinations
+    .map((destination) => compareCorridor(state.catalog!, state.fx!, "United States", destination, 200).rows[0]?.totalCostPct)
+    .filter((value): value is number => value != null)
+    .sort((a, b) => a - b);
+  if (!costs.length) return null;
+  return costs[Math.floor(costs.length / 2)];
+}
+
+function countryIso(name: string) {
+  return state.catalog?.countries.find((country) => country.name === name)?.iso2 || "";
+}
+
+function detailModel(name: string) {
+  if (!state.catalog || !state.fx || !state.worldbank) return null;
+  const comparison = compareCorridor(state.catalog, state.fx, state.from, name, state.amount);
+  const quote = fxQuote(state.fx, comparison.currency);
+  const best = comparison.rows[0];
+  const median = medianCheapestCost();
+  const wb = state.worldbank.countries[name];
+  const elevated = Boolean(best && median != null && best.totalCostPct > median);
+  const hidden = !comparison.supported;
+  return {
+    name,
+    iso2: countryIso(name),
+    warn: hidden || elevated,
+    status: hidden
+      ? "Ranked prices hidden for this route. Figures below use stored FX and World Bank totals."
+      : elevated
+        ? "Modeled historical estimates. Cheapest total cost is above the median of stored United States corridors."
+        : "Modeled historical estimates for this corridor, not live quotes.",
+    costLabel: hidden ? "Received" : "Cheapest total",
+    costValue: hidden ? formatUsdCompact(wb?.inflowUsd) : best ? formatPct(best.totalCostPct) : "Hidden",
+    fxValue: quote.rate == null ? "Rate unavailable" : `${formatRate(quote.rate)} ${comparison.currency}`,
+    fxSrc: quote.rate == null ? quote.source : `${quote.source}, ${formatDateLabel(quote.date)}`,
+    deliveryLabel: hidden ? "Sent" : "Delivery",
+    deliveryValue: hidden ? formatUsdCompact(wb?.outflowUsd) : best?.delivery || "Not stored",
+    pinValue: hidden ? "" : best ? formatPct(best.totalCostPct) : "",
+  };
+}
+
+function placeDetail(card: HTMLElement, point: { x: number; y: number } | null) {
+  if (!point) {
+    card.classList.remove("show");
+    card.hidden = true;
+    return;
+  }
+  const wrap = card.parentElement;
+  if (!wrap) return;
+    card.hidden = false;
+    card.classList.add("show");
+    const width = wrap.clientWidth;
+  const height = wrap.clientHeight;
+  const cardW = card.clientWidth || 280;
+  const cardH = card.clientHeight || 140;
+  let left = point.x + 16;
+  let top = point.y - cardH - 12;
+  if (left + cardW > width - 10) left = point.x - cardW - 16;
+  if (left < 10) left = 10;
+  if (top < 10) top = point.y + 16;
+  if (top + cardH > height - 10) top = Math.max(10, height - cardH - 10);
+  card.style.left = `${left}px`;
+  card.style.top = `${top}px`;
+}
+
+function renderMapChrome() {
+  const name = state.hoverCountry || (state.map.selected ? state.to : "");
+  const model = name ? detailModel(name) : null;
+  const liveDate = state.fx ? formatDateLabel(fxQuote(state.fx, state.catalog?.currencies[state.to] || "USD").date) : "";
+  const liveText = liveDate ? `Live · FX ${liveDate}` : "Live · FX";
+  const live = $("fxLive");
+  if (live) live.innerHTML = `<i aria-hidden="true"></i> ${liveText}`;
+  document.querySelectorAll<HTMLElement>("[data-fx-live]").forEach((node) => {
+    node.innerHTML = `<i aria-hidden="true"></i> ${liveText}`;
+  });
+  if (model) state.map.setPinValue(model.pinValue);
+  document.querySelectorAll<HTMLElement>("[data-detail]").forEach((card) => {
+    if (!model) {
+      card.classList.remove("show");
+      card.hidden = true;
+      return;
+    }
+    card.hidden = false;
+    card.classList.add("show");
+    const dot = card.querySelector("[data-detail-dot]");
+    dot?.classList.toggle("warn", model.warn);
+    const set = (selector: string, value: string) => {
+      const node = card.querySelector(selector);
+      if (node) node.textContent = value;
+    };
+    set("[data-detail-name]", model.name);
+    set("[data-detail-code]", model.iso2);
+    set("[data-detail-status]", model.status);
+    const labels = card.querySelectorAll(".detail-stats span");
+    if (labels[0]) labels[0].textContent = model.costLabel;
+    if (labels[2]) labels[2].textContent = model.deliveryLabel;
+    set("[data-detail-cost]", model.costValue);
+    set("[data-detail-fx]", model.fxValue);
+    set("[data-detail-fx-src]", model.fxSrc);
+    set("[data-detail-delivery]", model.deliveryValue);
+    placeDetail(card, state.map.detailAnchor(card));
+  });
+}
+
 function setCorridorActive(id: string) {
   state.activeCorridor = id;
   document.querySelectorAll<HTMLElement>("[data-id]").forEach((node) => {
@@ -166,6 +279,131 @@ function applyRoute(from: string, to: string, corridorId?: string) {
     state.map.focusCountry(to);
   }
   renderTable();
+  renderMapChrome();
+  renderDashboard();
+}
+
+function deliveryScore(value: string) {
+  if (/instant|< 1 min/i.test(value)) return 0;
+  const min = value.match(/(\d+)\s*min/i);
+  if (min) return Number(min[1]);
+  const hr = value.match(/(\d+)/);
+  return hr ? Number(hr[1]) * 60 : 999;
+}
+
+function setTween(id: string, next: number, format: (value: number) => string) {
+  const node = $(id);
+  if (!node) return;
+  const from = state.tweens[id] ?? next;
+  state.tweens[id] = next;
+  tweenNumber(from, next, 420, (value) => {
+    node.textContent = format(value);
+  });
+}
+
+function renderDashboard() {
+  if (!state.catalog || !state.fx || !state.worldbank) return;
+  const comparison = compareCorridor(state.catalog, state.fx, state.from, state.to, state.amount);
+  const best = comparison.rows[0];
+  const fastest = [...comparison.rows].sort((a, b) => deliveryScore(a.delivery) - deliveryScore(b.delivery))[0];
+  const summary = $("dashSummary");
+  if (summary) {
+    summary.textContent = comparison.supported
+      ? `${state.from} to ${state.to} · cheapest modeled total ${best ? formatPct(best.totalCostPct) : "hidden"} · ${comparison.rows.length} providers compared`
+      : `${state.from} to ${state.to} · ranked prices hidden · FX ${comparison.rate == null ? "unavailable" : formatRate(comparison.rate) + " " + comparison.currency}`;
+  }
+  if (comparison.supported && best) {
+    setTween("kpiCost", best.totalCostPct, (value) => formatPct(value));
+    $("kpiCostNote")!.textContent = `${best.name} · modeled historical`;
+    setTween("kpiProviders", comparison.rows.length, (value) => String(Math.round(value)));
+    $("kpiProvidersNote")!.textContent = `${state.from} to ${state.to}`;
+    $("kpiDelivery")!.textContent = fastest?.delivery || "Not stored";
+    $("kpiDeliveryNote")!.textContent = fastest ? `${fastest.name} · modeled estimate` : "No stored delivery time";
+    if (best.recipientGets != null) setTween("heroReceived", best.recipientGets, (value) => formatRecipient(value, comparison.currency));
+    else $("heroReceived")!.textContent = "Rate unavailable";
+    $("heroCaption")!.textContent = `Modeled historical recipient amount for a $${state.amount} ${state.from} to ${state.to} transfer, not a live quote.`;
+  } else {
+    $("kpiCost")!.textContent = "Hidden";
+    $("kpiCostNote")!.textContent = "Ranked prices hidden";
+    $("kpiProviders")!.textContent = "0";
+    $("kpiProvidersNote")!.textContent = `${state.from} to ${state.to}`;
+    $("kpiDelivery")!.textContent = "Not stored";
+    $("kpiDeliveryNote")!.textContent = "No stored delivery time";
+    $("heroReceived")!.textContent = formatUsdCompact(state.worldbank.countries[state.to]?.inflowUsd);
+    $("heroCaption")!.textContent = `World Bank remittances received by ${state.to}. Ranked prices are hidden for this corridor.`;
+  }
+  if (comparison.rate != null) setTween("kpiFx", comparison.rate, (value) => `${formatRate(value)} ${comparison.currency}`);
+  else $("kpiFx")!.textContent = "Rate unavailable";
+  $("kpiFxNote")!.textContent = `${comparison.fxSource}, ${formatDateLabel(comparison.fxDate)}`;
+
+  const chart = $("costChart");
+  const rank = $("rankList");
+  if (chart) {
+    if (!comparison.supported) {
+      chart.innerHTML = `<p class="note-inline">Ranked prices are hidden for this corridor.</p>`;
+    } else {
+      const max = Math.max(...comparison.rows.map((row) => row.totalCostPct), 0.01);
+      chart.innerHTML = comparison.rows
+        .map(
+          (row) => `
+        <div class="bar-col">
+          <div class="bar-stack" style="height:${Math.max(8, (row.totalCostPct / max) * 100)}%">
+            <i class="bar-fx" style="flex:${Math.max(row.fxPct, 0.01)}"></i>
+            <i class="bar-fee" style="flex:${Math.max((row.feeUsd / state.amount) * 100, 0.01)}"></i>
+          </div>
+          <span>${row.name}</span>
+          <b>${formatPct(row.totalCostPct)}</b>
+        </div>`,
+        )
+        .join("");
+    }
+  }
+  if (rank) {
+    if (!comparison.supported) {
+      rank.innerHTML = `<p class="note-inline">${comparison.reason}</p>`;
+    } else {
+      rank.innerHTML = comparison.rows
+        .map(
+          (row, index) => `
+        <div class="rank-row${index === 0 ? " best" : ""}">
+          <div>
+            <strong>${row.name}</strong>
+            <small>${row.recipientGets == null ? "Rate unavailable" : formatRecipient(row.recipientGets, comparison.currency)} · ${row.delivery}</small>
+          </div>
+          <a class="visit" href="${row.url}" rel="noopener">View</a>
+        </div>`,
+        )
+        .join("");
+    }
+  }
+}
+
+function bindRegions() {
+  const setDim = (region: string) => {
+    document.querySelectorAll(".region-bar, .region-legend").forEach((node) => node.classList.toggle("dim", Boolean(region)));
+    document.querySelectorAll<HTMLElement>("[data-region]").forEach((node) => {
+      node.classList.toggle("on", node.dataset.region === region);
+    });
+  };
+  document.querySelectorAll<HTMLElement>("[data-region]").forEach((node) => {
+    node.addEventListener("pointerenter", () => {
+      const region = (node.dataset.region || "") as RegionId;
+      state.hoverRegion = region;
+      setDim(region);
+      state.map.previewRegion(region);
+    });
+    node.addEventListener("pointerleave", () => {
+      state.hoverRegion = "";
+      setDim(state.map.activeRegion);
+      state.map.previewRegion(state.map.activeRegion);
+    });
+    node.addEventListener("click", () => {
+      const region = (node.dataset.region || "") as RegionId;
+      const next = state.map.activeRegion === region ? "" : region;
+      state.map.focusRegion(next);
+      setDim(next);
+    });
+  });
 }
 
 function selectCountry(name: string) {
@@ -241,6 +479,8 @@ async function boot() {
   state.fx = fx;
 
   const centroids = Object.fromEntries(catalog.countries.map((country: Country) => [country.name, country.centroid]));
+  const iso2 = Object.fromEntries(catalog.countries.map((country: Country) => [country.name, country.iso2]));
+  state.map.setCountries(iso2);
   state.map.onCountry = (name) => selectCountry(name);
   state.map.onCorridor = (id) => {
     const corridor = catalog.storedCorridors.find((row: { id: string }) => row.id === id);
@@ -248,7 +488,37 @@ async function boot() {
     applyRoute(corridor.from, corridor.to, corridor.id);
     renderCountry(corridor.to);
   };
+  state.map.onHover = (name) => {
+    state.hoverCountry = name || "";
+    renderMapChrome();
+  };
+  state.map.onClear = () => {
+    state.hoverCountry = "";
+    state.map.clearSelection();
+    renderMapChrome();
+  };
+  state.map.onDetailAnchor = () => {
+    if (!state.hoverCountry && !state.map.selected) return;
+    document.querySelectorAll<HTMLElement>("[data-detail]").forEach((card) => {
+      const point = state.map.detailAnchor(card);
+      if (!point) return;
+      card.hidden = false;
+      card.classList.add("show");
+      placeDetail(card, point);
+    });
+  };
   state.map.setData(geo.features, centroids, catalog.storedCorridors);
+  const destinations = [...new Set(catalog.storedCorridors.map((row: { to: string }) => row.to))];
+  state.map.setClusters(
+    destinations.map((name) => ({
+      name,
+      iso2: iso2[name] || "",
+      value: worldbank.countries[name]?.inflowUsd || 1,
+      region: regionForIso(iso2[name]),
+    })),
+  );
+  bindRegions();
+  (window as Window & { __remitmap?: { map: FlowMap } }).__remitmap = { map: state.map };
 
   document.querySelectorAll<HTMLButtonElement>(".vt").forEach((button) => {
     button.addEventListener("click", () => state.map.setView(button.dataset.view === "globe" ? "globe" : "flat"));
@@ -267,10 +537,14 @@ async function boot() {
     event.preventDefault();
     readAmountField();
     renderTable();
+    renderMapChrome();
+    renderDashboard();
   });
   $("amount")?.addEventListener("change", () => {
     readAmountField();
     renderTable();
+    renderMapChrome();
+    renderDashboard();
   });
   $("from")?.addEventListener("change", () => {
     const next = resolveCountry(($("from") as HTMLSelectElement).value, catalog.countries) || "United States";
@@ -317,6 +591,7 @@ async function boot() {
   } else {
     applyRoute("United States", "India", "us-to-india");
   }
+  document.querySelector(".dash")?.classList.remove("is-loading");
 }
 
 boot().catch((error) => {
