@@ -7,14 +7,27 @@ import worldbank from "../data/worldbank.json";
 import fx from "../data/fx.json";
 import { rankedFor } from "../lib/compare";
 import { fxSourceLine, indicativeNote, rowCitation } from "../lib/corridor";
-import { formatFee, formatFxMargin, formatPct, formatRecipient, formatUsdCompact, formatWorldTotal, storedBillions } from "../lib/format";
+import { formatDateLabel, formatFee, formatFxMargin, formatPct, formatRate, formatRecipient, formatUsdCompact, formatWorldTotal, storedBillions } from "../lib/format";
+import { REGIONS, regionForIso } from "../lib/regions";
+import { compareDelivery } from "../lib/delivery";
+import { chartBarHeightPct, chartMaxCost } from "../lib/chart";
 
 const india = rankedFor("India", 200, "United States");
+const indiaBest = india.rows[0];
+const indiaFx = india.rate == null ? "Rate unavailable" : `${formatRate(india.rate)} ${india.currency}`;
 const worldLabel = formatWorldTotal(worldbank.world.value);
 const featured = catalog.featuredCorridorIds
   .map((id) => catalog.storedCorridors.find((row) => row.id === id))
   .filter(Boolean);
 const sendingCountries = [...new Set(["United States", ...catalog.storedCorridors.map((row) => row.from)])].sort();
+const fastest = [...india.rows].sort((a, b) => compareDelivery(a.delivery, b.delivery))[0];
+const regionStats = REGIONS.map((region) => {
+  const members = catalog.countries.filter((country) => regionForIso(country.iso2) === region.id);
+  const inflow = members.reduce((sum, country) => sum + (worldbank.countries[country.name as keyof typeof worldbank.countries]?.inflowUsd || 0), 0);
+  return { ...region, count: members.length, inflow };
+});
+const regionTotal = regionStats.reduce((sum, region) => sum + region.inflow, 0) || 1;
+const indiaChartMax = chartMaxCost(india.rows.map((row) => row.totalCostPct));
 const faq = [
   {
     q: "How is total cost calculated?",
@@ -63,105 +76,128 @@ const jsonLd = [
   jsonLd={jsonLd}
 >
   <Header current="compare" />
-  <main>
-    <section class="wrap hero" id="compare">
+  <main class="dash is-loading">
+    <section class="wrap dash-head" id="compare">
       <div>
         <p class="kicker">Transfer cost comparison</p>
-        <h1>Compare real transfer costs before you send.</h1>
-        <p class="sub">Ranked by total cost, using modeled historical fee and margin estimates and the dated mid-market rate. Change the amount, route, or corridor and the table updates.</p>
-        <div class="tool">
-          <form class="controls" id="calc">
-            <div class="field">
-              <label for="amount">You send</label>
-              <div class="amt"><input id="amount" inputmode="decimal" value="200" /><span class="ccy">USD</span></div>
-            </div>
-            <div class="field">
-              <label for="from">From</label>
-              <select id="from">
-                {sendingCountries.map((name) => <option selected={name === "United States"}>{name}</option>)}
-              </select>
-            </div>
-            <div class="field">
-              <label for="to">To</label>
-              <select id="to">
-                {catalog.countries.map((country) => (
-                  <option value={country.name} selected={country.name === "India"}>{country.name}</option>
-                ))}
-              </select>
-            </div>
-            <button class="go" type="submit">Compare</button>
-          </form>
-          <table>
-            <thead>
-              <tr>
-                <th>Provider</th>
-                <th>Transfer fee</th>
-                <th>FX margin</th>
-                <th>Total cost</th>
-                <th>Recipient gets</th>
-                <th>Delivery</th>
-                <th></th>
-              </tr>
-            </thead>
-            <tbody id="rows">
-              {india.rows.map((row, index) => (
-                <tr class={index === 0 ? "best" : undefined}>
-                  <td>
-                    <span class="pname">{row.name}</span>
-                    {index === 0 && <span class="tag">Lowest modeled cost</span>}
-                    <div class="cite">{rowCitation(row, "United States", "India")}</div>
-                  </td>
-                  <td>{formatFee(row.feeUsd)}</td>
-                  <td>{formatFxMargin(row.fxPct)}</td>
-                  <td class="cost">{formatPct(row.totalCostPct)}</td>
-                  <td>{row.recipientGets == null ? "Rate unavailable" : formatRecipient(row.recipientGets, india.currency)}</td>
-                  <td>{row.delivery}</td>
-                  <td><a class="visit" href={row.url} rel="noopener">Get quote</a></td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-          <div class="mobile-list" id="mobileRows">
-            {india.rows.map((row, index) => (
-              <article class={index === 0 ? "mrow best" : "mrow"}>
-                <div class="mtop">
-                  <span class="pname">{row.name}</span>
-                  <span class="mright">
-                    {index === 0 && <span class="tag">Lowest modeled cost</span>}
-                    <a class="visit" href={row.url} rel="noopener">Get quote</a>
-                  </span>
-                </div>
-                <div class="cite">{rowCitation(row, "United States", "India")}</div>
-                <div class="mgrid">
-                  <div><span>Transfer fee</span>{formatFee(row.feeUsd)}</div>
-                  <div><span>FX margin</span>{formatFxMargin(row.fxPct)}</div>
-                  <div><span>Total cost</span><b class="cost">{formatPct(row.totalCostPct)}</b></div>
-                  <div><span>Recipient gets</span>{row.recipientGets == null ? "Rate unavailable" : formatRecipient(row.recipientGets, india.currency)}</div>
-                  <div><span>Delivery</span>{row.delivery}</div>
-                </div>
-              </article>
-            ))}
-          </div>
-          <p class="note" id="source">
-            {fxSourceLine(fx, india.currency)} Figures are modeled historical estimates for a $200 United States to India transfer, not verified live or directly sourced RPW quotes. Telcoin uses its own modeled fee calculation. {indicativeNote()} Provider links are not affiliate links.
-          </p>
-        </div>
+        <h1>Where your money lands</h1>
+        <p class="sub" id="dashSummary">United States to India · cheapest modeled total {indiaBest ? formatPct(indiaBest.totalCostPct) : "hidden"} · {india.rows.length} providers compared</p>
       </div>
-      <aside class="mapcard" aria-label="Global flows preview">
+      <form class="controls dash-controls" id="calc">
+        <div class="field">
+          <label for="amount">You send</label>
+          <div class="amt"><input id="amount" inputmode="decimal" value="200" /><span class="ccy">USD</span></div>
+          <small class="usd-note" id="usdNote" hidden>Amounts are USD reference amounts.</small>
+        </div>
+        <div class="field">
+          <label for="from">From</label>
+          <select id="from">
+            {sendingCountries.map((name) => <option selected={name === "United States"}>{name}</option>)}
+          </select>
+        </div>
+        <div class="field">
+          <label for="to">To</label>
+          <select id="to">
+            {catalog.countries.map((country) => (
+              <option value={country.name} selected={country.name === "India"}>{country.name}</option>
+            ))}
+          </select>
+        </div>
+        <button class="go" type="submit">Compare</button>
+      </form>
+    </section>
+
+    <section class="wrap kpi-row" aria-label="Corridor figures">
+      <article class="kpi">
+        <span>Cheapest total</span>
+        <b id="kpiCost">{indiaBest ? formatPct(indiaBest.totalCostPct) : "Hidden"}</b>
+        <small id="kpiCostNote">{indiaBest ? `${indiaBest.name} · modeled historical` : "Ranked prices hidden"}</small>
+      </article>
+      <article class="kpi">
+        <span>Latest reference FX (USD)</span>
+        <b id="kpiFx">{indiaFx}</b>
+        <small id="kpiFxNote">{india.fxSource}, {formatDateLabel(india.fxDate)}</small>
+      </article>
+      <article class="kpi">
+        <span>Fastest delivery</span>
+        <b id="kpiDelivery">{fastest?.delivery || "Not stored"}</b>
+        <small id="kpiDeliveryNote">{fastest ? `${fastest.name} · modeled, non-live` : "No stored delivery time"}</small>
+      </article>
+      <article class="kpi">
+        <span>Providers compared</span>
+        <b id="kpiProviders">{india.rows.length}</b>
+        <small id="kpiProvidersNote">United States to India</small>
+      </article>
+    </section>
+
+    <section class="wrap hero-card" id="flows">
+      <div class="hero-copy">
+        <p class="kicker">Where your money lands</p>
+        <b class="hero-number" id="heroReceived">{indiaBest?.recipientGets == null ? "Rate unavailable" : formatRecipient(indiaBest.recipientGets, india.currency)}</b>
+        <p class="hero-caption" id="heroCaption">Modeled historical recipient amount for a $200 United States to India transfer, not a live quote.</p>
+        <div class="region-bar" id="regionBar" role="list">
+          {regionStats.map((region) => (
+            <button
+              class="region-seg"
+              type="button"
+              role="listitem"
+              data-region={region.id}
+              style={`flex:${Math.max(region.inflow, 1)}; background:${region.color}`}
+              aria-label={`${region.label}, ${region.count} countries`}
+            ></button>
+          ))}
+        </div>
+        <div class="region-legend" id="regionLegend">
+          {regionStats.map((region) => (
+            <button class="region-item" type="button" data-region={region.id}>
+              <i style={`background:${region.color}`}></i>
+              <span>{region.label}</span>
+              <b>{region.inflow / regionTotal < 0.01 ? "<1%" : `${((region.inflow / regionTotal) * 100).toFixed(0)}%`}</b>
+              <small>{region.count} countries</small>
+            </button>
+          ))}
+        </div>
+        <p class="note-inline">Region shares are of covered countries, using each country's latest available World Bank year.</p>
+      </div>
+      <aside class="mapcard showcase" aria-label="Global flows preview">
         <div class="maphead">
           <div>
-            <h2>Global flows</h2>
-            <p>Select a corridor or country to load its comparison.</p>
+            <div class="map-title-row">
+              <h2>Global flows</h2>
+              <span class="live-chip" id="fxLive">Latest reference FX (USD) · {formatDateLabel(fx.date)}</span>
+            </div>
+            <p>Select a corridor, region, or country.</p>
           </div>
           <div class="viewtoggle" role="group" aria-label="Map projection">
-            <button type="button" class="vt on" data-view="flat">Flat map</button>
-            <button type="button" class="vt" data-view="globe">3D globe</button>
+            <button type="button" class="vt" data-view="flat">Flat map</button>
+            <button type="button" class="vt on" data-view="globe">3D globe</button>
           </div>
-          <div class="stat"><b>{worldLabel}</b><span>World received, {worldbank.world.year}</span></div>
         </div>
-        <div class="mapwrap">
-          <svg id="map" viewBox="0 0 980 500" role="img" aria-label="Flat world map of remittance corridors"></svg>
-          <svg id="globe" class="globe-svg" viewBox="0 0 640 500" role="img" aria-label="Interactive 3D globe of remittance corridors" hidden></svg>
+        <div class="maplegend" aria-label="Map legend">
+          <span><i class="lg-land"></i> Land</span>
+          <span><i class="lg-ok"></i> Destination volume</span>
+          <span><i class="lg-warn"></i> Elevated or hidden</span>
+          <span><i class="lg-arc"></i> Corridor</span>
+        </div>
+        <div class="mapwrap is-globe" data-stage="hero">
+          <canvas id="mapCanvas" aria-hidden="true"></canvas>
+          <svg id="map" data-flat viewBox="0 0 980 560" role="img" aria-label="Flat world map of remittance corridors" hidden></svg>
+          <svg id="globe" data-globe class="globe-svg" viewBox="0 0 980 560" role="img" aria-label="Interactive 3D globe of remittance corridors"></svg>
+          <div class="pin-layer" data-pins></div>
+          <div class="region-pill" data-region-pill></div>
+          <article class="map-detail" id="mapDetail" data-detail hidden>
+            <header>
+              <span class="status-dot" data-detail-dot></span>
+              <strong data-detail-name>India</strong>
+              <span data-detail-code>IN</span>
+            </header>
+            <p class="detail-kicker" data-detail-status>Modeled historical estimates</p>
+            <div class="detail-stats">
+              <div><span>Cheapest total</span><b data-detail-cost>{indiaBest ? formatPct(indiaBest.totalCostPct) : "Hidden"}</b></div>
+              <div><span>FX rate</span><b data-detail-fx>{indiaFx}</b><small data-detail-fx-src>{india.fxSource}, {formatDateLabel(india.fxDate)}</small></div>
+              <div><span>Delivery</span><b data-detail-delivery>{indiaBest?.delivery || "Not stored"}</b></div>
+            </div>
+          </article>
         </div>
         <div class="mapfoot" id="mapChips">
           {featured.map((corridor) => corridor && (
@@ -173,6 +209,112 @@ const jsonLd = [
         </div>
       </aside>
     </section>
+
+    <div class="wrap dash-block">
+    <section class="lower-row">
+      <article class="chart-card">
+        <div class="card-head">
+          <h2>Provider total cost</h2>
+          <p>Stacked fee and FX margin for the selected amount. Modeled historical estimates.</p>
+        </div>
+        <div class="bars" id="costChart">
+          {india.rows.map((row) => {
+            const feePct = (row.feeUsd / 200) * 100;
+            return (
+            <div class="bar-col">
+              <div class="bar-plot">
+                <div class="bar-stack" style={`height:${chartBarHeightPct(row.totalCostPct, indiaChartMax)}%`}>
+                  <i class="bar-fx" style={`flex:${Math.max(row.fxPct, 0)} 1 0%`}></i>
+                  <i class={`bar-fee${row.feeUsd === 0 ? " is-free" : ""}`} style={`flex:${row.feeUsd === 0 ? "0 0 0" : `${Math.max(feePct, 0)} 1 0%`}`}></i>
+                </div>
+              </div>
+              <span>{row.name}</span>
+              <b>{formatPct(row.totalCostPct)}</b>
+              <small>{row.feeUsd === 0 ? "Free" : formatFee(row.feeUsd)} fee, FX {formatFxMargin(row.fxPct)}</small>
+            </div>
+            );
+          })}
+        </div>
+        <div class="chart-legend"><span><i class="bar-fee"></i> Transfer fee</span><span><i class="bar-fx"></i> FX margin</span><span>Free fees stay in the stack at zero height, so those bars read as FX margin only.</span></div>
+      </article>
+      <article class="rank-card">
+        <div class="card-head">
+          <h2>Best options</h2>
+          <p>Ranked by total cost. Telcoin is included on the same terms.</p>
+        </div>
+        <div id="rankList">
+          {india.rows.map((row, index) => (
+            <div class={`rank-row${index === 0 ? " best" : ""}`}>
+              <div>
+                <strong>{row.name}</strong>
+                <small>{row.recipientGets == null ? "Rate unavailable" : formatRecipient(row.recipientGets, india.currency)} · {row.delivery}</small>
+              </div>
+              <a class="visit" href={row.url} rel="noopener">View</a>
+            </div>
+          ))}
+        </div>
+      </article>
+    </section>
+
+    <section class="section" id="full-compare">
+      <div class="tool">
+        <table>
+          <thead>
+            <tr>
+              <th>Provider</th>
+              <th>Transfer fee</th>
+              <th>FX margin</th>
+              <th>Total cost</th>
+              <th>Recipient gets</th>
+              <th>Delivery</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="rows">
+            {india.rows.map((row, index) => (
+              <tr class={index === 0 ? "best" : undefined}>
+                <td>
+                  <span class="pname">{row.name}</span>
+                  {index === 0 && <span class="tag">Lowest modeled cost</span>}
+                  <div class="cite">{rowCitation(row, "United States", "India")}</div>
+                </td>
+                <td>{formatFee(row.feeUsd)}</td>
+                <td>{formatFxMargin(row.fxPct)}</td>
+                <td class="cost">{formatPct(row.totalCostPct)}</td>
+                <td>{row.recipientGets == null ? "Rate unavailable" : formatRecipient(row.recipientGets, india.currency)}</td>
+                <td>{row.delivery}</td>
+                <td><a class="visit" href={row.url} rel="noopener">Get quote</a></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <div class="mobile-list" id="mobileRows">
+          {india.rows.map((row, index) => (
+            <article class={index === 0 ? "mrow best" : "mrow"}>
+              <div class="mtop">
+                <span class="pname">{row.name}</span>
+                <span class="mright">
+                  {index === 0 && <span class="tag">Lowest modeled cost</span>}
+                  <a class="visit" href={row.url} rel="noopener">Get quote</a>
+                </span>
+              </div>
+              <div class="cite">{rowCitation(row, "United States", "India")}</div>
+              <div class="mgrid">
+                <div><span>Transfer fee</span>{formatFee(row.feeUsd)}</div>
+                <div><span>FX margin</span>{formatFxMargin(row.fxPct)}</div>
+                <div><span>Total cost</span><b class="cost">{formatPct(row.totalCostPct)}</b></div>
+                <div><span>Recipient gets</span>{row.recipientGets == null ? "Rate unavailable" : formatRecipient(row.recipientGets, india.currency)}</div>
+                <div><span>Delivery</span>{row.delivery}</div>
+              </div>
+            </article>
+          ))}
+        </div>
+        <p class="note" id="source">
+          {fxSourceLine(fx, india.currency)} Figures are modeled historical estimates for a $200 United States to India transfer, not verified live or directly sourced RPW quotes. Telcoin uses its own modeled fee calculation. {indicativeNote()} Provider links are not affiliate links.
+        </p>
+      </div>
+    </section>
+    </div>
 
     <section class="wrap" id="country-panel" hidden>
       <article class="panel">
@@ -189,35 +331,17 @@ const jsonLd = [
       </article>
     </section>
 
-    <section class="wrap section" id="flows">
-      <h2>Global remittance flows</h2>
-      <p class="lead">World Bank personal remittances received were about {worldLabel} in {worldbank.world.year}. The corridors below are the routes already stored in RemitMap. Their figures are the site's earlier corridor estimates, not a fresh {worldbank.world.year} bilateral release, so they are labeled as stored estimates.</p>
-      <div class="flowgrid">
-        <div class="mapcard">
-          <div class="maphead">
-            <div>
-              <h2>Corridor map</h2>
-              <p>The same Flat map and 3D globe controls as the comparison panel.</p>
-            </div>
-            <div class="viewtoggle" role="group" aria-label="Lower map projection">
-              <button type="button" class="vt on" data-view="flat">Flat map</button>
-              <button type="button" class="vt" data-view="globe">3D globe</button>
-            </div>
-          </div>
-          <div class="mapwrap">
-            <svg id="map2" viewBox="0 0 980 500" role="img" aria-label="Corridor map"></svg>
-            <svg id="globe2" class="globe-svg" viewBox="0 0 980 520" role="img" aria-label="Interactive 3D globe of remittance corridors" hidden></svg>
-          </div>
-        </div>
-        <div class="cards" id="corridorCards">
-          {featured.map((corridor) => corridor && (
-            <a class={`card${corridor.id === "us-to-india" ? " on" : ""}`} href={corridor.href} data-id={corridor.id}>
-              <div class="route">{corridor.from} to {corridor.to}</div>
-              <div class="meta">{storedBillions(corridor.storedUsdBillions)}. Opens the comparison for this route.</div>
-              <div class="path">{corridor.href}</div>
-            </a>
-          ))}
-        </div>
+    <section class="wrap section" id="flows-cards">
+      <h2>Stored corridors</h2>
+      <p class="lead">World Bank personal remittances received were about {worldLabel} in {worldbank.world.year}. The corridors below are earlier stored estimates, not a fresh {worldbank.world.year} bilateral release.</p>
+      <div class="cards" id="corridorCards">
+        {featured.map((corridor) => corridor && (
+          <a class={`card${corridor.id === "us-to-india" ? " on" : ""}`} href={corridor.href} data-id={corridor.id}>
+            <div class="route">{corridor.from} to {corridor.to}</div>
+            <div class="meta">{storedBillions(corridor.storedUsdBillions)}. Opens the comparison for this route.</div>
+            <div class="path">{corridor.href}</div>
+          </a>
+        ))}
       </div>
     </section>
 
