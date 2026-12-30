@@ -21,6 +21,7 @@ import {
 } from "../lib/format";
 import { tweenNumber } from "../lib/motion";
 import { regionForIso, type RegionId } from "../lib/regions";
+import { compareDelivery } from "../lib/delivery";
 import { FlowMap } from "./map";
 
 type Country = {
@@ -84,9 +85,12 @@ function renderTable() {
   const unsupported = $("unsupported");
   unsupported?.remove();
 
-  if (!comparison.supported) {
+  if (!comparison.supported || !comparison.rows.length) {
     if (body) body.replaceChildren();
-    if (mobile) mobile.innerHTML = unsupportedMarkup(comparison.reason);
+    const reason = comparison.supported
+      ? `No stored provider quote remains for a $${state.amount} transfer because every stored fee consumes the send amount.`
+      : comparison.reason;
+    if (mobile) mobile.innerHTML = unsupportedMarkup(reason);
     table?.setAttribute("hidden", "");
     const source = $("source");
     if (source) source.textContent = sourceLine();
@@ -262,6 +266,11 @@ function placeDetail(card: HTMLElement, point: { x: number; y: number } | null) 
     }
     if (score === 0) break;
   }
+  if (window.matchMedia("(max-width: 980px)").matches) {
+    card.style.left = "";
+    card.style.top = "";
+    return;
+  }
   card.style.left = `${best.left}px`;
   card.style.top = `${best.top}px`;
 }
@@ -269,12 +278,12 @@ function placeDetail(card: HTMLElement, point: { x: number; y: number } | null) 
 function renderMapChrome() {
   const name = state.hoverCountry || (state.map.selected ? state.to : "");
   const model = name ? detailModel(name) : null;
-  const liveDate = state.fx ? formatDateLabel(fxQuote(state.fx, state.catalog?.currencies[state.to] || "USD").date) : "";
-  const liveText = liveDate ? `Live · FX ${liveDate}` : "Live · FX";
+  const quote = state.fx ? fxQuote(state.fx, state.catalog?.currencies[state.to] || "USD") : null;
+  const liveText = quote ? `Latest reference FX (USD) · ${formatDateLabel(quote.date)}` : "Latest reference FX (USD)";
   const live = $("fxLive");
-  if (live) live.innerHTML = `<i aria-hidden="true"></i> ${liveText}`;
+  if (live) live.textContent = liveText;
   document.querySelectorAll<HTMLElement>("[data-fx-live]").forEach((node) => {
-    node.innerHTML = `<i aria-hidden="true"></i> ${liveText}`;
+    node.textContent = liveText;
   });
   if (model) state.map.setPinValue(model.pinValue);
   document.querySelectorAll<HTMLElement>("[data-detail]").forEach((card) => {
@@ -333,14 +342,6 @@ function applyRoute(from: string, to: string, corridorId?: string) {
   renderDashboard();
 }
 
-function deliveryScore(value: string) {
-  if (/instant|< 1 min/i.test(value)) return 0;
-  const min = value.match(/(\d+)\s*min/i);
-  if (min) return Number(min[1]);
-  const hr = value.match(/(\d+)/);
-  return hr ? Number(hr[1]) * 60 : 999;
-}
-
 function setTween(id: string, next: number, format: (value: number) => string) {
   const node = $(id);
   if (!node) return;
@@ -355,12 +356,14 @@ function renderDashboard() {
   if (!state.catalog || !state.fx || !state.worldbank) return;
   const comparison = compareCorridor(state.catalog, state.fx, state.from, state.to, state.amount);
   const best = comparison.rows[0];
-  const fastest = [...comparison.rows].sort((a, b) => deliveryScore(a.delivery) - deliveryScore(b.delivery))[0];
+  const fastest = [...comparison.rows].sort((a, b) => compareDelivery(a.delivery, b.delivery))[0];
   const summary = $("dashSummary");
+  const usdNote = $("usdNote");
+  if (usdNote) usdNote.hidden = state.from === "United States";
   if (summary) {
-    summary.textContent = comparison.supported
-      ? `${state.from} to ${state.to} · cheapest modeled total ${best ? formatPct(best.totalCostPct) : "hidden"} · ${comparison.rows.length} providers compared`
-      : `${state.from} to ${state.to} · ranked prices hidden · FX ${comparison.rate == null ? "unavailable" : formatRate(comparison.rate) + " " + comparison.currency}`;
+    summary.textContent = comparison.supported && best
+      ? `${state.from} to ${state.to} · cheapest modeled total ${formatPct(best.totalCostPct)} · ${comparison.rows.length} providers compared`
+      : `${state.from} to ${state.to} · ranked prices hidden · Latest reference FX (USD) ${comparison.rate == null ? "unavailable" : formatRate(comparison.rate) + " " + comparison.currency}`;
   }
   if (comparison.supported && best) {
     setTween("kpiCost", best.totalCostPct, (value) => formatPct(value));
@@ -368,19 +371,20 @@ function renderDashboard() {
     setTween("kpiProviders", comparison.rows.length, (value) => String(Math.round(value)));
     $("kpiProvidersNote")!.textContent = `${state.from} to ${state.to}`;
     $("kpiDelivery")!.textContent = fastest?.delivery || "Not stored";
-    $("kpiDeliveryNote")!.textContent = fastest ? `${fastest.name} · modeled estimate` : "No stored delivery time";
+    $("kpiDeliveryNote")!.textContent = fastest ? `${fastest.name} · modeled, non-live` : "No stored delivery time";
     if (best.recipientGets != null) setTween("heroReceived", best.recipientGets, (value) => formatRecipient(value, comparison.currency));
     else $("heroReceived")!.textContent = "Rate unavailable";
-    $("heroCaption")!.textContent = `Modeled historical recipient amount for a $${state.amount} ${state.from} to ${state.to} transfer, not a live quote.`;
+    $("heroCaption")!.textContent = `Modeled historical recipient amount for a $${state.amount} USD reference transfer from ${state.from} to ${state.to}, not a live quote.`;
   } else {
     $("kpiCost")!.textContent = "Hidden";
-    $("kpiCostNote")!.textContent = "Ranked prices hidden";
+    $("kpiCostNote")!.textContent = comparison.supported ? "No quote remains at this amount" : "Ranked prices hidden";
     $("kpiProviders")!.textContent = "0";
     $("kpiProvidersNote")!.textContent = `${state.from} to ${state.to}`;
     $("kpiDelivery")!.textContent = "Not stored";
     $("kpiDeliveryNote")!.textContent = "No stored delivery time";
-    $("heroReceived")!.textContent = formatUsdCompact(state.worldbank.countries[state.to]?.inflowUsd);
-    $("heroCaption")!.textContent = `World Bank remittances received by ${state.to}. Ranked prices are hidden for this corridor.`;
+    const inflow = state.worldbank.countries[state.to];
+    $("heroReceived")!.textContent = formatUsdCompact(inflow?.inflowUsd);
+    $("heroCaption")!.textContent = `Annual remittances received by ${state.to}: ${formatUsdCompact(inflow?.inflowUsd)}${inflow?.inflowYear ? ` in ${inflow.inflowYear}` : ""}. Ranked prices are hidden for this corridor.`;
   }
   if (comparison.rate != null) setTween("kpiFx", comparison.rate, (value) => `${formatRate(value)} ${comparison.currency}`);
   else $("kpiFx")!.textContent = "Rate unavailable";
@@ -389,8 +393,8 @@ function renderDashboard() {
   const chart = $("costChart");
   const rank = $("rankList");
   if (chart) {
-    if (!comparison.supported) {
-      chart.innerHTML = `<p class="note-inline">Ranked prices are hidden for this corridor.</p>`;
+    if (!comparison.supported || !comparison.rows.length) {
+      chart.innerHTML = `<p class="note-inline">${comparison.supported ? "No stored quote remains at this amount." : "Ranked prices are hidden for this corridor."}</p>`;
     } else {
       const max = Math.max(...comparison.rows.map((row) => row.totalCostPct), 0.01);
       chart.innerHTML = comparison.rows
@@ -412,8 +416,8 @@ function renderDashboard() {
     }
   }
   if (rank) {
-    if (!comparison.supported) {
-      rank.innerHTML = `<p class="note-inline">${comparison.reason}</p>`;
+    if (!comparison.supported || !comparison.rows.length) {
+      rank.innerHTML = `<p class="note-inline">${comparison.supported ? "No stored quote remains at this amount." : comparison.reason}</p>`;
     } else {
       rank.innerHTML = comparison.rows
         .map(
@@ -649,4 +653,8 @@ async function boot() {
 
 boot().catch((error) => {
   console.error(error);
+  const live = document.getElementById("fxLive");
+  if (live && !live.textContent?.includes("Latest reference FX")) {
+    live.textContent = "Latest reference FX (USD) · cached date unavailable";
+  }
 });

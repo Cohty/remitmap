@@ -352,7 +352,8 @@ export class FlowMap {
 
   private sizeOf(stage: Stage) {
     const width = Math.max(280, Math.round(stage.wrap.clientWidth));
-    const height = Math.max(240, Math.round(stage.wrap.clientHeight));
+    const canvasHeight = stage.canvas.clientHeight || stage.wrap.clientHeight;
+    const height = Math.max(240, Math.round(canvasHeight));
     return { width, height };
   }
 

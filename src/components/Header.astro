@@ -23,5 +23,11 @@ const { current } = Astro.props;
       <a href="/corridors" aria-current={current === "corridors" ? "page" : undefined}>Corridors</a>
       <a href="/methodology" aria-current={current === "methodology" ? "page" : undefined}>Methodology</a>
     </nav>
+    <nav class="nav-mobile" aria-label="Mobile primary">
+      <a href="/#compare" aria-current={current === "compare" ? "page" : undefined}>Compare</a>
+      <a href="/#flows" aria-current={current === "flows" ? "page" : undefined}>Global Flows</a>
+      <a href="/corridors" aria-current={current === "corridors" ? "page" : undefined}>Corridors</a>
+      <a href="/methodology" aria-current={current === "methodology" ? "page" : undefined}>Methodology</a>
+    </nav>
   </div>
 </header>

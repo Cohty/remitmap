@@ -85,7 +85,7 @@ export function fxSourceLine(fx: FxFile, currency: string): string {
   const quote = fxQuote(fx, currency);
   if (quote.rate == null) return `Mid-market rate for ${currency} is unavailable.`;
   if (currency === "USD") return "Destination currency is USD, so no FX conversion is applied.";
-  return `Mid-market rate: 1 USD = ${formatRate(quote.rate)} ${currency} (${quote.source}, ${formatDateLabel(quote.date)}).`;
+  return `Latest reference FX (USD): 1 USD = ${formatRate(quote.rate)} ${currency} (${quote.source}, ${formatDateLabel(quote.date)}). This is a dated snapshot, not a live feed.`;
 }
 
 export function compareCorridor(
@@ -115,7 +115,11 @@ export function compareCorridor(
     rate: quote.rate,
     fxSource: quote.source,
     fxDate: quote.date,
-    rows: supported ? rankProviders(rows, amount, quote.rate, currency) : [],
+    rows: supported
+      ? rankProviders(rows, amount, quote.rate, currency).filter(
+          (row) => row.feeUsd < amount && row.recipientGets != null && row.recipientGets > 0,
+        )
+      : [],
     reason,
   };
 }

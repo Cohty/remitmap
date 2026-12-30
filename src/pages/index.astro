@@ -9,6 +9,7 @@ import { rankedFor } from "../lib/compare";
 import { fxSourceLine, indicativeNote, rowCitation } from "../lib/corridor";
 import { formatDateLabel, formatFee, formatFxMargin, formatPct, formatRate, formatRecipient, formatUsdCompact, formatWorldTotal, storedBillions } from "../lib/format";
 import { REGIONS, regionForIso } from "../lib/regions";
+import { compareDelivery } from "../lib/delivery";
 
 const india = rankedFor("India", 200, "United States");
 const indiaBest = india.rows[0];
@@ -18,16 +19,7 @@ const featured = catalog.featuredCorridorIds
   .map((id) => catalog.storedCorridors.find((row) => row.id === id))
   .filter(Boolean);
 const sendingCountries = [...new Set(["United States", ...catalog.storedCorridors.map((row) => row.from)])].sort();
-const fastest = [...india.rows].sort((a, b) => {
-  const score = (value: string) => {
-    if (/instant|< 1 min/i.test(value)) return 0;
-    const min = value.match(/(\d+)\s*min/i);
-    if (min) return Number(min[1]);
-    const hr = value.match(/(\d+)/);
-    return hr ? Number(hr[1]) * 60 : 999;
-  };
-  return score(a.delivery) - score(b.delivery);
-})[0];
+const fastest = [...india.rows].sort((a, b) => compareDelivery(a.delivery, b.delivery))[0];
 const regionStats = REGIONS.map((region) => {
   const members = catalog.countries.filter((country) => regionForIso(country.iso2) === region.id);
   const inflow = members.reduce((sum, country) => sum + (worldbank.countries[country.name as keyof typeof worldbank.countries]?.inflowUsd || 0), 0);
@@ -93,6 +85,7 @@ const jsonLd = [
         <div class="field">
           <label for="amount">You send</label>
           <div class="amt"><input id="amount" inputmode="decimal" value="200" /><span class="ccy">USD</span></div>
+          <small class="usd-note" id="usdNote" hidden>Amounts are USD reference amounts.</small>
         </div>
         <div class="field">
           <label for="from">From</label>
@@ -119,7 +112,7 @@ const jsonLd = [
         <small id="kpiCostNote">{indiaBest ? `${indiaBest.name} · modeled historical` : "Ranked prices hidden"}</small>
       </article>
       <article class="kpi">
-        <span>Live FX rate</span>
+        <span>Latest reference FX (USD)</span>
         <b id="kpiFx">{indiaFx}</b>
         <small id="kpiFxNote">{india.fxSource}, {formatDateLabel(india.fxDate)}</small>
       </article>
@@ -162,14 +155,14 @@ const jsonLd = [
             </button>
           ))}
         </div>
-        <p class="note-inline">Region shares use World Bank remittances received, latest available year for each country.</p>
+        <p class="note-inline">Region shares are of covered countries, using each country's latest available World Bank year.</p>
       </div>
       <aside class="mapcard showcase" aria-label="Global flows preview">
         <div class="maphead">
           <div>
             <div class="map-title-row">
               <h2>Global flows</h2>
-              <span class="live-chip" id="fxLive"><i aria-hidden="true"></i> Live · FX {formatDateLabel(fx.date)}</span>
+              <span class="live-chip" id="fxLive">Latest reference FX (USD) · {formatDateLabel(fx.date)}</span>
             </div>
             <p>Select a corridor, region, or country.</p>
           </div>
