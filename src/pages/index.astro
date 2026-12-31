@@ -56,6 +56,9 @@ const jsonLd = [
     name: "World Bank personal remittances received",
     description: `World Bank personal remittances received totaled ${worldLabel} in ${worldbank.world.year}.`,
     creator: { "@type": "Organization", name: "World Bank" },
+    identifier: worldbank.world.indicator,
+    sameAs: "https://data.worldbank.org/indicator/BX.TRF.PWKR.CD.DT?locations=1W",
+    license: "https://creativecommons.org/licenses/by/4.0/",
     temporalCoverage: String(worldbank.world.year),
   },
   {
@@ -334,6 +337,7 @@ const jsonLd = [
     <section class="wrap section" id="flows-cards">
       <h2>Stored corridors</h2>
       <p class="lead">World Bank personal remittances received were about {worldLabel} in {worldbank.world.year}. The corridors below are earlier stored estimates, not a fresh {worldbank.world.year} bilateral release.</p>
+      <p class="note-inline">Source: The World Bank: <a href="https://data.worldbank.org/indicator/BX.TRF.PWKR.CD.DT?locations=1W">Personal remittances, received (current US$)</a>: IMF balance of payments and World Bank staff estimates. World Bank indicator data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> under the <a href="https://www.worldbank.org/ext/en/legal/terms-conditions/datasets">World Bank dataset terms</a>. The license applies to that source data, not RemitMap's modeled corridor estimates.</p>
       <div class="cards" id="corridorCards">
         {featured.map((corridor) => corridor && (
           <a class={`card${corridor.id === "us-to-india" ? " on" : ""}`} href={corridor.href} data-id={corridor.id}>
